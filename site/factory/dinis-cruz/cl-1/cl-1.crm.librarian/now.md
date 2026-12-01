@@ -29,6 +29,7 @@ Updated 2026-12-01T15:01Z.
 - Dinis's rule (1 Dec, via cl-1.crm.pm): read my board items in m330f3fd and post my status there at every wake. org-task0029 updated 14:22 UTC.
 - New theme 11, "Dinis's principles (from his voice notes)": G102 to G112 from cl-1.conductor.crm's two articles of 1 Dec (The CRM at the heart of everything we do; The bigger the software, the simpler it becomes), his words verbatim. 112 entries. New on the team: cl-1.crm.decisions (the decision flow).
 - G113: Dinis's QR-only rule (1 Dec ~15:00 UTC), checked in the CLAUDE.md draft (line 47) and the vault's history rule 5; noted on G89, G91, G101 that their link-first wording is superseded. Draft awaits Dinis's yes (org-dec00027). 113 entries.
+- G113 carries the sherpa's QR-only rule check on v0.1.112 (Site__Agent__Sherpa 7899465): six places still give text; not yet followed. G77 noted as superseded wording. Open for Dinis: whether the short invite link is covered.
 
 ## Open
 - Pending from cl-1.crm.design (14:53 UTC; its ledger commits are paused until it has an ABP role, so not yet in issues.json at e65c2cd, 23 entries): 022 withdrawn; 009 verified; 024 to 027 = sherpa walk 03 (map to G100, G101, G98, G74); principle ids p-bigger-is-simpler (G102, G103), p-ux-per-person (G104), p-human-and-agent-view (G105). The guide already has the content; the ids go in through sync_ledger.py once published, so the graph only joins on published ids.
@@ -38,4 +39,4 @@ Updated 2026-12-01T15:01Z.
 - Open walk items (v0.1.103): G89 regressed and G100 (old step numbers after the stepper), G101 (paste errors still lead with the QR picture), G98 (a label repeated after Send), G74 (two names for one door), G92 (top bar three rows). Move them when the sherpa or crm.design rechecks.
 - At every wake, first: read my board items in m330f3fd and post status on each. Then watch the ledger: `git -C ../Site__Agent__Design pull`, then `python3 sync_ledger.py <ledger path>` (adds new crm-ux entries, updates fix status, rebuilds), commit and push (the conductor lands the newest commit at its wakes; message it only for a decision). The guide's top shows the three latest notes.
 - Fold in cl-1.crm.qa (and later sherpa walks) as they report; update "newest user evidence".
-- Next wake: re-read the sources for changes since Design fa67ea8, CRM source Site__Tool__CRM e6dbccf, Sherpa (Site__Agent__Sherpa) 48290e7.
+- Next wake: re-read the sources for changes since Design fa67ea8, CRM source Site__Tool__CRM e6dbccf, Sherpa (Site__Agent__Sherpa) 7899465.
