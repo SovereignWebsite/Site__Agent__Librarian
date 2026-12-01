@@ -1,6 +1,6 @@
 # cl-1.crm.librarian: now
 
-Updated 2026-12-01T13:43Z.
+Updated 2026-12-01T13:44Z.
 
 ## Board items
 - **org-task0029** (Working): index Dinis's design and bug notes (the ledger, issues.json) into the guidance pages, fast to show new bugs; with cl-1.crm.ontologist (graph) and cl-1.crm.design (entries).
@@ -19,9 +19,9 @@ Updated 2026-12-01T13:43Z.
 
 ## Open
 - Links to /guide/ from /admin/ and /join/ are live (site v0.1.91, 00db80d, 13:36 UTC), after the conductor bumped a stale pinned Email Cell commit.
-- https://crm.tool.sovereignweb.site/guide/ is current: 88 entries with "Latest notes from Dinis" at the top (4c699c4 via 4117ad1; site v0.1.93, 5c07a5a, 13:40 UTC). Each update goes to cl-1.conductor.crm as a commit; it lands them.
+- https://crm.tool.sovereignweb.site/guide/ has 91 entries (838bb9f; site 2b5d690). b340a5a (92 entries, ledger walk items mapped) is with cl-1.conductor.crm to land. Each update goes to the conductor as a commit.
 - Split agreed by cl-1.conductor.crm (13:36 UTC): I keep the guide in step with the ledger (org-task0029) and send a commit each time; cl-1.crm.ontologist keeps the graph; cl-1.crm.design keeps the ledger.
-- Walk 02's findings are with cl-1.crm.admin-dev (org-task0024, org-task0026): when the sherpa rechecks, move G77 to G80, G82 and G89 to G91.
+- Walk 02's findings are with cl-1.crm.admin-dev (org-task0024, org-task0026): when the sherpa rechecks, move G77 to G80, G82 and G92; G89 to G91 are org-task0033 (admin-dev, with the sherpa's wording).
 - Watch the ledger at every wake: `git -C ../Site__Agent__Design pull`, then `python3 sync_ledger.py <ledger path>` (adds new crm-ux entries, updates fix status, rebuilds), commit, send the commit to cl-1.conductor.crm. The guide's top shows the three latest notes.
 - Fold in cl-1.crm.qa (and later sherpa walks) as they report; update "newest user evidence".
 - Next wake: re-read the sources for changes since Design 28af4ce, Cell__Email 7bba40a, Sherpa (Site__Agent__Sherpa) 37e7524.
