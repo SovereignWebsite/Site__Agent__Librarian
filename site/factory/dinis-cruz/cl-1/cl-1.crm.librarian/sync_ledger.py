@@ -6,7 +6,7 @@ Usage, from this folder:  python3 sync_ledger.py <path to Site__Agent__Design>/s
 - a ledger id already in the guide (matched by `issues`, in any theme) is not added again; if the entry is one of
   Dinis's notes (theme 10), its verdict's fix status is updated (sent, applied, verified ...); the rest of the
   entry (including any "See also" added by hand) is left alone;
-- keeps two join fields for cl-1.crm.ontologist's graph: `issues` (the ledger ids) and `principle_id` (from the ledger);
+- keeps two join fields for cl-1.crm.ontologist's graph: `issues` (the ledger ids) and `principle_ids` / `principle_id` (from the ledger);
 - prints what changed, so now.md and the commit message can say it. Never deletes an entry.
 """
 import json
@@ -78,9 +78,24 @@ def main(ledger_path):
         if i["id"] not in e.get("issues", []):
             e["issues"] = sorted(set(e.get("issues", [])) | {i["id"]})
             changes.append(f"{e['id']}: issues += {i['id']}")
-        if i.get("principle_id") and e.get("principle_id") != i["principle_id"]:
-            e["principle_id"] = i["principle_id"]
-            changes.append(f"{e['id']}: principle_id = {i['principle_id']}")
+    # Principle ids, per entry: `principle_ids` lists every principle of the ledger entries it carries; `principle_id`
+    # is set only when there is exactly one (an entry such as G80 carries two issues with two principles).
+    pid = {i["id"]: i.get("principle_id") for i in L}
+    for th in G["themes"]:
+        for e in th["entries"]:
+            ps = sorted({pid[x] for x in e.get("issues", []) if pid.get(x)})
+            if not ps:
+                continue
+            if e.get("principle_ids") != ps:
+                e["principle_ids"] = ps
+                changes.append(f"{e['id']}: principle_ids = {ps}")
+            one = ps[0] if len(ps) == 1 else None
+            if e.get("principle_id") != one:
+                if one:
+                    e["principle_id"] = one
+                else:
+                    e.pop("principle_id", None)
+                changes.append(f"{e['id']}: principle_id = {one}")
     if changes:
         (HERE / "guide.json").write_text(json.dumps(G, indent=1, ensure_ascii=False) + "\n")
         subprocess.run([sys.executable, str(HERE / "build.py")], check=True)

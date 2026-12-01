@@ -1,10 +1,10 @@
 {
  "title": "CRM guidance: what works and what does not",
- "updated": "2026-12-01T13:49Z",
+ "updated": "2026-12-01T13:50Z",
  "edition": "First edition, 1 Dec 2026",
  "newest_user_evidence": "1 Dec 2026: cl-1.crm.sherpa's recheck on CRM v0.1.92 (seven walk fixes verified, three still open, three new lessons; theme 9), and Dinis's own notes on the CRM (cl-1.crm.design's ledger, theme 10).",
  "next": "Find your role below (dev, design, onboarding, agents) and read the entries marked bad or does not work first: each says what to do instead.",
- "read_from": "Site__Agent__Design dev at 7007627 (including the issues ledger); AgentiCCells__Cell__Email work/crm.dev.a at 7bba40a; Site__Agent__Conductor dev (conductor.crm's learnings); Site__Agent__Sherpa dev at 37e7524 (walks 01 and 02, recheck 01); the live /rules/, /join/, /articles/ and /admin/ on 1 Dec 2026.",
+ "read_from": "Site__Agent__Design dev at c5b958f (including the issues ledger); AgentiCCells__Cell__Email work/crm.dev.a at 7bba40a; Site__Agent__Conductor dev (conductor.crm's learnings); Site__Agent__Sherpa dev at 37e7524 (walks 01 and 02, recheck 01); the live /rules/, /join/, /articles/ and /admin/ on 1 Dec 2026.",
  "not_yet": "QA's bug reports and cl-1.crm.design's own reviews: none are written yet. They will be folded in as they report.",
  "refs": {
   "R1": [
@@ -999,7 +999,11 @@
      ],
      "issues": [
       "crm-ux-008"
-     ]
+     ],
+     "principle_ids": [
+      "p-one-label-one-target"
+     ],
+     "principle_id": "p-one-label-one-target"
     },
     {
      "id": "G75",
@@ -1014,22 +1018,30 @@
      ],
      "issues": [
       "crm-ux-007"
-     ]
+     ],
+     "principle_ids": [
+      "p-nothing-wider-than-the-viewport"
+     ],
+     "principle_id": "p-nothing-wider-than-the-viewport"
     },
     {
      "id": "G76",
      "guidance": "Name doors by who walks through them; an advanced page opens with a line sending the wrong reader to the right page",
-     "verdict": "bad, fixed (v0.1.92)",
-     "why": "\"Open your vault\" asks for a vault key, a mail twin key and an access token an invitee does not have; the invitee's door is You. Fix: rename to \"Open with a vault key\", move it below You, and start the page with \"Invited by someone? You do not need anything on this page.\" Fixed on v0.1.92: the menu says \"Open with a vault key\" and the page opens with a line for invitees ([Recheck1]).",
+     "verdict": "bad, mostly fixed (v0.1.96)",
+     "why": "\"Open your vault\" asks for a vault key, a mail twin key and an access token an invitee does not have; the invitee's door is You. Fix: rename to \"Open with a vault key\", move it below You, and start the page with \"Invited by someone? You do not need anything on this page.\" Fixed on v0.1.92: the menu says \"Open with a vault key\" and the page opens with a line for invitees ([Recheck1]). cl-1.crm.design (ledger c5b958f, v0.1.96): applied only in part: renamed, but still in the main menu rather than folded below You, so not verified.",
      "example": "[4-open-your-vault-phone.jpg](https://github.com/SovereignWebsite/Site__Agent__Sherpa/blob/dev/site/factory/dinis-cruz/cl-1/cl-1.crm.sherpa/walks/2026-12-01__cold-walk-01/4-open-your-vault-phone.jpg), now: [4-open-phone.jpg](https://github.com/SovereignWebsite/Site__Agent__Sherpa/blob/dev/site/factory/dinis-cruz/cl-1/cl-1.crm.sherpa/walks/2026-12-01__recheck-01-v0.1.92/4-open-phone.jpg)",
-     "source": "[Walk1] fix 4 (1 Dec); [Recheck1] (1 Dec)",
+     "source": "[Walk1] fix 4 (1 Dec); [Recheck1] (1 Dec); [Ledger] crm-ux-009",
      "for": [
       "design",
       "onboarding"
      ],
      "issues": [
       "crm-ux-009"
-     ]
+     ],
+     "principle_ids": [
+      "p-one-path-for-newcomers"
+     ],
+     "principle_id": "p-one-path-for-newcomers"
     },
     {
      "id": "G77",
@@ -1068,7 +1080,11 @@
      ],
      "issues": [
       "crm-ux-014"
-     ]
+     ],
+     "principle_ids": [
+      "p-show-waits-where-people-look"
+     ],
+     "principle_id": "p-show-waits-where-people-look"
     },
     {
      "id": "G80",
@@ -1084,6 +1100,10 @@
      "issues": [
       "crm-ux-012",
       "crm-ux-013"
+     ],
+     "principle_ids": [
+      "p-inputs-before-submit",
+      "p-sentences-not-data"
      ]
     },
     {
@@ -1112,6 +1132,10 @@
      "issues": [
       "crm-ux-011",
       "crm-ux-015"
+     ],
+     "principle_ids": [
+      "p-answer-on-first-screen",
+      "p-one-primary-action-per-step"
      ]
     },
     {
@@ -1125,7 +1149,14 @@
       "dev",
       "design",
       "onboarding"
-     ]
+     ],
+     "issues": [
+      "crm-ux-019"
+     ],
+     "principle_ids": [
+      "p-one-path-one-set-of-words"
+     ],
+     "principle_id": "p-one-path-one-set-of-words"
     },
     {
      "id": "G90",
@@ -1136,7 +1167,14 @@
      "source": "[Recheck1] (1 Dec)",
      "for": [
       "dev"
-     ]
+     ],
+     "issues": [
+      "crm-ux-020"
+     ],
+     "principle_ids": [
+      "p-errors-say-what-to-do"
+     ],
+     "principle_id": "p-errors-say-what-to-do"
     },
     {
      "id": "G91",
@@ -1148,7 +1186,14 @@
      "for": [
       "onboarding",
       "design"
-     ]
+     ],
+     "issues": [
+      "crm-ux-021"
+     ],
+     "principle_ids": [
+      "p-say-who-and-why"
+     ],
+     "principle_id": "p-say-who-and-why"
     },
     {
      "id": "G92",
@@ -1163,7 +1208,11 @@
      ],
      "issues": [
       "crm-ux-010"
-     ]
+     ],
+     "principle_ids": [
+      "p-task-before-chrome"
+     ],
+     "principle_id": "p-task-before-chrome"
     }
    ]
   },
@@ -1183,7 +1232,11 @@
      ],
      "issues": [
       "crm-ux-001"
-     ]
+     ],
+     "principle_ids": [
+      "p-use-the-width"
+     ],
+     "principle_id": "p-use-the-width"
     },
     {
      "id": "G84",
@@ -1198,7 +1251,11 @@
      ],
      "issues": [
       "crm-ux-002"
-     ]
+     ],
+     "principle_ids": [
+      "p-page-answers-a-question"
+     ],
+     "principle_id": "p-page-answers-a-question"
     },
     {
      "id": "G85",
@@ -1213,7 +1270,11 @@
      ],
      "issues": [
       "crm-ux-003"
-     ]
+     ],
+     "principle_ids": [
+      "p-shape-then-rows-then-detail"
+     ],
+     "principle_id": "p-shape-then-rows-then-detail"
     },
     {
      "id": "G86",
@@ -1228,12 +1289,16 @@
      ],
      "issues": [
       "crm-ux-004"
-     ]
+     ],
+     "principle_ids": [
+      "p-grey-for-least"
+     ],
+     "principle_id": "p-grey-for-least"
     },
     {
      "id": "G87",
      "guidance": "A design is a point of view; a theme is colour and type on top",
-     "verdict": "decided (Dinis), fix new",
+     "verdict": "decided (Dinis), fix proposed",
      "why": "Dinis: \"we need to start supporting at least 5 designs and 5 themes. note that a design is very different from a a theme, each design needs to have it's own north, focus and opinonated view and layouts and visualisations\" Measured: five themes exist (in the top bar); one design. Written up: [a-design-is-not-a-theme.html](https://github.com/SovereignWebsite/Site__Agent__Design/blob/dev/site/designs/crm-tool/articles/a-design-is-not-a-theme.html). Fix: spec of five designs and five themes, with a switcher (next). See also G60 (five designs, not skins).",
      "example": "[designs-and-themes.html](https://github.com/SovereignWebsite/Site__Agent__Design/blob/dev/site/designs/crm-tool/designs-and-themes.html) (five designs, five themes; today's themes are named after designs, the confusion to end)",
      "source": "[Ledger] crm-ux-005, page whole site (1 Dec)",
@@ -1243,7 +1308,11 @@
      ],
      "issues": [
       "crm-ux-005"
-     ]
+     ],
+     "principle_ids": [
+      "p-design-is-not-a-theme"
+     ],
+     "principle_id": "p-design-is-not-a-theme"
     },
     {
      "id": "G88",
@@ -1259,7 +1328,11 @@
      ],
      "issues": [
       "crm-ux-006"
-     ]
+     ],
+     "principle_ids": [
+      "p-one-path-one-set-of-words"
+     ],
+     "principle_id": "p-one-path-one-set-of-words"
     },
     {
      "id": "G93",
@@ -1275,7 +1348,11 @@
      ],
      "issues": [
       "crm-ux-016"
-     ]
+     ],
+     "principle_ids": [
+      "p-proof-in-proportion-to-risk"
+     ],
+     "principle_id": "p-proof-in-proportion-to-risk"
     },
     {
      "id": "G94",
@@ -1290,7 +1367,11 @@
      ],
      "issues": [
       "crm-ux-017"
-     ]
+     ],
+     "principle_ids": [
+      "p-personal-data-in-personal-vault"
+     ],
+     "principle_id": "p-personal-data-in-personal-vault"
     },
     {
      "id": "G95",
@@ -1305,7 +1386,11 @@
      ],
      "issues": [
       "crm-ux-018"
-     ]
+     ],
+     "principle_ids": [
+      "p-more-than-one-factor"
+     ],
+     "principle_id": "p-more-than-one-factor"
     }
    ]
   }
