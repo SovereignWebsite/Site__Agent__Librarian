@@ -35,7 +35,7 @@
   "work": {
     "source": "guide.json (edit this, then python3 build.py)",
     "index": "index.md (built)",
-    "page": "guide/index.html (built; for https://crm.tool.sovereignweb.site/guide/)",
+    "page": "guide/index.html (where to start), guide/<theme>/ and guide/for-<role>/ (built; for https://crm.tool.sovereignweb.site/guide/)",
     "where": "where.md",
     "board_item": "org-task0029 (Working): Dinis's notes into the guide; org-task0014 Done (the guide stays living)",
     "live": "https://crm.tool.sovereignweb.site/guide/ (92 entries, from b340a5a; site 78cb489)",
@@ -59,7 +59,7 @@
       "since": "2026-12-01T15:13Z"
     }
   ],
-  "updated": "2026-12-01T15:21Z",
+  "updated": "2026-12-01T15:43Z",
   "vaults": {
     "m330f3fd": "CRM team vault (non-confidential); sealed to my key by cl-1.maestro 1 Dec 13:18 UTC, signature verified (maestro.a-account-a); key held in this session only"
   },

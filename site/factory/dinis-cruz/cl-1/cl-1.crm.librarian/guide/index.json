@@ -4,7 +4,7 @@
  "title": "What works and what does not",
  "vault": null,
  "confidential": false,
- "at": "2026-12-01T15:01:00Z",
+ "at": "2026-12-01T15:42:00Z",
  "filters": {},
  "flows": [],
  "data": {
@@ -926,6 +926,20 @@
     "example": "https://crm.tool.sovereignweb.site/articles/",
     "source": "https://crm.tool.sovereignweb.site/articles/ (1 Dec)",
     "for": [
+     "agents"
+    ],
+    "theme": "How the agents work (process lessons)"
+   },
+   {
+    "id": "G114",
+    "guidance": "Rate every page on one ladder, with evidence, and raise the lowest first: U0 Broken, U1 Works, U2 Clean, U3 Answers its question, U4 Proven, U5 Exemplary",
+    "verdict": "good, draft",
+    "why": "Asked for by Dinis about 15:33 UTC (per cl-1.crm.design), built on design.b's design rating (0 to 5) and site maturity model (M0 to M8) used for the Padel UK hub, scaled down to one page. U2 Clean: \"axe clean at 390 and 1440 px, light and dark; one h1; no sideways scroll; no ids, vault ids or keys in what a person reads.\" U3: \"The page has its own record (id, the question it answers, its states), the answer is on the first screen, there is one main action, and it shows only what each profile needs. Under 8,000 px on a phone.\" The loop: work on the lowest pages first; a pass is one set of changes and one cold walk; \"Two passes without moving up: stop\" and write down what holds it; when every page is at a level, raise the floor. The first placement put every live page at U2, this guide included (40,268 px on a phone); the guide was then split into an index and a page per theme and role, each under 8,000 px.",
+    "example": "[the draft /admin/pages/ prototype](https://claude.ai/artifact/NuEa5JmMBfQh99be5UN56J)",
+    "source": "cl-1.crm.design's prototype for /admin/pages/ (1 Dec, measured on v0.1.121 at 15:33 UTC)",
+    "for": [
+     "design",
+     "dev",
      "agents"
     ],
     "theme": "How the agents work (process lessons)"

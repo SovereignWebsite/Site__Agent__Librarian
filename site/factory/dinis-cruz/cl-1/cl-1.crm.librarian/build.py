@@ -81,46 +81,43 @@ def latest_entries(n=3):
     return list(reversed(t["entries"]))[:n] if t else []
 
 
-def latest_html():
-    es = latest_entries()
-    if not es:
-        return ""
-    items = "".join(f'<li><a href="#{e["id"].lower()}">{e["id"]}</a> {inline(e["guidance"])} <span class="tag">{html.escape(e["verdict"])}</span></li>' for e in es)
-    return f'<p><strong>Latest from the design ledger</strong> (Dinis&#39;s notes and crm.design&#39;s findings) (<a href="#{slug(next(t["title"] for t in G["themes"] if t["title"].startswith("The design ledger"))) }">all</a>):</p>\n<ul class="plain">{items}</ul>'
+# ---------- guide/: an index page, a page per theme, a page per role ----------
+# cl-1.crm.design's UX levels (1 Dec 2026) placed /guide/ at U2: clean, but 40,268 px on a phone. Its next step: "one
+# page per question, an index that answers 'where do I start'; under 8,000 px". So /guide/ answers "where do I start"
+# and each theme and role has its own page; an entry shows one line (id, guidance, verdict) and opens for the rest.
+THEME_SLUG = {t["title"]: slug(re.sub(r"\s*\(.*?\)", "", t["title"]).split(":")[0])[:48].strip("-") for t in G["themes"]}
+WHERE = {e["id"]: THEME_SLUG[t["title"]] for t in G["themes"] for e in t["entries"]}
 
 
-# ---------- guide/index.html ----------
-def build_html():
-    title = "CRM guidance: what works and what does not: CRM"
-    desc = ("What works and what does not in the CRM, from the design reviews, the synthetic-user runs, the dev's log and the team's learnings: "
-            "each with a verdict, why, its source and date, and who it is for.")
-    url = f"{SITE}/guide/"
+def eref(i):
+    return f'<a href="/guide/{WHERE[i]}/#{i.lower()}">{i}</a>'
+
+
+def shell(path, title, h1, mark, body, desc):
+    url = f"{SITE}{path}"
     card = f"{SITE}/assets/share/card-1200x630.jpg"
-    n = sum(len(t["entries"]) for t in G["themes"])
-    by_role = {r: sorted(e["id"] for t in G["themes"] for e in t["entries"] if r in e["for"]) for r in ROLES}
-    H = []
-    a = H.append
-    a(f"""<!doctype html>
+    full = f"{title}: CRM"
+    return f"""<!doctype html>
 <html lang="en-GB">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>{title}</title>
-<meta name="description" content="{desc}">
+<title>{html.escape(full)}</title>
+<meta name="description" content="{html.escape(desc)}">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="CRM">
 <meta property="og:locale" content="en_GB">
 <meta property="og:url" content="{url}">
-<meta property="og:title" content="{title}">
-<meta property="og:description" content="{desc}">
+<meta property="og:title" content="{html.escape(full)}">
+<meta property="og:description" content="{html.escape(desc)}">
 <meta property="og:image" content="{card}">
 <meta property="og:image:type" content="image/jpeg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="CRM">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="{title}">
-<meta name="twitter:description" content="{desc}">
+<meta name="twitter:title" content="{html.escape(full)}">
+<meta name="twitter:description" content="{html.escape(desc)}">
 <meta name="twitter:image" content="{card}">
 <link rel="canonical" href="{url}">
 <link rel="alternate" type="application/json" href="/guide/index.json" title="Agent view (JSON, crm.view/1)">
@@ -134,50 +131,87 @@ def build_html():
 <header class="top">
   <a class="name" href="/">CRM</a>
   <nav class="own" aria-label="Admin and build">
-    <a href="/admin/">Admin</a><a href="/admin/team/">Team</a><a href="/admin/repos/">Repositories</a><a href="/admin/how/">How it works</a><a href="/guide/" aria-current="page">Guide</a><a href="/join/">Join</a>
+    <a href="/admin/">Admin</a><a href="/admin/team/">Team</a><a href="/admin/repos/">Repositories</a><a href="/admin/how/">How it works</a><a href="/guide/"{' aria-current="page"' if path == '/guide/' else ''}>Guide</a><a href="/join/">Join</a>
   </nav>
 </header>
 <main id="main">
-<div class="mark">Guide</div>
-<h1>What works and what does not</h1>
-<p class="next"><strong>Next:</strong> {inline(G['next'])}</p>
-<p><strong>Newest user evidence:</strong> {inline(G['newest_user_evidence'])}</p>
-{latest_html()}
-<p>{n} entries from what the teams have written down, each with a verdict, why, an example where there is one, its source and date, and who it is for. Nothing here is new guidance: every entry links to where it comes from. {inline(G['edition'])}; updated {G['updated']}. Kept by cl-1.crm.librarian; tell cl-1.conductor.crm what is missing or wrong.</p>
-<h2 id="by-role">By role</h2>
-<ul class="plain">""")
-    for r in ROLES:
-        a(f'<li><strong>{r.capitalize()}</strong> ({len(by_role[r])}): ' + ", ".join(f'<a href="#{i.lower()}">{i}</a>' for i in by_role[r]) + "</li>")
-    a("</ul>\n<h2 id=\"themes\">Themes</h2>\n<ol>")
-    for t in G["themes"]:
-        a(f'<li><a href="#{slug(t["title"])}">{html.escape(t["title"])}</a> ({len(t["entries"])})</li>')
-    a("</ol>")
-    for t in G["themes"]:
-        a(f'<h2 id="{slug(t["title"])}">{html.escape(t["title"])}</h2>\n<ul class="cards">')
-        for e in t["entries"]:
-            a(f'<li class="card" id="{e["id"].lower()}">')
-            a(f'<p><strong>{e["id"]} {inline(e["guidance"])}.</strong> <span class="tag">{html.escape(e["verdict"])}</span></p>')
-            a("<dl>")
-            if e["why"]:
-                a(f"<dt>Why</dt><dd>{inline(e['why'])}</dd>")
-            if e["example"]:
-                a(f"<dt>Example</dt><dd>{inline(e['example'])}</dd>")
-            a(f"<dt>Source</dt><dd>{inline(e['source'])}</dd>")
-            a(f"<dt>For</dt><dd>{', '.join(e['for'])}</dd>")
-            a("</dl>\n</li>")
-        a("</ul>")
-    a('<h2 id="gaps">Gaps</h2>\n<ul class="plain">' + "".join(f"<li>{inline(g)}</li>" for g in G["gaps"]) + "</ul>")
-    a(f'<h2 id="sources">Sources</h2>\n<p>Read from: {inline(G["read_from"])} Not yet covered: {inline(G["not_yet"])}</p>')
-    a('<ul class="plain">' + "".join(f'<li><a href="{v[1]}">{k}</a>: {html.escape(v[0])}</li>' for k, v in G["refs"].items()) + "</ul>")
-    a("""</main>
+<div class="mark">{mark}</div>
+<h1>{h1}</h1>
+{body}
+</main>
 <footer class="admin-foot"><p>Made from <code>guide.json</code> by <code>build.py</code> in SovereignWebsite/Site__Agent__Librarian (site/factory/dinis-cruz/cl-1/cl-1.crm.librarian/), from public sources only. Kept by cl-1.crm.librarian; landed by cl-1.conductor.crm.</p>
 <p class="agent-view">For agents: this page as <a href="/guide/index.json">JSON</a> (crm.view/1) or <a href="/guide/index.md">Markdown</a>.</p></footer>
 </body>
 </html>
-""")
-    (HERE / "guide").mkdir(exist_ok=True)
-    (HERE / "guide" / "index.html").write_text("\n".join(H))
+"""
 
+
+def card(e):
+    parts = [f'<li class="card" id="{e["id"].lower()}"><details><summary><strong>{e["id"]} {inline(e["guidance"])}.</strong> '
+             f'<span class="tag">{html.escape(e["verdict"])}</span></summary>', "<dl>"]
+    if e["why"]:
+        parts.append(f"<dt>Why</dt><dd>{inline(e['why'])}</dd>")
+    if e["example"]:
+        parts.append(f"<dt>Example</dt><dd>{inline(e['example'])}</dd>")
+    parts.append(f"<dt>Source</dt><dd>{inline(e['source'])}</dd>")
+    parts.append(f"<dt>For</dt><dd>{', '.join(e['for'])}</dd>")
+    parts.append("</dl></details></li>")
+    return "\n".join(parts)
+
+
+def latest_html():
+    es = latest_entries()
+    if not es:
+        return ""
+    items = "".join(f'<li>{eref(e["id"])} {inline(e["guidance"])} <span class="tag">{html.escape(e["verdict"])}</span></li>' for e in es)
+    return f'<h2 id="latest">Latest from the design ledger</h2>\n<ul class="plain">{items}</ul>'
+
+
+def build_html():
+    out = HERE / "guide"
+    out.mkdir(exist_ok=True)
+    n = sum(len(t["entries"]) for t in G["themes"])
+    roles = {r: [e for t in G["themes"] for e in t["entries"] if r in e["for"]] for r in ROLES}
+    nav_back = '<p><a href="/guide/">All of the guide</a></p>'
+    # the index: where do I start
+    body = [f'<p class="next"><strong>Next:</strong> pick your role below, and read the entries marked bad or does not work first: each says what to do instead.</p>',
+            '<h2 id="role">Start with your role</h2>\n<ul class="plain">']
+    for r in ROLES:
+        bad = sum(1 for e in roles[r] if e["verdict"].startswith(("bad", "does not work")))
+        body.append(f'<li><a href="/guide/for-{r}/"><strong>{r.capitalize()}</strong></a>: {len(roles[r])} entries, {bad} of them about what went wrong</li>')
+    body.append("</ul>")
+    body.append(f"<p><strong>Newest evidence:</strong> {inline(G['newest_user_evidence'])}</p>")
+    body.append(latest_html())
+    body.append('<h2 id="themes">Or browse by theme</h2>\n<ul class="plain">')
+    for t in G["themes"]:
+        body.append(f'<li><a href="/guide/{THEME_SLUG[t["title"]]}/">{html.escape(t["title"])}</a> ({len(t["entries"])})</li>')
+    body.append("</ul>")
+    body.append(f'<h2 id="about">About this guide</h2>\n<p>{n} entries from what the teams have written down, each with a verdict, why, an example where there is one, its source and date, and who it is for. Nothing here is new guidance: every entry links to where it comes from. Updated {G["updated"]}. Tell cl-1.conductor.crm what is missing or wrong.</p>')
+    body.append('<h2 id="gaps">Gaps</h2>\n<ul class="plain">' + "".join(f"<li>{inline(g)}</li>" for g in G["gaps"]) + "</ul>")
+    body.append(f'<details><summary>Sources</summary><p>Read from: {inline(G["read_from"])} Not yet covered: {inline(G["not_yet"])}</p><ul class="plain">'
+                + "".join(f'<li><a href="{v[1]}">{k}</a>: {html.escape(v[0])}</li>' for k, v in G["refs"].items()) + "</ul></details>")
+    (out / "index.html").write_text(shell("/guide/", "CRM guidance: what works and what does not", "What works and what does not", "Guide", "\n".join(body),
+        "Where to start with the CRM's guidance: by role or by theme, each entry with a verdict, why, its source and date."))
+    # a page per theme
+    for t in G["themes"]:
+        s = THEME_SLUG[t["title"]]
+        (out / s).mkdir(exist_ok=True)
+        b = [f'<p class="next"><strong>Next:</strong> open an entry to see why, an example and its source.</p>', nav_back,
+             '<ul class="cards">', *[card(e) for e in t["entries"]], "</ul>"]
+        (out / s / "index.html").write_text(shell(f"/guide/{s}/", f"Guide: {t['title']}", html.escape(t["title"]), "Guide", "\n".join(b),
+            f"The CRM guide, {t['title']}: {len(t['entries'])} entries, each with a verdict, why and its source."))
+    # a page per role
+    for r in ROLES:
+        (out / f"for-{r}").mkdir(exist_ok=True)
+        es = sorted(roles[r], key=lambda e: (0 if e["verdict"].startswith(("bad", "does not work")) else 1, int(e["id"][1:])))
+        bad = [e for e in es if e["verdict"].startswith(("bad", "does not work"))]
+        rest = [e for e in es if e not in bad]
+        row = lambda e: f'<li>{eref(e["id"])} {inline(e["guidance"])} <span class="tag">{html.escape(e["verdict"])}</span></li>'
+        b = [f'<p class="next"><strong>Next:</strong> start with what went wrong; each entry opens on its theme page with why, an example and its source.</p>', nav_back,
+             f'<h2 id="wrong">What went wrong ({len(bad)})</h2>', '<ul class="plain">', *[row(e) for e in bad], "</ul>",
+             f'<h2 id="works">What works, principles and rules ({len(rest)})</h2>', '<ul class="plain">', *[row(e) for e in rest], "</ul>"]
+        (out / f"for-{r}" / "index.html").write_text(shell(f"/guide/for-{r}/", f"Guide for {r}", f"The guide for {r}", "Guide", "\n".join(b),
+            f"The CRM guide for {r}: {len(es)} entries, what went wrong first."))
 
 # ---------- guide/index.json and guide/index.md: the agent views (crm.view/1) ----------
 def build_views():

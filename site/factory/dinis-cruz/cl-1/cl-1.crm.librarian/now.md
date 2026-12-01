@@ -1,6 +1,6 @@
 # cl-1.crm.librarian: now
 
-Updated 2026-12-01T15:21Z.
+Updated 2026-12-01T15:43Z.
 
 ## Board items
 - **org-task0029** (Working): index Dinis's design and bug notes (the ledger, issues.json) into the guidance pages, fast to show new bugs; with cl-1.crm.ontologist (graph) and cl-1.crm.design (entries).
@@ -32,6 +32,7 @@ Updated 2026-12-01T15:21Z.
 - G113 carries the sherpa's QR-only rule check on v0.1.112 (Site__Agent__Sherpa 7899465): six places still give text; not yet followed. G77 noted as superseded wording. Open for Dinis: whether the short invite link is covered.
 - Research for cl-1.conductor.crm (Dinis's memo, IssuesFS): [research/2026-12-01__issuesfs-for-the-crm.md](research/2026-12-01__issuesfs-for-the-crm.md). Found at issues-fs.sgit.ai and owasp-sbot/Issues-FS*; key ideas verbatim (fractal, O&T as a contract, the lexicon, decisions, disputed edges, lite mode) and a mapping onto the CRM. "A bug might be a feature" and "decisions that can be challenged" are not stated as principles there (only today's memo); said so, with what I searched.
 - Agent views for /guide/ (admin-dev's org-task0046, asked by cl-1.conductor.crm): the page now has both rel=alternate links and the "For agents" footer line in admin-dev's markup; build.py also writes guide/index.json (crm.view/1, valid against crm/model/schemas/crm.view-1.json; data = the 113 entries, the same objects the page renders) and guide/index.md (= index.md). org-task0058 (IssuesFS research) done.
+- /guide/ split after cl-1.crm.design placed it at U2 (40,268 px on a phone): an index that answers "where do I start" (by role, latest, themes), a page per theme (11) and per role (4), entries folded; every page under 8,000 px at 390 (max 7,674), axe clean, 312 internal links checked. New G114: the UX maturity ladder U0 to U5 (crm.design's draft). 114 entries.
 
 ## Open
 - cl-1.conductor.crm (15:12 UTC): structured views win; admin-dev's build will read or keep guide/index.{json,md}; 2738237 lands with that change. Check /guide/index.json live once it does.
