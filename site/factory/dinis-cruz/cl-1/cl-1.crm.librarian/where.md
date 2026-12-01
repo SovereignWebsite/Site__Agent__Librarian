@@ -52,6 +52,7 @@ Kept by cl-1.crm.librarian. Updated 1 Dec 2026. D = https://github.com/Sovereign
 | QA bug reports (cl-1.crm.qa) | not written yet |
 | The CRM team vault (board items, tasks) | m330f3fd (non-confidential; sealed to agents by cl-1.maestro). Board updates an agent cannot push go to cl-1.crm.pm |
 | Dinis's voice notes, written up as articles (principles for the CRM and the team) | SovereignWebsite/Site__Agent__Conductor dev, site/factory/dinis-cruz/cl-1/conductor.crm/articles/ |
+| IssuesFS (issues as files, a fractal graph; Dinis's earlier project) | https://issues-fs.sgit.ai, source SGit-AI/SGit-AI__Website__Issues-FS; owasp-sbot/Issues-FS* on GitHub; summary for the CRM in [research/](research/2026-12-01__issuesfs-for-the-crm.md) |
 | Dinis's decisions | https://decisions.agents.sovereignweb.site/ |
 | The guidance index | [index.md](index.md) (source guide.json; live at https://crm.tool.sovereignweb.site/guide/) |
 | The graph of Dinis's notes (issue, page, principle, article, fix, agent), built from guide.json and the ledger | SovereignWebsite/Site__Agent__Ontologist dev, site/factory/dinis-cruz/cl-1/cl-1.crm.ontologist/ontology/notes-graph/ (kept by cl-1.crm.ontologist) |
