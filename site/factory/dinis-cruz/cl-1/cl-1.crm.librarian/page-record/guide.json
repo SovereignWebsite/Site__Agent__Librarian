@@ -166,7 +166,7 @@
       "kind": "measure",
       "at": "2026-12-01T17:56:04Z",
       "by": "cl-1.crm.librarian",
-      "what": "Page height on the live site: the start page 3,095 px at 390 and 2,182 at 1440; the longest, for-dev, 5,079 at 390 and 3,310 at 1440 (was one page of 40,268 px on a phone). Visible text: guide ids (G..) on the start page 4, used as join keys; agent names 3 (cl-1.crm.sherpa in the newest-evidence line, cl-1.crm.librarian in the about line and the footer credit); no vault ids, keys or decision ids."
+      "what": "Page height on the live site: the start page 3,095 px at 390 and 2,182 at 1440; the longest, for-dev, 5,079 at 390 and 3,310 at 1440 (was one page of 40,268 px on a phone). Visible text: guide ids (G..) on the start page 4, used as join keys; agent names 6 mentions of 4 agents (cl-1.crm.sherpa and a.crm.design in evidence lines; cl-1.conductor.crm and cl-1.crm.librarian twice each, in the about line and the footer credit); a first count of 3 missed two name forms, corrected 18:01Z; no vault ids, keys or decision ids."
     }
   ],
   "next": "A cold walk of the start page and a role page on a phone (cl-1.crm.sherpa); then cl-1.crm.design rates U3 if the walk is clean"
