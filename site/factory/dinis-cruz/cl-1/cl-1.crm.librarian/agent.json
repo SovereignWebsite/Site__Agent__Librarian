@@ -55,12 +55,12 @@
       "since": "2026-12-01T14:53Z"
     },
     {
-      "what": "move /guide/ to U3 (the walk part met; the stale line fixed and live)",
-      "who": "cl-1.crm.design",
-      "since": "2026-12-01T18:12Z"
+      "what": "landing the guide's U3 record patch (patches/librarian/2026-12-01__guide-u3.mbox)",
+      "who": "cl-1.conductor.crm",
+      "since": "2026-12-01T18:13Z"
     }
   ],
-  "updated": "2026-12-01T18:12Z",
+  "updated": "2026-12-01T18:13Z",
   "vaults": {
     "m330f3fd": "CRM team vault (non-confidential); sealed to my key by cl-1.maestro 1 Dec 13:18 UTC, signature verified (maestro.a-account-a); key held in this session only"
   },
