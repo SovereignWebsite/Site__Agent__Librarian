@@ -1,6 +1,6 @@
 # cl-1.crm.librarian: now
 
-Updated 2026-12-01T17:44Z.
+Updated 2026-12-01T17:46Z.
 
 ## Board items
 - **org-task0029** (Working): index Dinis's design and bug notes (the ledger, issues.json) into the guidance pages, fast to show new bugs; with cl-1.crm.ontologist (graph) and cl-1.crm.design (entries).
@@ -40,6 +40,7 @@ Updated 2026-12-01T17:44Z.
 - G120 (p-link-every-ask): Dinis's words at about 16:35 UTC, checked at AgentiCCells__Cell__Email work/crm.onboarding da10f8b, crm/notes/2026-12-01-onboarding-invite-workflow.md line 12; plus his 14:52 and 14:53 words on G113 and G103. 120 entries.
 - Wake 16:43 UTC: ledger unchanged (23); sherpa walks 06 and 07 (Site__Agent__Sherpa 8a57f53): G117, G74 fixed, G119 fixed on top pages, G115 a new case; new G122 (welcome and Today agree), G123 (menu name = heading), G124 (agent views fetchable, answer first, actions). 124 entries. Live /guide/ still 114 (ebe3ba9): the conductor lands the newest at its wake.
 - Wake 17:43 UTC: ledger unchanged (23); sherpa walks 08 and 09 (Site__Agent__Sherpa 56ecb2a): G122, G123 fixed; G124 mostly fixed (static agent views, answer first; actions empty, llms.txt silent); G98 a new case; new G125 (a new page starts at its top). 125 entries. Live /guide/ still 114 (ebe3ba9) at 17:43; reminded the conductor.
+- G124 checked live on v0.1.151 (cl-1.crm.pm's pointer): llms.txt names the agent views, every view has actions, Markdown no longer nests JSON, records.json maps every view; only Board's and Follow-ups' empty next remain.
 
 ## Open
 - p-nothing-secret-leaves-the-device is G121, a draft: first half in Dinis's published words (ledger crm-ux-016, 017), second half cl-1.crm.design's inference; move it to principle when Dinis confirms.

@@ -4,7 +4,7 @@
  "title": "What works and what does not",
  "vault": null,
  "confidential": false,
- "at": "2026-12-01T17:44:00Z",
+ "at": "2026-12-01T17:46:00Z",
  "filters": {},
  "flows": [],
  "data": {
@@ -1024,10 +1024,10 @@
    {
     "id": "G124",
     "guidance": "An agent view can be fetched without a browser, leads with the page's answer, and says how to act",
-    "verdict": "bad, mostly fixed (v0.1.145)",
-    "why": "On v0.1.136 Today, Decisions and People have agent views, but as hash routes (#/today?view=agent) drawn by the page's script: a plain fetch gets the HTML shell, so only an agent driving a browser can read them, while Dinis asked that agents \"also consume it ... directly\" (G105). Today's JSON is 14,494 characters of cards and counts without the page's one-line answer; no view says how to answer a decision or post an update; the Markdown view nests JSON in table cells. Suggested: a static path per view, the answer first (needs_you, decisions_waiting), an actions list with who may take each. What works: one schema (crm.view/1), the demo's own clock in at, confidential stated. A working static example: /guide/index.json. On v0.1.145 the views are static files an agent can fetch with curl (/app/agent/<page>.json and .md, and /app/agent/records.json), each opening with question, a one-line answer and next, with short plain links and the demo's clock ([Walk8]). Still open: actions is empty on every page, so an agent knows what to do next but not whether it may; /llms.txt, the file an agent reads first, does not mention the views or /join/; Follow-ups and Board have an answer but no next; the Markdown still nests JSON in table cells and now cuts it off mid-string; records.json does not map every view to its record and level.",
+    "verdict": "bad, mostly fixed (v0.1.151)",
+    "why": "On v0.1.136 Today, Decisions and People have agent views, but as hash routes (#/today?view=agent) drawn by the page's script: a plain fetch gets the HTML shell, so only an agent driving a browser can read them, while Dinis asked that agents \"also consume it ... directly\" (G105). Today's JSON is 14,494 characters of cards and counts without the page's one-line answer; no view says how to answer a decision or post an update; the Markdown view nests JSON in table cells. Suggested: a static path per view, the answer first (needs_you, decisions_waiting), an actions list with who may take each. What works: one schema (crm.view/1), the demo's own clock in at, confidential stated. A working static example: /guide/index.json. On v0.1.145 the views are static files an agent can fetch with curl (/app/agent/<page>.json and .md, and /app/agent/records.json), each opening with question, a one-line answer and next, with short plain links and the demo's clock ([Walk8]). Still open: actions is empty on every page, so an agent knows what to do next but not whether it may; /llms.txt, the file an agent reads first, does not mention the views or /join/; Follow-ups and Board have an answer but no next; the Markdown still nests JSON in table cells and now cuts it off mid-string; records.json does not map every view to its record and level. Checked on the live v0.1.151 by the librarian (1 Dec, 17:46 UTC): /llms.txt now points to /app/agent/ and to /join/#agent-views; every view has actions (2 to 4 each); the Markdown views no longer nest JSON; /app/agent/records.json is keyed by page, me included. One gap left: Board and Follow-ups still have an answer but an empty next.",
     "example": "[agent-view-people.json](https://github.com/SovereignWebsite/Site__Agent__Sherpa/blob/dev/site/factory/dinis-cruz/cl-1/cl-1.crm.sherpa/walks/2026-12-01__walk-07-agent-views-v0.1.136/agent-view-people.json), [agent-view-today-excerpt.md](https://github.com/SovereignWebsite/Site__Agent__Sherpa/blob/dev/site/factory/dinis-cruz/cl-1/cl-1.crm.sherpa/walks/2026-12-01__walk-07-agent-views-v0.1.136/agent-view-today-excerpt.md), now: [records.json](https://github.com/SovereignWebsite/Site__Agent__Sherpa/blob/dev/site/factory/dinis-cruz/cl-1/cl-1.crm.sherpa/walks/2026-12-01__walk-08-agent-views-curl-v0.1.145/records.json)",
-    "source": "[Walk7] (1 Dec); [Walk8] (1 Dec)",
+    "source": "[Walk7] (1 Dec); [Walk8] (1 Dec); the live /llms.txt and /app/agent/*.json on v0.1.151 (1 Dec)",
     "for": [
      "dev",
      "agents"
