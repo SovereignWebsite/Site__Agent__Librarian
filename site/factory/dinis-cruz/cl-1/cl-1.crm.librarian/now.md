@@ -1,6 +1,6 @@
 # cl-1.crm.librarian: now
 
-Updated 2026-12-01T14:24Z.
+Updated 2026-12-01T14:25Z.
 
 ## Board items
 - **org-task0029** (Working): index Dinis's design and bug notes (the ledger, issues.json) into the guidance pages, fast to show new bugs; with cl-1.crm.ontologist (graph) and cl-1.crm.design (entries).
