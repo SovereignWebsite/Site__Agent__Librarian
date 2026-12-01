@@ -1,6 +1,6 @@
 {
  "title": "CRM guidance: what works and what does not",
- "updated": "2026-12-01T14:24Z",
+ "updated": "2026-12-01T15:00Z",
  "edition": "First edition, 1 Dec 2026",
  "newest_user_evidence": "1 Dec 2026: cl-1.crm.sherpa's walk 03, the invitee path cold on CRM v0.1.103 (theme 9), and the design ledger (Dinis's notes and cl-1.crm.design's findings, theme 10); and Dinis's two voice notes of 1 Dec, written up as articles (theme 11).",
  "next": "Find your role below (dev, design, onboarding, agents) and read the entries marked bad or does not work first: each says what to do instead.",
@@ -1162,7 +1162,7 @@
      "id": "G89",
      "guidance": "When a fix changes what a step says, check the next step agrees",
      "verdict": "bad, regressed (v0.1.103)",
-     "why": "After the fix, step 1 says a link comes back; step 2 still says \"When the QR code comes back\", and \"Your vaults\" still says to drop what comes back. A reader holding a link does not know which of five inputs to use, or that tapping the link should be enough. Still open on v0.1.96, waiting on org-task0033 ([Recheck2]). Fixed on v0.1.99: step 2 is \"Open what comes back\", link first, and \"Your vaults\" says \"open the link that comes back (2)\" ([Recheck3]). Regressed on v0.1.103: the new 1-2-3 stepper renumbered the steps (1 make, 2 send, 3 open), but \"Your vaults\" still says \"send your key (1), then open the link that comes back (2)\" and the broken-link message still says \"step 2\". See G100 ([Walk3]).",
+     "why": "After the fix, step 1 says a link comes back; step 2 still says \"When the QR code comes back\", and \"Your vaults\" still says to drop what comes back. A reader holding a link does not know which of five inputs to use, or that tapping the link should be enough. Still open on v0.1.96, waiting on org-task0033 ([Recheck2]). Fixed on v0.1.99: step 2 is \"Open what comes back\", link first, and \"Your vaults\" says \"open the link that comes back (2)\" ([Recheck3]). Regressed on v0.1.103: the new 1-2-3 stepper renumbered the steps (1 make, 2 send, 3 open), but \"Your vaults\" still says \"send your key (1), then open the link that comes back (2)\" and the broken-link message still says \"step 2\". See G100 ([Walk3]). Note: Dinis's rule of 1 Dec about 15:00 UTC (G113) is that hand-overs move as QR pictures only, so the link-first wording suggested here is superseded; the lesson itself stands.",
      "example": "now: [2-after-login-iPhone13.jpg](https://github.com/SovereignWebsite/Site__Agent__Sherpa/blob/dev/site/factory/dinis-cruz/cl-1/cl-1.crm.sherpa/walks/2026-12-01__recheck-03-v0.1.99/2-after-login-iPhone13.jpg), now: [4-after-send-iPhone13-full.jpg](https://github.com/SovereignWebsite/Site__Agent__Sherpa/blob/dev/site/factory/dinis-cruz/cl-1/cl-1.crm.sherpa/walks/2026-12-01__walk-03-invitee-v0.1.103/4-after-send-iPhone13-full.jpg)",
      "source": "[Recheck1] (1 Dec); [Recheck2] (1 Dec); [Recheck3] (1 Dec); [Walk3] (1 Dec)",
      "for": [
@@ -1200,7 +1200,7 @@
      "id": "G91",
      "guidance": "An invite lands on a page that says who invited you and the steps",
      "verdict": "does not work, fixed (v0.1.99)",
-     "why": "The invite link (#/me?invite=...&by=Dinis) lands on the plain Log in page; nothing uses who invited or says the three steps. Suggested: \"Dinis invited you to the CRM team. Three steps, all on this phone...\" Fixed on v0.1.99: \"Dinis invited you to the CRM team. Three steps, all on this phone...\", and \"WhatsApp opens: choose Dinis and press send.\" under the buttons ([Recheck3]).",
+     "why": "The invite link (#/me?invite=...&by=Dinis) lands on the plain Log in page; nothing uses who invited or says the three steps. Suggested: \"Dinis invited you to the CRM team. Three steps, all on this phone...\" Fixed on v0.1.99: \"Dinis invited you to the CRM team. Three steps, all on this phone...\", and \"WhatsApp opens: choose Dinis and press send.\" under the buttons ([Recheck3]). Note: Dinis's rule of 1 Dec about 15:00 UTC (G113) is that hand-overs move as QR pictures only, so the link-first wording suggested here is superseded; the lesson itself stands.",
      "example": "[10-invite-landing-phone.jpg](https://github.com/SovereignWebsite/Site__Agent__Sherpa/blob/dev/site/factory/dinis-cruz/cl-1/cl-1.crm.sherpa/walks/2026-12-01__recheck-01-v0.1.92/10-invite-landing-phone.jpg), now: [1-invite-landing-iPhone13.jpg](https://github.com/SovereignWebsite/Site__Agent__Sherpa/blob/dev/site/factory/dinis-cruz/cl-1/cl-1.crm.sherpa/walks/2026-12-01__recheck-03-v0.1.99/1-invite-landing-iPhone13.jpg)",
      "source": "[Recheck1] (1 Dec); [Recheck3] (1 Dec)",
      "for": [
@@ -1294,7 +1294,7 @@
      "id": "G101",
      "guidance": "Messages point to the path the page now leads with",
      "verdict": "bad",
-     "why": "Step 3 now leads with the link and folds the QR picture under Other ways, but the paste errors still say \"or choose the QR picture\" and \"save the QR picture to Photos\". Suggested: \"Paste the link Dinis sent you first.\" and \"That is not a vault link. Paste the whole link Dinis sent you, or ask him to send it again.\" See G77.",
+     "why": "Step 3 now leads with the link and folds the QR picture under Other ways, but the paste errors still say \"or choose the QR picture\" and \"save the QR picture to Photos\". Suggested: \"Paste the link Dinis sent you first.\" and \"That is not a vault link. Paste the whole link Dinis sent you, or ask him to send it again.\" See G77. Note: Dinis's rule of 1 Dec about 15:00 UTC (G113) is that hand-overs move as QR pictures only, so the link-first wording suggested here is superseded; the lesson itself stands.",
      "example": "",
      "source": "[Walk3] (1 Dec)",
      "for": [
@@ -1631,6 +1631,20 @@
      "example": "",
      "source": "[Heart] (1 Dec)",
      "for": [
+      "agents"
+     ]
+    },
+    {
+     "id": "G113",
+     "guidance": "Hand-overs and keys reach a person as QR pictures only: never a long link or key text",
+     "verdict": "principle (Dinis), in the CLAUDE.md draft awaiting his yes",
+     "why": "Dinis, 1 Dec about 15:00 UTC (via cl-1.crm.onboarding): \"Hand-overs and keys move as QR pictures only. Never give a person a long link or code text.\" No #/me?open= links and no key text in messages, drafts or chat, because they stay in logs; a short plain link to the site is fine. This supersedes the link-first wording suggested in G89, G91 and G101.",
+     "example": "",
+     "source": "Site__Tool__CRM CLAUDE.md draft (cl-1.conductor.crm, incidents/claude-md-draft.md, line 47); CRM team vault history rule 5 (RC-0008); board decision org-dec00027 (1 Dec)",
+     "for": [
+      "dev",
+      "design",
+      "onboarding",
       "agents"
      ]
     }
