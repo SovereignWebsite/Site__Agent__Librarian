@@ -23,7 +23,7 @@ def slug(s):
 # ---------- inline text -> HTML ----------
 LINK = re.compile(r"\[([^\]]+)\]\((https?://[^)\s]+|[a-z][^)\s]*)\)")
 REF = re.compile(r"\[(" + "|".join(re.escape(k) for k in sorted(G["refs"], key=len, reverse=True)) + r")\]")
-URL = re.compile(r"(?<![\"'>=])(https?://[^\s<),;]+[^\s<),;.])")
+URL = re.compile(r"(?<![\"'>=])(https?://[^\s<),;\"']+[^\s<),;.\"'])")
 
 
 def inline(text):
