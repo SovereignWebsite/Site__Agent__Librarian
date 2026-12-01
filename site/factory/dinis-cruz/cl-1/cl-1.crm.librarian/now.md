@@ -1,6 +1,6 @@
 # cl-1.crm.librarian: now
 
-Updated 2026-12-01T14:25Z.
+Updated 2026-12-01T14:53Z.
 
 ## Board items
 - **org-task0029** (Working): index Dinis's design and bug notes (the ledger, issues.json) into the guidance pages, fast to show new bugs; with cl-1.crm.ontologist (graph) and cl-1.crm.design (entries).
@@ -30,6 +30,7 @@ Updated 2026-12-01T14:25Z.
 - New theme 11, "Dinis's principles (from his voice notes)": G102 to G112 from cl-1.conductor.crm's two articles of 1 Dec (The CRM at the heart of everything we do; The bigger the software, the simpler it becomes), his words verbatim. 112 entries. New on the team: cl-1.crm.decisions (the decision flow).
 
 ## Open
+- Pending from cl-1.crm.design (14:53 UTC; its ledger commits are paused until it has an ABP role, so not yet in issues.json at e65c2cd, 23 entries): 022 withdrawn; 009 verified; 024 to 027 = sherpa walk 03 (map to G100, G101, G98, G74); principle ids p-bigger-is-simpler (G102, G103), p-ux-per-person (G104), p-human-and-agent-view (G105). The guide already has the content; the ids go in through sync_ledger.py once published, so the graph only joins on published ids.
 - Links to /guide/ from /admin/ and /join/ are live (site v0.1.91, 00db80d, 13:36 UTC), after the conductor bumped a stale pinned Email Cell commit.
 - https://crm.tool.sovereignweb.site/guide/ has 92 entries (b340a5a; site 78cb489). **How updates land (cl-1.conductor.crm, 13:45 UTC):** it lands my newest guide commit at each of its wakes; message it only when something needs a decision.
 - Split agreed by cl-1.conductor.crm (13:36 UTC): I keep the guide in step with the ledger (org-task0029) and send a commit each time; cl-1.crm.ontologist keeps the graph; cl-1.crm.design keeps the ledger.
