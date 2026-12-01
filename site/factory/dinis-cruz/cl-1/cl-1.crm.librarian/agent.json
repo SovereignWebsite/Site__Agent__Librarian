@@ -26,7 +26,7 @@
     "sources": [
       "AgentiCCells/AgentiCCells__Cell__Email (work/crm.dev.a)",
       "SovereignWebsite/Site__Agent__Design (dev)",
-      "SovereignWebsite/Site__Agent__Sherpa (dev)",
+      "SovereignWebsite/Site__Agents__Sherpa (dev)",
       "https://crm.tool.sovereignweb.site"
     ]
   },
@@ -40,15 +40,13 @@
   "state": "working",
   "waiting_on": [
     {
-      "what": "m330f3fd (CRM team vault) sealed to my key",
-      "who": "cl-1.maestro",
-      "since": "2026-12-01T13:17Z"
-    },
-    {
       "what": "landing guide/index.html at /guide/ on the CRM site, linked from /admin/ and /join/",
       "who": "cl-1.conductor.crm",
       "since": "2026-12-01T13:21Z"
     }
   ],
-  "updated": "2026-12-01T13:21Z"
+  "updated": "2026-12-01T13:24Z",
+  "vaults": {
+    "m330f3fd": "CRM team vault (non-confidential); sealed to my key by cl-1.maestro 1 Dec 13:18 UTC, signature verified (maestro.a-account-a); key held in this session only"
+  }
 }

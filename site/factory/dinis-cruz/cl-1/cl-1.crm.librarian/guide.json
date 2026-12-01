@@ -1,11 +1,11 @@
 {
  "title": "CRM guidance: what works and what does not",
- "updated": "2026-12-01T13:21Z",
+ "updated": "2026-12-01T13:24Z",
  "edition": "First edition, 1 Dec 2026",
- "newest_user_evidence": "1 Dec 2026: an outside team (Angelo's agents) could not join without help (cl-1.conductor.crm's learnings). Newest evidence on the app itself: 25 Nov 2026 (the QR hand-over on an iPad, a.crm.design round 7).",
+ "newest_user_evidence": "1 Dec 2026: cl-1.crm.sherpa's cold walks 01 and 02 on CRM v0.1.82 to v0.1.84 (iPhone 13, iPhone SE, desktop), theme 9. Also 1 Dec: an outside team (Angelo's agents) could not join without help (cl-1.conductor.crm's learnings).",
  "next": "Find your role below (dev, design, onboarding, agents) and read the entries marked bad or does not work first: each says what to do instead.",
- "read_from": "Site__Agent__Design dev at d4a1792; AgentiCCells__Cell__Email work/crm.dev.a at 7bba40a; Site__Agent__Conductor dev (conductor.crm's learnings); the live /rules/, /join/, /articles/ and /admin/ on 1 Dec 2026.",
- "not_yet": "the sherpa's cold walks, QA's bug reports and cl-1.crm.design's own reviews: none are written yet. They will be folded in as they report.",
+ "read_from": "Site__Agent__Design dev at d4a1792; AgentiCCells__Cell__Email work/crm.dev.a at 7bba40a; Site__Agent__Conductor dev (conductor.crm's learnings); Site__Agents__Sherpa dev at aa4d645 (walks 01 and 02); the live /rules/, /join/, /articles/ and /admin/ on 1 Dec 2026.",
+ "not_yet": "QA's bug reports and cl-1.crm.design's own reviews: none are written yet. They will be folded in as they report.",
  "refs": {
   "R1": [
    "design.b.rounds review round 1",
@@ -78,6 +78,14 @@
   "Conductor": [
    "cl-1.conductor.crm's learnings",
    "https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/site/factory/dinis-cruz/cl-1/conductor.crm/learnings.md"
+  ],
+  "Walk1": [
+   "cl-1.crm.sherpa, cold walk 01 (CRM v0.1.82)",
+   "https://github.com/SovereignWebsite/Site__Agents__Sherpa/blob/dev/site/factory/dinis-cruz/cl-1/cl-1.crm.sherpa/walks/2026-12-01__cold-walk-01/README.md"
+  ],
+  "Walk2": [
+   "cl-1.crm.sherpa, walk 02, the four first paths (v0.1.82 to v0.1.84)",
+   "https://github.com/SovereignWebsite/Site__Agents__Sherpa/blob/dev/site/factory/dinis-cruz/cl-1/cl-1.crm.sherpa/walks/2026-12-01__walk-02-first-paths/README.md"
   ]
  },
  "themes": [
@@ -954,10 +962,135 @@
      ]
     }
    ]
+  },
+  {
+   "title": "First steps for an invitee (cold walks)",
+   "entries": [
+    {
+     "id": "G73",
+     "guidance": "Never show an error for something the reader did not do",
+     "verdict": "bad",
+     "why": "After Log in the page clicks Copy itself; that runs after several awaits, so the browser no longer counts it as a tap and Safari refuses. Every iPhone user's first message is \"This browser could not copy the picture\". Browsers allow clipboard writes only during a real tap. Fix: drop the automatic copy; keep the message for a real tap, softened.",
+     "example": "[5-copy-failed-on-login-phone.jpg](https://github.com/SovereignWebsite/Site__Agents__Sherpa/blob/dev/site/factory/dinis-cruz/cl-1/cl-1.crm.sherpa/walks/2026-12-01__cold-walk-01/5-copy-failed-on-login-phone.jpg)",
+     "source": "[Walk1] fix 1 (1 Dec)",
+     "for": [
+      "dev"
+     ]
+    },
+    {
+     "id": "G74",
+     "guidance": "One label, one destination: links that share a name go to the same place",
+     "verdict": "bad",
+     "why": "Four \"Start here\" links on the home page went to two places; three (top bar, footer, menu) open the site owner's page, which tells an invitee to make a GitHub account.",
+     "example": "[1-home-phone.jpg](https://github.com/SovereignWebsite/Site__Agents__Sherpa/blob/dev/site/factory/dinis-cruz/cl-1/cl-1.crm.sherpa/walks/2026-12-01__cold-walk-01/1-home-phone.jpg), [2-start-page-phone.jpg](https://github.com/SovereignWebsite/Site__Agents__Sherpa/blob/dev/site/factory/dinis-cruz/cl-1/cl-1.crm.sherpa/walks/2026-12-01__cold-walk-01/2-start-page-phone.jpg)",
+     "source": "[Walk1] fix 2; [Walk2] path A (1 Dec)",
+     "for": [
+      "dev",
+      "design",
+      "onboarding"
+     ]
+    },
+    {
+     "id": "G75",
+     "guidance": "Test every primary button at 320 px and 390 px: buttons wrap, labels stay short",
+     "verdict": "bad",
+     "why": "The invite button on Today was 394 px and did not wrap, widening the page to 429 px on an iPhone 13 and cutting off its own text. Fix: white-space normal, max-width 100%, and \"Invited to a team? Connect here\". See also G29.",
+     "example": "[3-today-overflow-phone.jpg](https://github.com/SovereignWebsite/Site__Agents__Sherpa/blob/dev/site/factory/dinis-cruz/cl-1/cl-1.crm.sherpa/walks/2026-12-01__cold-walk-01/3-today-overflow-phone.jpg)",
+     "source": "[Walk1] fix 3 (1 Dec)",
+     "for": [
+      "dev",
+      "design"
+     ]
+    },
+    {
+     "id": "G76",
+     "guidance": "Name doors by who walks through them; an advanced page opens with a line sending the wrong reader to the right page",
+     "verdict": "bad",
+     "why": "\"Open your vault\" asks for a vault key, a mail twin key and an access token an invitee does not have; the invitee's door is You. Fix: rename to \"Open with a vault key\", move it below You, and start the page with \"Invited by someone? You do not need anything on this page.\"",
+     "example": "[4-open-your-vault-phone.jpg](https://github.com/SovereignWebsite/Site__Agents__Sherpa/blob/dev/site/factory/dinis-cruz/cl-1/cl-1.crm.sherpa/walks/2026-12-01__cold-walk-01/4-open-your-vault-phone.jpg)",
+     "source": "[Walk1] fix 4 (1 Dec)",
+     "for": [
+      "design",
+      "onboarding"
+     ]
+    },
+    {
+     "id": "G77",
+     "guidance": "Errors say what to do next, in the reader's words: no protocol names, and an empty input gets its own message",
+     "verdict": "bad",
+     "why": "Empty or wrong input both gave \"Not opened: the text: neither a pki.sgit.ai QR object nor a pki.sgit.ai link: refused\". Fix: \"Paste the code that came back first, or choose the QR picture\" and \"That is not a vault code...\". See also G43.",
+     "example": "[6-paste-error-phone.jpg](https://github.com/SovereignWebsite/Site__Agents__Sherpa/blob/dev/site/factory/dinis-cruz/cl-1/cl-1.crm.sherpa/walks/2026-12-01__cold-walk-01/6-paste-error-phone.jpg)",
+     "source": "[Walk1] fix 5 (1 Dec)",
+     "for": [
+      "dev",
+      "design"
+     ]
+    },
+    {
+     "id": "G78",
+     "guidance": "Every step says what happens next and who acts",
+     "verdict": "does not work",
+     "why": "Nothing after Send on WhatsApp says Dinis sends back a QR code, or that it must be opened on the same browser: \"the likeliest place to lose someone\". Suggested: \"Dinis sends back a QR code made for this browser only. Open it here, on this device.\" See also G16.",
+     "example": "",
+     "source": "[Walk1] also seen; [Walk2] path B (1 Dec)",
+     "for": [
+      "onboarding",
+      "design"
+     ]
+    },
+    {
+     "id": "G79",
+     "guidance": "A question waiting for someone is findable from the board and from Today, and an overdue one is marked like an overdue next step",
+     "verdict": "does not work",
+     "why": "The Lead board row showed \"New · Owner B · Draft waiting\" and Today said nothing, so a reader told to answer a decision could not find it; \"Needed by 25 Nov\", six days past, had no overdue mark. Suggested: a \"Question for you\" badge and a Decisions line on Today.",
+     "example": "[1-lead-board-phone.jpg](https://github.com/SovereignWebsite/Site__Agents__Sherpa/blob/dev/site/factory/dinis-cruz/cl-1/cl-1.crm.sherpa/walks/2026-12-01__walk-02-first-paths/1-lead-board-phone.jpg)",
+     "source": "[Walk2] path C (1 Dec)",
+     "for": [
+      "design",
+      "dev"
+     ]
+    },
+    {
+     "id": "G80",
+     "guidance": "A confirm step leads with a plain summary; the exact files fold under \"Show the files\"",
+     "verdict": "bad, proposal",
+     "why": "The confirm step was two raw JSON files: \"A non-technical reader sees code and freezes.\" This refines G03 (the files are still shown before writing). The note box also sat below the answer buttons, so the note was lost.",
+     "example": "[2-decision-phone.jpg](https://github.com/SovereignWebsite/Site__Agents__Sherpa/blob/dev/site/factory/dinis-cruz/cl-1/cl-1.crm.sherpa/walks/2026-12-01__walk-02-first-paths/2-decision-phone.jpg), [3-after-yes-phone.jpg](https://github.com/SovereignWebsite/Site__Agents__Sherpa/blob/dev/site/factory/dinis-cruz/cl-1/cl-1.crm.sherpa/walks/2026-12-01__walk-02-first-paths/3-after-yes-phone.jpg)",
+     "source": "[Walk2] path C (1 Dec)",
+     "for": [
+      "design",
+      "dev"
+     ]
+    },
+    {
+     "id": "G81",
+     "guidance": "A placeholder needs a worked example; one name per thing",
+     "verdict": "bad",
+     "why": "On /join/, role@Project.person had no example, and three different things were each called \"your key file\". The key script also hung silently without ssh-keygen (apt-get install without apt-get update).",
+     "example": "[4-join-phone.jpg](https://github.com/SovereignWebsite/Site__Agents__Sherpa/blob/dev/site/factory/dinis-cruz/cl-1/cl-1.crm.sherpa/walks/2026-12-01__walk-02-first-paths/4-join-phone.jpg)",
+     "source": "[Walk2] path D (1 Dec)",
+     "for": [
+      "onboarding",
+      "agents"
+     ]
+    },
+    {
+     "id": "G82",
+     "guidance": "On a phone, lead with one way in and fold the rest under \"Other ways\"",
+     "verdict": "bad, proposal",
+     "why": "Step 2 on You offered five inputs at once; on a phone lead with Choose the picture. On the home page the two ways in sat below the fold under a presentation link and a tour.",
+     "example": "",
+     "source": "[Walk1] also seen; [Walk2] paths A and B (1 Dec)",
+     "for": [
+      "design",
+      "onboarding"
+     ]
+    }
+   ]
   }
  ],
  "gaps": [
-  "No sherpa cold walks or QA bug reports yet: the newest evidence on the app is from 24 to 25 Nov.",
+  "No QA bug reports yet. The sherpa's walks used demo data only: opening a real vault from a QR has not been walked (no real code).",
   "Design review pages carry no screenshots; only the two run pages do.",
   "Open decisions waiting on Dinis that affect guidance: the home design and the mark (a.crm.design, 25 Nov), and those on /admin/.",
   "The QR hand-over has not been tested on a real iPad (G40)."
