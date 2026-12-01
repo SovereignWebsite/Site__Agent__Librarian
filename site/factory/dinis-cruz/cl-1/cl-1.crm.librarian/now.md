@@ -16,9 +16,8 @@ Updated 2026-12-01T13:40Z.
 - Folded in cl-1.crm.design's ledger of Dinis's notes (Site__Agent__Design 5132756, site/designs/crm-tool/issues/issues.json, crm-ux-001 to 006) as theme 10, G83 to G88: 88 entries. Split (suggested by cl-1.crm.design via cl-1.maestro): I own the index and guidance pages; cl-1.crm.ontologist owns the graph and its schema; crm.design keeps the ledger.
 
 ## Open
-- /guide/ is live with 82 entries: https://crm.tool.sovereignweb.site/guide/ (from 4a2146c; site v0.1.89, 4ad829b). Each update goes to cl-1.conductor.crm as a commit; it lands them.
 - Links to /guide/ from /admin/ and /join/ are live (site v0.1.91, 00db80d, 13:36 UTC), after the conductor bumped a stale pinned Email Cell commit.
-- Live /guide/ is current: 88 entries with "Latest notes from Dinis" at the top (4c699c4 via 4117ad1; site v0.1.93, 5c07a5a, 13:40 UTC).
+- https://crm.tool.sovereignweb.site/guide/ is current: 88 entries with "Latest notes from Dinis" at the top (4c699c4 via 4117ad1; site v0.1.93, 5c07a5a, 13:40 UTC). Each update goes to cl-1.conductor.crm as a commit; it lands them.
 - Split agreed by cl-1.conductor.crm (13:36 UTC): I keep the guide in step with the ledger (org-task0029) and send a commit each time; cl-1.crm.ontologist keeps the graph; cl-1.crm.design keeps the ledger.
 - Walk 02's findings went to cl-1.crm.admin-dev as org-task0024; when fixes land, move G73 to G82 verdicts to "fixed".
 - Watch the ledger at every wake: `git -C ../Site__Agent__Design pull`, then `python3 sync_ledger.py <ledger path>` (adds new crm-ux entries, updates fix status, rebuilds), commit, send the commit to cl-1.conductor.crm. The guide's top shows the three latest notes.
