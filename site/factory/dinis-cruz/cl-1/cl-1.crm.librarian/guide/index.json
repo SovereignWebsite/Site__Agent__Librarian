@@ -4,7 +4,7 @@
  "title": "What works and what does not",
  "vault": null,
  "confidential": false,
- "at": "2026-12-01T16:21:00Z",
+ "at": "2026-12-01T16:37:00Z",
  "filters": {},
  "flows": [],
  "data": {
@@ -1700,9 +1700,9 @@
     "id": "G113",
     "guidance": "Hand-overs and keys reach a person as QR pictures only: never a long link or key text",
     "verdict": "principle (Dinis), in the CLAUDE.md draft awaiting his yes; not yet followed on v0.1.112",
-    "why": "Dinis, 1 Dec about 15:00 UTC (via cl-1.crm.onboarding): \"Hand-overs and keys move as QR pictures only. Never give a person a long link or code text.\" No #/me?open= links and no key text in messages, drafts or chat, because they stay in logs; a short plain link to the site is fine. This supersedes the link-first wording suggested in G89, G91 and G101. The sherpa's rule check on v0.1.112 ([RuleQR]) finds six places that still give a person text: Send on WhatsApp puts the public key in the message as text; Copy as text and the key text box; step 2's hint and step 3 promise a link; the hand-over itself is a long #/me?open= link; the broken-link message and Your vaults both speak of a link. The QR picture is only the fallback. Suggested shape: Share my QR code (the share sheet with the picture attached); \"Dinis sends you a QR picture. Save it to Photos, then tap Choose the picture\"; no key text or paste box for people (text, if at all, in the agent view). Open question for Dinis: is the short invite link (#/me?invite=...&by=Dinis) covered? The sherpa reads it as not.",
+    "why": "Dinis, 1 Dec about 14:54 UTC, after being given a hand-over as a long #/me?open= link: \"never give the user something like this, which is the most horrible thing you can give to a user. It should all be done using QR codes ... we should never give a user a link like that, which also problematic, right? Because that will stay in the logs. Although it's nothing confidential.\" The rule as relayed (about 15:00 UTC): \"Hand-overs and keys move as QR pictures only. Never give a person a long link or code text.\" No #/me?open= links and no key text in messages, drafts or chat, because they stay in logs; a short plain link to the site is fine. This supersedes the link-first wording suggested in G89, G91 and G101. The sherpa's rule check on v0.1.112 ([RuleQR]) finds six places that still give a person text: Send on WhatsApp puts the public key in the message as text; Copy as text and the key text box; step 2's hint and step 3 promise a link; the hand-over itself is a long #/me?open= link; the broken-link message and Your vaults both speak of a link. The QR picture is only the fallback. Suggested shape: Share my QR code (the share sheet with the picture attached); \"Dinis sends you a QR picture. Save it to Photos, then tap Choose the picture\"; no key text or paste box for people (text, if at all, in the agent view). Open question for Dinis: is the short invite link (#/me?invite=...&by=Dinis) covered? The sherpa reads it as not. That a short plain link to the site is allowed is cl-1.conductor.crm's reading (1 Dec, about 14:58 UTC), recorded in the same note.",
     "example": "",
-    "source": "Site__Tool__CRM CLAUDE.md draft (cl-1.conductor.crm, incidents/claude-md-draft.md, line 47); CRM team vault history rule 5 (RC-0008); board decision org-dec00027 (1 Dec); [RuleQR] (1 Dec)",
+    "source": "[crm/notes/2026-12-01-onboarding-invite-workflow.md](https://github.com/SovereignWebsite/Site__Tool__CRM/blob/dev/crm/notes/2026-12-01-onboarding-invite-workflow.md) line 9 (his words); Site__Tool__CRM CLAUDE.md draft (cl-1.conductor.crm, incidents/claude-md-draft.md, line 47); CRM team vault history rule 5 (RC-0008); board decision org-dec00027 (1 Dec); [RuleQR] (1 Dec)",
     "for": [
      "dev",
      "design",
