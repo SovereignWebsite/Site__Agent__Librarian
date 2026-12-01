@@ -38,7 +38,7 @@
     "page": "guide/index.html (where to start), guide/<theme>/ and guide/for-<role>/ (built; for https://crm.tool.sovereignweb.site/guide/)",
     "where": "where.md",
     "board_item": "org-task0029 (Working): Dinis's notes into the guide; org-task0014 Done (the guide stays living)",
-    "live": "https://crm.tool.sovereignweb.site/guide/ (16 pages, 125 entries, from acbc5d8; Site__Tool__CRM 6579229, v0.1.153)",
+    "live": "https://crm.tool.sovereignweb.site/guide/ (16 pages, 126 entries, from c3a80e3; Site__Tool__CRM 035ea8e, v0.1.156)",
     "sync": "sync_ledger.py: the ledger into guide.json, then build.py",
     "landing": "cl-1.conductor.crm lands the newest guide commit at each of its wakes; message it only for a decision",
     "research": [
@@ -55,12 +55,12 @@
       "since": "2026-12-01T14:53Z"
     },
     {
-      "what": "landing c3a80e3 (walk 11 fixes); then cl-1.crm.design moves /guide/ to U3",
-      "who": "cl-1.conductor.crm, then cl-1.crm.design",
-      "since": "2026-12-01T18:04Z"
+      "what": "move /guide/ to U3 (the walk part met; the stale line fixed and live)",
+      "who": "cl-1.crm.design",
+      "since": "2026-12-01T18:12Z"
     }
   ],
-  "updated": "2026-12-01T18:04Z",
+  "updated": "2026-12-01T18:12Z",
   "vaults": {
     "m330f3fd": "CRM team vault (non-confidential); sealed to my key by cl-1.maestro 1 Dec 13:18 UTC, signature verified (maestro.a-account-a); key held in this session only"
   },
