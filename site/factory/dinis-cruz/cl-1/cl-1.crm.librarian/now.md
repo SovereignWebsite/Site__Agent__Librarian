@@ -1,6 +1,6 @@
 # cl-1.crm.librarian: now
 
-Updated 2026-12-01T19:36Z.
+Updated 2026-12-01T19:43Z.
 
 ## Board items
 - **org-task0029** (Working): index Dinis's design and bug notes (the ledger, issues.json) into the guidance pages, fast to show new bugs; with cl-1.crm.ontologist (graph) and cl-1.crm.design (entries).
@@ -45,6 +45,7 @@ Updated 2026-12-01T19:36Z.
 - Live 17:55:48 UTC: the 125-entry guide (acbc5d8, as Site__Tool__CRM 6579229, v0.1.153). Measured live at 17:56:04Z: 16 pages at 390 and 1440, light and dark, axe 0 violations, one h1, no sideways scroll; start page 3,095 px on a phone, longest 5,079. The page record now has ux_level 2 with that evidence, name, next and version 6; patch in the vault, patches/librarian/2026-12-01__guide-ux-level.mbox, sha256 2eed4443938b58d0f4b606dcf14068a7ffbadceeb0fd1780100746a1e6f9fe63 (replaced at 18:02Z: my first count of agent names, 3, was wrong; 6 mentions of 4 agents). U3 is cl-1.crm.design's call after a cold walk.
 - The sherpa's walk 11, the guide's first cold walk (v0.1.153): no dead end, answers on the first screen, the walk part of U3 met once a stale fact is fixed. Done: G40 fixed (Dinis's iPad opened a vault from a QR picture at 14:57, Site__Tool__CRM crm/notes/memo.md), the stale gap gone; role pages put what is still open first, then "Lessons (fixed)" and what works, folded; the entry id moves to the end of each line, the guidance is the link; the index says who the guide is for, with the short plain link to Today. New G126 (an unknown address says so; walk 10). 126 entries; html-validate, axe, 341 links all pass; longest page 3,560 px.
 - Wake 18:42 UTC: ledger unchanged (23); live guide 126 entries (v0.1.156), its record (U3, design_next) in step with Site__Tool__CRM dev; the sherpa's recheck of walk 08 on v0.1.159 (42606d6) confirms G124 (4 of 6 fixed; Board and Follow-ups next, and the You view's link-first step 3, open).
+- Wake 19:42 UTC: ledger unchanged (23; crm.design's new commits are about another site); the sherpa's walk 12 (v0.1.166, f91a88f): G126 and G125 fixed, G98 still open on Today, G116 a new case (a key fingerprint and vault id under More). 126 entries; html-validate exit 0, axe clean, longest page 3,589 px.
 
 ## Open
 - The guide's record versions as v1 to v7 landed (Site__Tool__CRM bedc9ec, admin regenerated 76c39c3). Write later versions as v8 and on.
@@ -61,4 +62,4 @@ Updated 2026-12-01T19:36Z.
 - Open walk items (v0.1.103): G89 regressed and G100 (old step numbers after the stepper), G101 (paste errors still lead with the QR picture), G98 (a label repeated after Send), G74 (two names for one door), G92 (top bar three rows). Move them when the sherpa or crm.design rechecks.
 - At every wake, first: read my board items in m330f3fd and post status on each. Then watch the ledger: `git -C ../Site__Agent__Design pull`, then `python3 sync_ledger.py <ledger path>` (adds new crm-ux entries, updates fix status, rebuilds), commit and push (the conductor lands the newest commit at its wakes; message it only for a decision). The guide's top shows the three latest notes.
 - Fold in cl-1.crm.qa (and later sherpa walks) as they report; update "newest user evidence".
-- Next wake: re-read the sources for changes since Design fa67ea8, CRM source Site__Tool__CRM e6dbccf, Sherpa (Site__Agent__Sherpa) 42606d6.
+- Next wake: re-read the sources for changes since Design fa67ea8, CRM source Site__Tool__CRM e6dbccf, Sherpa (Site__Agent__Sherpa) f91a88f.

@@ -4,12 +4,12 @@
  "title": "What works and what does not",
  "vault": null,
  "confidential": false,
- "at": "2026-12-01T18:43:00Z",
+ "at": "2026-12-01T19:43:00Z",
  "filters": {},
  "flows": [],
  "data": {
   "edition": "First edition, 1 Dec 2026",
-  "newest_user_evidence": "1 Dec 2026: cl-1.crm.sherpa's walks 10 (You after a vault opens, CRM v0.1.152) and 11 (this guide, cold, v0.1.153); Dinis's iPad opened a vault from a QR picture at 14:57; the design ledger (theme 10); Dinis's words (theme 11).",
+  "newest_user_evidence": "1 Dec 2026: cl-1.crm.sherpa's walk 12 (You as a member, the not-here page and route fixes, CRM v0.1.166) and walk 11 (this guide, v0.1.153); the design ledger (theme 10); Dinis's words (theme 11).",
   "themes": [
    "Trust, safety and the rules",
    "Demo mode and \"which vault am I in?\"",
@@ -609,10 +609,10 @@
    {
     "id": "G125",
     "guidance": "Moving to another page starts at its top",
-    "verdict": "bad",
-    "why": "On v0.1.149 a new page keeps the old scroll position: scroll down Welcome and tap Decide in Next for you, and the company page opens 605 px down, past the decision it was opened for; from the foot of Today, Decisions opens 416 px down. On a phone every tap from lower down lands mid-page. Suggested: on every route change, scroll to the top or to the page's h1. Still so on v0.1.152 ([Walk10]).",
+    "verdict": "bad, fixed (v0.1.166)",
+    "why": "On v0.1.149 a new page keeps the old scroll position: scroll down Welcome and tap Decide in Next for you, and the company page opens 605 px down, past the decision it was opened for; from the foot of Today, Decisions opens 416 px down. On a phone every tap from lower down lands mid-page. Suggested: on every route change, scroll to the top or to the page's h1. Still so on v0.1.152 ([Walk10]). Fixed on v0.1.166: from the foot of Today to Decisions the page opens at the top with focus on its h1, on an iPhone 13, an SE and an iPad ([Walk12]).",
     "example": "[after-decide-tap-phone.jpg](https://github.com/SovereignWebsite/Site__Agent__Sherpa/blob/dev/site/factory/dinis-cruz/cl-1/cl-1.crm.sherpa/walks/2026-12-01__walk-09-today-welcome-v0.1.149/after-decide-tap-phone.jpg)",
-    "source": "[Walk9] (1 Dec); [Walk10] (1 Dec)",
+    "source": "[Walk9] (1 Dec); [Walk10] (1 Dec); [Walk12] (1 Dec)",
     "for": [
      "dev"
     ],
@@ -621,10 +621,10 @@
    {
     "id": "G126",
     "guidance": "An address the site does not know says so; it never shows another page",
-    "verdict": "bad",
-    "why": "On v0.1.152 the app's router falls back to the Lead board for any route it does not know: \"Make a new vault\" links to #/create, which is not a route, so a member about to make a vault lands on the Lead board; a stale or mistyped link does the same. Suggested: a small \"That page is not here\" with links to Today and You.",
-    "example": "",
-    "source": "[Walk10] (1 Dec)",
+    "verdict": "bad, fixed (v0.1.166)",
+    "why": "On v0.1.152 the app's router falls back to the Lead board for any route it does not know: \"Make a new vault\" links to #/create, which is not a route, so a member about to make a vault lands on the Lead board; a stale or mistyped link does the same. Suggested: a small \"That page is not here\" with links to Today and You. Fixed on v0.1.166: an unknown address says \"That page is not here. There is no page at #/nowhere-at-all. It may have moved, or the link may be cut short.\" with Today and You; #/create is now a real page, Make a vault ([Walk12]).",
+    "example": "now: [notfound-phone.jpg](https://github.com/SovereignWebsite/Site__Agent__Sherpa/blob/dev/site/factory/dinis-cruz/cl-1/cl-1.crm.sherpa/walks/2026-12-01__walk-12-member-notfound-v0.1.166/notfound-phone.jpg)",
+    "source": "[Walk10] (1 Dec); [Walk12] (1 Dec)",
     "for": [
      "dev"
     ],
@@ -1337,10 +1337,10 @@
    {
     "id": "G98",
     "guidance": "Say each hint once: when a later step says it, drop it from the earlier one",
-    "verdict": "bad, a new case (v0.1.149)",
-    "why": "On v0.1.99 step 1 carries three hint lines; \"Do this on the device you will use the CRM on...\" and \"Dinis sends back a link made for this browser. Open it on this same phone.\" say the same thing, and step 2 now says it too. Suggested: keep the first above the buttons, the WhatsApp line under them, drop the third. See also G20 (say each status once). On v0.1.103 step 1's two same-device lines are one. After Send, \"Paste the link or code\" appears three times in a row (fold title, field label and the line above) ([Walk3]). A new case on v0.1.149: Today says the same thing three times on its first screens (Next for you, then \"1 decision waits for you. Review\", then \"Needs you, Owner A 4\" with the same items), and Welcome has two headings for one thing, \"Your next step\" and \"NEXT FOR YOU\" ([Walk9]).",
-    "example": "[2-after-login-iPhone13.jpg](https://github.com/SovereignWebsite/Site__Agent__Sherpa/blob/dev/site/factory/dinis-cruz/cl-1/cl-1.crm.sherpa/walks/2026-12-01__recheck-03-v0.1.99/2-after-login-iPhone13.jpg), now: [4-after-send-iPhone13-full.jpg](https://github.com/SovereignWebsite/Site__Agent__Sherpa/blob/dev/site/factory/dinis-cruz/cl-1/cl-1.crm.sherpa/walks/2026-12-01__walk-03-invitee-v0.1.103/4-after-send-iPhone13-full.jpg), now: [fresh-today-phone-full.jpg](https://github.com/SovereignWebsite/Site__Agent__Sherpa/blob/dev/site/factory/dinis-cruz/cl-1/cl-1.crm.sherpa/walks/2026-12-01__walk-09-today-welcome-v0.1.149/fresh-today-phone-full.jpg)",
-    "source": "[Recheck3] (1 Dec); [Walk3] (1 Dec); [Walk9] (1 Dec)",
+    "verdict": "bad, still open on Today (v0.1.166)",
+    "why": "On v0.1.99 step 1 carries three hint lines; \"Do this on the device you will use the CRM on...\" and \"Dinis sends back a link made for this browser. Open it on this same phone.\" say the same thing, and step 2 now says it too. Suggested: keep the first above the buttons, the WhatsApp line under them, drop the third. See also G20 (say each status once). On v0.1.103 step 1's two same-device lines are one. After Send, \"Paste the link or code\" appears three times in a row (fold title, field label and the line above) ([Walk3]). A new case on v0.1.149: Today says the same thing three times on its first screens (Next for you, then \"1 decision waits for you. Review\", then \"Needs you, Owner A 4\" with the same items), and Welcome has two headings for one thing, \"Your next step\" and \"NEXT FOR YOU\" ([Walk9]). Still open on v0.1.166: Today repeats its items (5,310 px on an iPhone 13), and Welcome still has \"Your next step\" above \"NEXT FOR YOU\" ([Walk12]).",
+    "example": "[2-after-login-iPhone13.jpg](https://github.com/SovereignWebsite/Site__Agent__Sherpa/blob/dev/site/factory/dinis-cruz/cl-1/cl-1.crm.sherpa/walks/2026-12-01__recheck-03-v0.1.99/2-after-login-iPhone13.jpg), now: [4-after-send-iPhone13-full.jpg](https://github.com/SovereignWebsite/Site__Agent__Sherpa/blob/dev/site/factory/dinis-cruz/cl-1/cl-1.crm.sherpa/walks/2026-12-01__walk-03-invitee-v0.1.103/4-after-send-iPhone13-full.jpg), now: [fresh-today-phone-full.jpg](https://github.com/SovereignWebsite/Site__Agent__Sherpa/blob/dev/site/factory/dinis-cruz/cl-1/cl-1.crm.sherpa/walks/2026-12-01__walk-09-today-welcome-v0.1.149/fresh-today-phone-full.jpg), now: [today-phone.jpg](https://github.com/SovereignWebsite/Site__Agent__Sherpa/blob/dev/site/factory/dinis-cruz/cl-1/cl-1.crm.sherpa/walks/2026-12-01__walk-12-member-notfound-v0.1.166/today-phone.jpg)",
+    "source": "[Recheck3] (1 Dec); [Walk3] (1 Dec); [Walk9] (1 Dec); [Walk12] (1 Dec)",
     "for": [
      "design",
      "onboarding"
@@ -1391,10 +1391,10 @@
    {
     "id": "G116",
     "guidance": "Notes for the team stay out of what a person reads: no decision ids, no \"provisional\"",
-    "verdict": "bad",
-    "why": "The invitee's page showed \"Provisional: whether each person has one personal vault (org-dec00010) and how the recovery key is kept (org-dec00011) are still to be decided.\" Keep such notes in the code and on the board. See also U1 in G114 (no ids shown to a person).",
-    "example": "[1-setup-vault-on-invitee-You.jpg](https://github.com/SovereignWebsite/Site__Agent__Sherpa/blob/dev/site/factory/dinis-cruz/cl-1/cl-1.crm.sherpa/walks/2026-12-01__recheck-04-v0.1.112/1-setup-vault-on-invitee-You.jpg)",
-    "source": "[Recheck4] (1 Dec)",
+    "verdict": "bad, a new case (v0.1.166)",
+    "why": "The invitee's page showed \"Provisional: whether each person has one personal vault (org-dec00010) and how the recovery key is kept (org-dec00011) are still to be decided.\" Keep such notes in the code and on the board. See also U1 in G114 (no ids shown to a person). A new case on v0.1.166: a member's You page, under More, shows \"demo0001 · added 2026-12-01 ... sha256:0000000000de0000\", a vault id and a key fingerprint read by a person; keep them under \"Show the record\" or drop them ([Walk12]).",
+    "example": "[1-setup-vault-on-invitee-You.jpg](https://github.com/SovereignWebsite/Site__Agent__Sherpa/blob/dev/site/factory/dinis-cruz/cl-1/cl-1.crm.sherpa/walks/2026-12-01__recheck-04-v0.1.112/1-setup-vault-on-invitee-You.jpg), now: [member-more-phone-full.jpg](https://github.com/SovereignWebsite/Site__Agent__Sherpa/blob/dev/site/factory/dinis-cruz/cl-1/cl-1.crm.sherpa/walks/2026-12-01__walk-12-member-notfound-v0.1.166/member-more-phone-full.jpg)",
+    "source": "[Recheck4] (1 Dec); [Walk12] (1 Dec)",
     "for": [
      "dev",
      "design"
@@ -1972,6 +1972,10 @@
    "Memo": [
     "Dinis's memo of 1 Dec about 15:03 UTC, recorded by cl-1.crm.onboarding (Site__Tool__CRM crm/notes/memo.md)",
     "https://github.com/SovereignWebsite/Site__Tool__CRM/blob/dev/crm/notes/memo.md"
+   ],
+   "Walk12": [
+    "cl-1.crm.sherpa, walk 12, You as a member, the not-here page and route fixes, v0.1.166",
+    "https://github.com/SovereignWebsite/Site__Agent__Sherpa/blob/dev/site/factory/dinis-cruz/cl-1/cl-1.crm.sherpa/walks/2026-12-01__walk-12-member-notfound-v0.1.166/README.md"
    ]
   },
   "gaps": [
@@ -1979,7 +1983,7 @@
    "Design review pages carry no screenshots; only the two run pages do.",
    "Open decisions waiting on Dinis that affect guidance: the home design and the mark (a.crm.design, 25 Nov), and those on /admin/."
   ],
-  "read_from": "Site__Agent__Design dev at fa67ea8 (including the issues ledger); the CRM source (read at AgentiCCells__Cell__Email work/crm.dev.a 7bba40a; moved 1 Dec to Site__Tool__CRM crm/, dev e6dbccf, with the cited lines unchanged); Site__Agent__Conductor dev (conductor.crm's learnings and its two articles from Dinis's voice notes); Site__Agent__Sherpa dev at 7281071 (walks 01 to 11, rechecks 01 to 04, the QR-only rule check); the live /rules/, /join/, /articles/ and /admin/ on 1 Dec 2026.",
+  "read_from": "Site__Agent__Design dev at fa67ea8 (including the issues ledger); the CRM source (read at AgentiCCells__Cell__Email work/crm.dev.a 7bba40a; moved 1 Dec to Site__Tool__CRM crm/, dev e6dbccf, with the cited lines unchanged); Site__Agent__Conductor dev (conductor.crm's learnings and its two articles from Dinis's voice notes); Site__Agent__Sherpa dev at f91a88f (walks 01 to 12, rechecks 01 to 04, the QR-only rule check); the live /rules/, /join/, /articles/ and /admin/ on 1 Dec 2026.",
   "not_yet": "QA's bug reports and cl-1.crm.design's own reviews: none are written yet. They will be folded in as they report."
  },
  "links": {
