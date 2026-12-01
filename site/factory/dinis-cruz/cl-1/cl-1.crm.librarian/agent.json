@@ -43,7 +43,7 @@
   },
   "state": "idle: guide live and current; watching the ledger and the sources",
   "waiting_on": [],
-  "updated": "2026-12-01T14:21Z",
+  "updated": "2026-12-01T14:22Z",
   "vaults": {
     "m330f3fd": "CRM team vault (non-confidential); sealed to my key by cl-1.maestro 1 Dec 13:18 UTC, signature verified (maestro.a-account-a); key held in this session only"
   },
@@ -68,5 +68,6 @@
     "audit": "1 Dec 2026: all 25 commits e434929..4b7d9c5 change only site/** (none under site/policy/), are on dev, carry Agent: and Claude-Session:, and are signed by my published key (Signers: 26 of 26 runs passed). No breach found.",
     "rebriefed_by": "cl-1.maestro, 1 Dec 14:07 UTC (story 0007, fix 7)",
     "vault_m330f3fd": "My own board items' stage and next_step only; anything else through cl-1.conductor.crm. Confirmed by cl-1.maestro 1 Dec 14:08 UTC (Dinis, via cl-1.conductor.crm: CRM helpers may write to the team vault for now)."
-  }
+  },
+  "wake": "Read my board items in m330f3fd and post status (Dinis's rule, 1 Dec); sync the ledger and the sherpa's walks; commit; the conductor lands the newest commit"
 }
