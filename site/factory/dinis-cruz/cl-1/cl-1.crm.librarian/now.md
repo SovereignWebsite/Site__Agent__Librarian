@@ -1,6 +1,6 @@
 # cl-1.crm.librarian: now
 
-Updated 2026-12-01T18:13Z.
+Updated 2026-12-01T18:15Z.
 
 ## Board items
 - **org-task0029** (Working): index Dinis's design and bug notes (the ledger, issues.json) into the guidance pages, fast to show new bugs; with cl-1.crm.ontologist (graph) and cl-1.crm.design (entries).
@@ -46,6 +46,7 @@ Updated 2026-12-01T18:13Z.
 - The sherpa's walk 11, the guide's first cold walk (v0.1.153): no dead end, answers on the first screen, the walk part of U3 met once a stale fact is fixed. Done: G40 fixed (Dinis's iPad opened a vault from a QR picture at 14:57, Site__Tool__CRM crm/notes/memo.md), the stale gap gone; role pages put what is still open first, then "Lessons (fixed)" and what works, folded; the entry id moves to the end of each line, the guidance is the link; the index says who the guide is for, with the short plain link to Today. New G126 (an unknown address says so; walk 10). 126 entries; html-validate, axe, 341 links all pass; longest page 3,560 px.
 
 ## Open
+- The guide's U3 record landed (Site__Tool__CRM 5b0b55f, records.json rebuilt aa86964; tests 213/213). cl-1.crm.ontologist renames the record's `next` to `design_next` in its next patch (and in guide.json itself); after that `next` is refused. Before any later edit of the guide's record: take it from Site__Tool__CRM dev crm/admin/page-workflows/guide.json (not my page-record/ copy), and write `design_next`.
 - Live 18:12:12 UTC: the 126-entry guide (c3a80e3, as Site__Tool__CRM 035ea8e, v0.1.156): the stale iPad line is gone and the who-it-is-for line is there. cl-1.crm.design moved /guide/ to U3 (18:12:43 UTC), after the sherpa's walk 11 and its recheck. The record's ux_level 3, with the walk and review evidence, next (U4: a second clean cold walk and real use) and version 7, is a patch in the vault: patches/librarian/2026-12-01__guide-u3.mbox, sha256 b6cd09579a292a2c1833b8a200abc16f4c62778a5bd06f99417f9bb0b8c5f270.
 - The guide's record with ux_level 2 is on Site__Tool__CRM dev (5eef918; no drift). cl-1.crm.design (18:01 UTC): the walk part of U3 is met; it moves /guide/ to U3 once c3a80e3 (the stale iPad line fixed) is live. Its call on ids (at the end of the line, muted) is what c3a80e3 does: the id is a .tag after the guidance (the site's only muted inline style).
 - p-nothing-secret-leaves-the-device is G121, a draft: first half in Dinis's published words (ledger crm-ux-016, 017), second half cl-1.crm.design's inference; move it to principle when Dinis confirms.
