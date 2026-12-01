@@ -1,6 +1,6 @@
 {
  "title": "CRM guidance: what works and what does not",
- "updated": "2026-12-01T14:19Z",
+ "updated": "2026-12-01T14:20Z",
  "edition": "First edition, 1 Dec 2026",
  "newest_user_evidence": "1 Dec 2026: cl-1.crm.sherpa's walk 03, the invitee path cold on CRM v0.1.103 (theme 9), and the design ledger (Dinis's notes and cl-1.crm.design's findings, theme 10).",
  "next": "Find your role below (dev, design, onboarding, agents) and read the entries marked bad or does not work first: each says what to do instead.",
@@ -1082,8 +1082,8 @@
     {
      "id": "G79",
      "guidance": "A question waiting for someone is findable from the board and from Today, and an overdue one is marked like an overdue next step",
-     "verdict": "does not work, mostly fixed (v0.1.103)",
-     "why": "The Lead board row showed \"New · Owner B · Draft waiting\" and Today said nothing, so a reader told to answer a decision could not find it; \"Needed by 25 Nov\", six days past, had no overdue mark. Suggested: a \"Question for you\" badge and a Decisions line on Today. Still open on v0.1.92 (org-task0024): no sign on the board or Today; no overdue mark ([Recheck1]). On v0.1.96 the board row says \"Question for you\" and Today has \"Decisions waiting: 1\"; a passed date on a decision still has no overdue mark (G96) ([Recheck2]). Still open on v0.1.99: the overdue mark on decisions (org-task0038, see G96) ([Recheck3]). Still open on v0.1.103: \"Needed by 25 Nov\" is muted text on the decision and on Today ([Walk3]).",
+     "verdict": "does not work, fixed (v0.1.96)",
+     "why": "The Lead board row showed \"New · Owner B · Draft waiting\" and Today said nothing, so a reader told to answer a decision could not find it; \"Needed by 25 Nov\", six days past, had no overdue mark. Suggested: a \"Question for you\" badge and a Decisions line on Today. Still open on v0.1.92 (org-task0024): no sign on the board or Today; no overdue mark ([Recheck1]). On v0.1.96 the board row says \"Question for you\" and Today has \"Decisions waiting: 1\"; a passed date on a decision still has no overdue mark (G96) ([Recheck2]). Still open on v0.1.99: the overdue mark on decisions (org-task0038, see G96) ([Recheck3]). Still open on v0.1.103: \"Needed by 25 Nov\" is muted text on the decision and on Today ([Walk3]). The overdue mark said to be missing was a misreading of the demo's clock (G96): with that withdrawn, the entry is fixed.",
      "example": "[1-lead-board-phone.jpg](https://github.com/SovereignWebsite/Site__Agent__Sherpa/blob/dev/site/factory/dinis-cruz/cl-1/cl-1.crm.sherpa/walks/2026-12-01__walk-02-first-paths/1-lead-board-phone.jpg), now: [7-board-phone.jpg](https://github.com/SovereignWebsite/Site__Agent__Sherpa/blob/dev/site/factory/dinis-cruz/cl-1/cl-1.crm.sherpa/walks/2026-12-01__recheck-02-v0.1.96/7-board-phone.jpg), [3-today-phone.jpg](https://github.com/SovereignWebsite/Site__Agent__Sherpa/blob/dev/site/factory/dinis-cruz/cl-1/cl-1.crm.sherpa/walks/2026-12-01__recheck-02-v0.1.96/3-today-phone.jpg), now: [6-decision.jpg](https://github.com/SovereignWebsite/Site__Agent__Sherpa/blob/dev/site/factory/dinis-cruz/cl-1/cl-1.crm.sherpa/walks/2026-12-01__walk-03-invitee-v0.1.103/6-decision.jpg)",
      "source": "[Walk2] path C (1 Dec); [Recheck1] (1 Dec); [Recheck2] (1 Dec); [Recheck3] (1 Dec); [Walk3] (1 Dec)",
      "for": [
@@ -1228,12 +1228,13 @@
     },
     {
      "id": "G96",
-     "guidance": "A date that has passed looks overdue wherever it appears, decisions as well as next steps",
-     "verdict": "bad, still open (v0.1.103)",
-     "why": "On v0.1.96 \"Needed by 25 Nov\", six days past, is plain muted text on the decision and on Today, while Today marks overdue next steps in red. Suggested: \"Overdue since 25 Nov\". See also G35. Still open on v0.1.99 (org-task0038) ([Recheck3]). Still open on v0.1.103 (org-task0038 item 1) ([Walk3]).",
-     "example": "[8-decision-phone.jpg](https://github.com/SovereignWebsite/Site__Agent__Sherpa/blob/dev/site/factory/dinis-cruz/cl-1/cl-1.crm.sherpa/walks/2026-12-01__recheck-02-v0.1.96/8-decision-phone.jpg)",
-     "source": "[Recheck2] (1 Dec); [Ledger] crm-ux-022; [Recheck3] (1 Dec); [Walk3] (1 Dec)",
+     "guidance": "In the demo, read dates against the demo's clock, not today's",
+     "verdict": "works (lesson); the finding it replaces is withdrawn",
+     "why": "Withdrawn finding: walks 02 and 03 and recheck 02 reported \"Needed by 25 Nov\" as six days overdue with no mark. The demo runs on its own clock: today() uses the twin's generated_at, 2026-11-23T12:00:00Z, so 25 Nov is coming up there, not overdue (22 Nov shows as overdue, 26 and 29 Nov as coming up). The sherpa compared it with the real date and withdrew the finding. The principle that the same state looks the same everywhere (G35) still stands.",
+     "example": "[app.js today()](https://github.com/SovereignWebsite/Site__Tool__CRM/blob/dev/crm/site/app.js) (\"MODE === 'demo' ? NOW\")",
+     "source": "cl-1.crm.sherpa's correction (Site__Agent__Sherpa 5bf803c, 1 Dec); [Ledger] crm-ux-022",
      "for": [
+      "agents",
       "design",
       "dev"
      ],
