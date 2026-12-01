@@ -1105,6 +1105,9 @@
      "for": [
       "design",
       "dev"
+     ],
+     "issues": [
+      "crm-ux-001"
      ]
     },
     {
@@ -1117,6 +1120,9 @@
      "for": [
       "design",
       "dev"
+     ],
+     "issues": [
+      "crm-ux-002"
      ]
     },
     {
@@ -1129,6 +1135,9 @@
      "for": [
       "design",
       "dev"
+     ],
+     "issues": [
+      "crm-ux-003"
      ]
     },
     {
@@ -1141,6 +1150,9 @@
      "for": [
       "design",
       "dev"
+     ],
+     "issues": [
+      "crm-ux-004"
      ]
     },
     {
@@ -1153,6 +1165,9 @@
      "for": [
       "design",
       "dev"
+     ],
+     "issues": [
+      "crm-ux-005"
      ]
     },
     {
@@ -1166,6 +1181,9 @@
       "onboarding",
       "design",
       "dev"
+     ],
+     "issues": [
+      "crm-ux-006"
      ]
     }
    ]

@@ -5,6 +5,7 @@ Usage, from this folder:  python3 sync_ledger.py <path to Site__Agent__Design>/s
 - a crm-ux entry not yet in the guide becomes a new G entry (his words verbatim, measured facts, principle, article, fix);
 - an entry already in the guide gets its verdict's fix status updated (sent, applied, verified ...); the rest of the
   entry (including any "See also" added by hand) is left alone;
+- keeps two join fields for cl-1.crm.ontologist's graph: `issues` (the ledger ids) and `principle_id` (from the ledger);
 - prints what changed, so now.md and the commit message can say it. Never deletes an entry.
 """
 import json
@@ -62,6 +63,14 @@ def main(ledger_path):
         elif e["verdict"] != verdict(i):
             changes.append(f"{e['id']} ({i['id']}): {e['verdict']} -> {verdict(i)}")
             e["verdict"] = verdict(i)
+        e = by_ux.get(i["id"]) or theme["entries"][-1]
+        # Stable join fields for cl-1.crm.ontologist's graph: the ledger id(s), and the ledger's principle id once it has one.
+        if e.get("issues") != [i["id"]]:
+            e["issues"] = [i["id"]]
+            changes.append(f"{e['id']}: issues = [{i['id']}]")
+        if i.get("principle_id") and e.get("principle_id") != i["principle_id"]:
+            e["principle_id"] = i["principle_id"]
+            changes.append(f"{e['id']}: principle_id = {i['principle_id']}")
     if changes:
         (HERE / "guide.json").write_text(json.dumps(G, indent=1, ensure_ascii=False) + "\n")
         subprocess.run([sys.executable, str(HERE / "build.py")], check=True)
