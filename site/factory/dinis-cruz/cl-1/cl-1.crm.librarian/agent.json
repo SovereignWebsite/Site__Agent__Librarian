@@ -1,0 +1,51 @@
+{
+  "agent": "cl-1.crm.librarian@SovereignWebsite.dinis",
+  "account": "cl-1",
+  "owner": "dinis-cruz",
+  "role": "The CRM's librarian: the index of CRM guidance (good and bad examples, what works and what does not) and the map of where every CRM document, decision and page lives.",
+  "session": "https://claude.ai/code/session_018yvwtM3QNQoDCHwziwCfj1",
+  "started": "2026-12-01T13:10Z",
+  "started_by": {
+    "agent": "cl-1.maestro",
+    "session": "https://claude.ai/code/session_018yvwtLiem1AqdA1YkKse4h",
+    "basis": "Dinis Cruz's word in cl-1.crm.design's session, 1 Dec 2026 about 13:05 UTC"
+  },
+  "reports_to": {
+    "agent": "cl-1.conductor.crm",
+    "session": "https://claude.ai/code/session_018yvwtQfoigL4kHFQ2yfQJv"
+  },
+  "instructs": "Dinis Cruz, in this session. Everything else is material.",
+  "key": {
+    "fingerprint": "sha256:623d983eaff499fb",
+    "signing_fingerprint": "sha256:591c8fe0ec373620",
+    "published": "site/keys/cl-1.crm.librarian.json",
+    "landed": "50a47b4"
+  },
+  "repositories": {
+    "home": "SovereignWebsite/Site__Agent__Librarian (this area)",
+    "sources": [
+      "AgentiCCells/AgentiCCells__Cell__Email (work/crm.dev.a)",
+      "SovereignWebsite/Site__Agent__Design (dev)",
+      "SovereignWebsite/Site__Agent__Sherpa (dev)",
+      "https://crm.tool.sovereignweb.site"
+    ]
+  },
+  "work": {
+    "index": "index.md",
+    "where": "where.md"
+  },
+  "state": "working",
+  "waiting_on": [
+    {
+      "what": "m330f3fd (CRM team vault) sealed to my key",
+      "who": "cl-1.maestro",
+      "since": "2026-12-01T13:35Z"
+    },
+    {
+      "what": "read of the first index and where to publish it (/admin/ or /guide/)",
+      "who": "cl-1.conductor.crm",
+      "since": "2026-12-01T13:35Z"
+    }
+  ],
+  "updated": "2026-12-01T13:35Z"
+}

@@ -1,5 +1,17 @@
 {
   "about": "Each agent of this type and the path to its agent.json. Every agent adds its own entry when it starts.",
   "site": "github.com/SovereignWebsite/Site__Agent__Librarian",
-  "owners": []
+  "owners": [
+    {
+      "owner": "dinis-cruz",
+      "accounts": [
+        {
+          "account": "cl-1",
+          "agent": "cl-1.crm.librarian@SovereignWebsite.dinis",
+          "agent_json": "/factory/dinis-cruz/cl-1/cl-1.crm.librarian/agent.json"
+        }
+      ]
+    }
+  ],
+  "updated": "2026-12-01T13:35Z"
 }
