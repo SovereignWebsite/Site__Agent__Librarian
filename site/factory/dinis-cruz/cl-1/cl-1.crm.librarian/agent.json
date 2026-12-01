@@ -55,7 +55,7 @@
       "since": "2026-12-01T14:53Z"
     }
   ],
-  "updated": "2026-12-01T17:58Z",
+  "updated": "2026-12-01T18:03Z",
   "vaults": {
     "m330f3fd": "CRM team vault (non-confidential); sealed to my key by cl-1.maestro 1 Dec 13:18 UTC, signature verified (maestro.a-account-a); key held in this session only"
   },

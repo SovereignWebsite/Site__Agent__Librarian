@@ -89,6 +89,18 @@ THEME_SLUG = {t["title"]: slug(re.sub(r"\s*\(.*?\)", "", t["title"]).split(":")[
 WHERE = {e["id"]: THEME_SLUG[t["title"]] for t in G["themes"] for e in t["entries"]}
 
 
+def is_fixed(v):
+    """A verdict that says the lesson is fixed (and not partly, mostly, a new case, regressed or still open)."""
+    v = v.lower()
+    return "fixed" in v and not any(w in v for w in ("partly", "mostly", "still open", "regressed", "a new case", "in the paste box only", "on top pages", "step 1"))
+
+
+def erow(e):
+    """One line: the guidance links to its card; the verdict; the entry id last, as a quiet citation key."""
+    return (f'<li><a href="/guide/{WHERE[e["id"]]}/#{e["id"].lower()}">{inline(e["guidance"])}</a> '
+            f'<span class="tag">{html.escape(e["verdict"])}</span> <span class="tag">{e["id"]}</span></li>')
+
+
 def eref(i):
     return f'<a href="/guide/{WHERE[i]}/#{i.lower()}">{i}</a>'
 
@@ -147,8 +159,8 @@ def shell(path, title, h1, mark, body, desc):
 
 
 def card(e):
-    parts = [f'<li class="card" id="{e["id"].lower()}"><details><summary><strong>{e["id"]} {inline(e["guidance"])}.</strong> '
-             f'<span class="tag">{html.escape(e["verdict"])}</span></summary>', "<dl>"]
+    parts = [f'<li class="card" id="{e["id"].lower()}"><details><summary><strong>{inline(e["guidance"])}.</strong> '
+             f'<span class="tag">{html.escape(e["verdict"])}</span> <span class="tag">{e["id"]}</span></summary>', "<dl>"]
     if e["why"]:
         parts.append(f"<dt>Why</dt><dd>{inline(e['why'])}</dd>")
     if e["example"]:
@@ -163,7 +175,7 @@ def latest_html():
     es = latest_entries()
     if not es:
         return ""
-    items = "".join(f'<li>{eref(e["id"])} {inline(e["guidance"])} <span class="tag">{html.escape(e["verdict"])}</span></li>' for e in es)
+    items = "".join(erow(e) for e in es)
     return f'<h2 id="latest">Latest from the design ledger</h2>\n<ul class="plain">{items}</ul>'
 
 
@@ -174,11 +186,12 @@ def build_html():
     roles = {r: [e for t in G["themes"] for e in t["entries"] if r in e["for"]] for r in ROLES}
     nav_back = '<p><a href="/guide/">All of the guide</a></p>'
     # the index: where do I start
-    body = [f'<p class="next"><strong>Next:</strong> pick your role below, and read the entries marked bad or does not work first: each says what to do instead.</p>',
+    body = [f'<p class="next"><strong>Next:</strong> pick your role below, and read what is still open first: each entry says what to do instead.</p>',
+            '<p>For the team and agents building the CRM. Using the CRM? Start at Today: <a href="https://crm.tool.sovereignweb.site/app/#/today">crm.tool.sovereignweb.site/app/#/today</a></p>',
             '<h2 id="role">Start with your role</h2>\n<ul class="plain">']
     for r in ROLES:
-        bad = sum(1 for e in roles[r] if e["verdict"].startswith(("bad", "does not work")))
-        body.append(f'<li><a href="/guide/for-{r}/"><strong>{r.capitalize()}</strong></a>: {len(roles[r])} entries, {bad} of them about what went wrong</li>')
+        bad = sum(1 for e in roles[r] if e["verdict"].startswith(("bad", "does not work")) and not is_fixed(e["verdict"]))
+        body.append(f'<li><a href="/guide/for-{r}/"><strong>{r.capitalize()}</strong></a>: {len(roles[r])} entries, {bad} still open</li>')
     body.append("</ul>")
     body.append(f"<p><strong>Newest evidence:</strong> {inline(G['newest_user_evidence'])}</p>")
     body.append(latest_html())
@@ -204,12 +217,14 @@ def build_html():
     for r in ROLES:
         (out / f"for-{r}").mkdir(exist_ok=True)
         es = sorted(roles[r], key=lambda e: (0 if e["verdict"].startswith(("bad", "does not work")) else 1, int(e["id"][1:])))
-        bad = [e for e in es if e["verdict"].startswith(("bad", "does not work"))]
-        rest = [e for e in es if e not in bad]
-        row = lambda e: f'<li>{eref(e["id"])} {inline(e["guidance"])} <span class="tag">{html.escape(e["verdict"])}</span></li>'
-        b = [f'<p class="next"><strong>Next:</strong> start with what went wrong; each entry opens on its theme page with why, an example and its source.</p>', nav_back,
-             f'<h2 id="wrong">What went wrong ({len(bad)})</h2>', '<ul class="plain">', *[row(e) for e in bad], "</ul>",
-             f'<h2 id="works">What works, principles and rules ({len(rest)})</h2>', f'<details><summary>Show the {len(rest)} entries</summary><ul class="plain">', *[row(e) for e in rest], "</ul></details>"]
+        wrong = [e for e in es if e["verdict"].startswith(("bad", "does not work"))]
+        open_ = [e for e in wrong if not is_fixed(e["verdict"])]
+        fixed = [e for e in wrong if is_fixed(e["verdict"])]
+        rest = [e for e in es if e not in wrong]
+        b = [f'<p class="next"><strong>Next:</strong> start with what is still open; each entry opens on its theme page with why, an example and its source.</p>', nav_back,
+             f'<h2 id="open">Still open ({len(open_)})</h2>', '<ul class="plain">', *[erow(e) for e in open_], "</ul>",
+             f'<h2 id="fixed">Lessons (fixed) ({len(fixed)})</h2>', f'<details><summary>Show the {len(fixed)} lessons</summary><ul class="plain">', *[erow(e) for e in fixed], "</ul></details>",
+             f'<h2 id="works">What works, principles and rules ({len(rest)})</h2>', f'<details><summary>Show the {len(rest)} entries</summary><ul class="plain">', *[erow(e) for e in rest], "</ul></details>"]
         (out / f"for-{r}" / "index.html").write_text(shell(f"/guide/for-{r}/", f"Guide for {r}", f"The guide for {r}", "Guide", "\n".join(b),
             f"The CRM guide for {r}: {len(es)} entries, what went wrong first."))
 
