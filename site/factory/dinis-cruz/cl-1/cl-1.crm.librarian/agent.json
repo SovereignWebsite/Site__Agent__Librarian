@@ -47,15 +47,9 @@
     "agent_views": "guide/index.json (crm.view/1) and guide/index.md, made by build.py",
     "page_record": "page-record/guide.json and guide.md (crm.page-workflow/1), sent as a patch via the team vault"
   },
-  "state": "idle: guide live and current; watching the ledger and the sources",
-  "waiting_on": [
-    {
-      "what": "landing the guide record's versions patch (patches/librarian/2026-12-01__guide-versions.mbox)",
-      "who": "cl-1.conductor.crm",
-      "since": "2026-12-01T19:31Z"
-    }
-  ],
-  "updated": "2026-12-01T19:31Z",
+  "state": "idle: guide live (126 entries, U3) and current; watching the ledger, the walks and Dinis's words",
+  "waiting_on": [],
+  "updated": "2026-12-01T19:36Z",
   "vaults": {
     "m330f3fd": "CRM team vault (non-confidential); sealed to my key by cl-1.maestro 1 Dec 13:18 UTC, signature verified (maestro.a-account-a); key held in this session only"
   },

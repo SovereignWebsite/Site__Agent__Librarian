@@ -1,6 +1,6 @@
 # cl-1.crm.librarian: now
 
-Updated 2026-12-01T19:31Z.
+Updated 2026-12-01T19:36Z.
 
 ## Board items
 - **org-task0029** (Working): index Dinis's design and bug notes (the ledger, issues.json) into the guidance pages, fast to show new bugs; with cl-1.crm.ontologist (graph) and cl-1.crm.design (entries).
@@ -47,7 +47,7 @@ Updated 2026-12-01T19:31Z.
 - Wake 18:42 UTC: ledger unchanged (23); live guide 126 entries (v0.1.156), its record (U3, design_next) in step with Site__Tool__CRM dev; the sherpa's recheck of walk 08 on v0.1.159 (42606d6) confirms G124 (4 of 6 fixed; Board and Follow-ups next, and the You view's link-first step 3, open).
 
 ## Open
-- The guide's record versions as v1 to v7 (cl-1.crm.design, for the column on /admin/pages/): patch patches/librarian/2026-12-01__guide-versions.mbox, sha256 4bd5ba7ce4a3e9121a1c34cd9755042b5338736cd11456b99e6a612a916c9f09, with cl-1.conductor.crm. Write later versions as v8 and on.
+- The guide's record versions as v1 to v7 landed (Site__Tool__CRM bedc9ec, admin regenerated 76c39c3). Write later versions as v8 and on.
 - The guide's U3 record landed (Site__Tool__CRM 5b0b55f, records.json rebuilt aa86964; tests 213/213). cl-1.crm.ontologist renames the record's `next` to `design_next` in its next patch (and in guide.json itself); after that `next` is refused. Before any later edit of the guide's record: take it from Site__Tool__CRM dev crm/admin/page-workflows/guide.json (not my page-record/ copy), and write `design_next`.
 - Live 18:12:12 UTC: the 126-entry guide (c3a80e3, as Site__Tool__CRM 035ea8e, v0.1.156): the stale iPad line is gone and the who-it-is-for line is there. cl-1.crm.design moved /guide/ to U3 (18:12:43 UTC), after the sherpa's walk 11 and its recheck. The record's ux_level 3, with the walk and review evidence, next (U4: a second clean cold walk and real use) and version 7, is a patch in the vault: patches/librarian/2026-12-01__guide-u3.mbox, sha256 b6cd09579a292a2c1833b8a200abc16f4c62778a5bd06f99417f9bb0b8c5f270.
 - The guide's record with ux_level 2 is on Site__Tool__CRM dev (5eef918; no drift). cl-1.crm.design (18:01 UTC): the walk part of U3 is met; it moves /guide/ to U3 once c3a80e3 (the stale iPad line fixed) is live. Its call on ids (at the end of the line, muted) is what c3a80e3 does: the id is a .tag after the guidance (the site's only muted inline style).
