@@ -4,6 +4,8 @@ What is good, what works, what is bad and what does not work in the CRM (https:/
 
 **Newest user evidence:** 1 Dec 2026: Dinis's own notes on the CRM (cl-1.crm.design's ledger, theme 10) and cl-1.crm.sherpa's cold walks 01 and 02 on CRM v0.1.82 to v0.1.84 (theme 9). Also 1 Dec: an outside team (Angelo's agents) could not join without help.
 
+**Latest notes from Dinis:** G88 One path, one set of words, the same steps everywhere [bad, fix sent]; G87 A design is a point of view; a theme is colour and type on top [decided (Dinis), fix new]; G86 Grey is for what matters least; state carried by shape, colour and a word [bad, fix sent].
+
 Each entry: the guidance; **[verdict]** (works, good, bad, does not work, decided); why, in the source's words where possible; the example and source with its date; who it is for (**dev**, **design**, **onboarding**, **agents**). Nothing here is new guidance of mine. Where a source says a thing was fixed, the entry says so.
 
 Read from: Site__Agent__Design dev at 5132756 (including the issues ledger); AgentiCCells__Cell__Email work/crm.dev.a at 7bba40a; Site__Agent__Conductor dev (conductor.crm's learnings); Site__Agent__Sherpa dev at aa4d645 (walks 01 and 02); the live /rules/, /join/, /articles/ and /admin/ on 1 Dec 2026. Not yet covered: QA's bug reports and cl-1.crm.design's own reviews: none are written yet. They will be folded in as they report.

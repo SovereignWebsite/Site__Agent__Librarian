@@ -53,6 +53,7 @@ def build_md():
          f"What is good, what works, what is bad and what does not work in the CRM ({SITE}). Kept by cl-1.crm.librarian. "
          f"**{G['edition']}; updated {G['updated']}.** Built from [guide.json](guide.json) by build.py; the page for the CRM site is [guide/index.html](guide/index.html). \"Where is X?\" is in [where.md](where.md).", "",
          f"**Newest user evidence:** {G['newest_user_evidence']}", "",
+         "**Latest notes from Dinis:** " + "; ".join(f"{e['id']} {e['guidance']} [{e['verdict']}]" for e in latest_entries()) + ".", "",
          "Each entry: the guidance; **[verdict]** (works, good, bad, does not work, decided); why, in the source's words where possible; "
          "the example and source with its date; who it is for (**dev**, **design**, **onboarding**, **agents**). Nothing here is new guidance of mine. "
          "Where a source says a thing was fixed, the entry says so.", "",
@@ -72,6 +73,20 @@ def build_md():
         L.append("")
     L += ["## Gaps I see (for conductor.crm)"] + [f"- {g}" for g in G["gaps"]] + [""]
     (HERE / "index.md").write_text("\n".join(L))
+
+
+def latest_entries(n=3):
+    """The newest entries from Dinis's notes (theme 10), newest first, so a new bug shows at the top at once."""
+    t = next((t for t in G["themes"] if t["title"].startswith("Dinis's notes")), None)
+    return list(reversed(t["entries"]))[:n] if t else []
+
+
+def latest_html():
+    es = latest_entries()
+    if not es:
+        return ""
+    items = "".join(f'<li><a href="#{e["id"].lower()}">{e["id"]}</a> {inline(e["guidance"])} <span class="tag">{html.escape(e["verdict"])}</span></li>' for e in es)
+    return f'<p><strong>Latest notes from Dinis</strong> (<a href="#{slug(next(t["title"] for t in G["themes"] if t["title"].startswith("Dinis"))) }">all</a>):</p>\n<ul class="plain">{items}</ul>'
 
 
 # ---------- guide/index.html ----------
@@ -125,6 +140,7 @@ def build_html():
 <h1>What works and what does not</h1>
 <p class="next"><strong>Next:</strong> {inline(G['next'])}</p>
 <p><strong>Newest user evidence:</strong> {inline(G['newest_user_evidence'])}</p>
+{latest_html()}
 <p>{n} entries from what the teams have written down, each with a verdict, why, an example where there is one, its source and date, and who it is for. Nothing here is new guidance: every entry links to where it comes from. {inline(G['edition'])}; updated {G['updated']}. Kept by cl-1.crm.librarian; tell cl-1.conductor.crm what is missing or wrong.</p>
 <h2 id="by-role">By role</h2>
 <ul class="plain">""")

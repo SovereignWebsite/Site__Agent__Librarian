@@ -1,0 +1,72 @@
+#!/usr/bin/env python3
+"""Bring Dinis's notes from cl-1.crm.design's ledger into guide.json (theme 10), then rebuild.
+
+Usage, from this folder:  python3 sync_ledger.py <path to Site__Agent__Design>/site/designs/crm-tool/issues/issues.json
+- a crm-ux entry not yet in the guide becomes a new G entry (his words verbatim, measured facts, principle, article, fix);
+- an entry already in the guide gets its verdict's fix status updated (sent, applied, verified ...); the rest of the
+  entry (including any "See also" added by hand) is left alone;
+- prints what changed, so now.md and the commit message can say it. Never deletes an entry.
+"""
+import json
+import re
+import subprocess
+import sys
+from pathlib import Path
+
+HERE = Path(__file__).resolve().parent
+D = "https://github.com/SovereignWebsite/Site__Agent__Design/blob/dev/site"
+THEME = "Dinis's notes on the CRM (design ledger)"
+FOR = {"design": ["design", "dev"], "information-design": ["design", "dev"], "principle": ["design", "dev"],
+       "flow": ["onboarding", "design", "dev"], "wording": ["design", "dev"], "bug": ["dev"], "concern": ["design", "dev"]}
+
+
+def link(p):
+    if not p:
+        return ""
+    if p.startswith("/designs/"):
+        name = p.rstrip("/").split("/")[-1]
+        return f"[{name}]({D}{p}{'index.html' if p.endswith('/') else ''})"
+    return p
+
+
+def verdict(i):
+    return {"principle": "decided (Dinis)"}.get(i["kind"], "bad") + f", fix {i['status']}"
+
+
+def entry(gid, i):
+    why = f"Dinis: \"{i['quote']}\" Measured: {i['observed']}."
+    if i.get("article"):
+        why += f" Written up: {link(i['article'])}."
+    ex = link(i["fix"]) if i.get("fix", "").startswith("/") else ""
+    if i.get("fix") and not ex:
+        why += f" Fix: {i['fix']}."
+    day = str(int(i["date"][8:10]))
+    month = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"][int(i["date"][5:7]) - 1]
+    return {"id": gid, "guidance": i["principle"].rstrip("."), "verdict": verdict(i), "why": why, "example": ex,
+            "source": f"[Ledger] {i['id']}, page {i['page']} ({day} {month})", "for": FOR.get(i["kind"], ["design", "dev"])}
+
+
+def main(ledger_path):
+    G = json.loads((HERE / "guide.json").read_text())
+    L = json.loads(Path(ledger_path).read_text())["issues"]
+    theme = next(t for t in G["themes"] if t["title"] == THEME)
+    by_ux = {re.search(r"crm-ux-\d+", e["source"]).group(0): e for e in theme["entries"] if re.search(r"crm-ux-\d+", e["source"])}
+    last = max(int(e["id"][1:]) for t in G["themes"] for e in t["entries"])
+    changes = []
+    for i in L:
+        e = by_ux.get(i["id"])
+        if e is None:
+            last += 1
+            theme["entries"].append(entry(f"G{last:02d}", i))
+            changes.append(f"new G{last:02d} from {i['id']}: {i['principle']}")
+        elif e["verdict"] != verdict(i):
+            changes.append(f"{e['id']} ({i['id']}): {e['verdict']} -> {verdict(i)}")
+            e["verdict"] = verdict(i)
+    if changes:
+        (HERE / "guide.json").write_text(json.dumps(G, indent=1, ensure_ascii=False) + "\n")
+        subprocess.run([sys.executable, str(HERE / "build.py")], check=True)
+    print("\n".join(changes) or "no change")
+
+
+if __name__ == "__main__":
+    main(sys.argv[1] if len(sys.argv) > 1 else "/home/user/Site__Agent__Design/site/designs/crm-tool/issues/issues.json")
