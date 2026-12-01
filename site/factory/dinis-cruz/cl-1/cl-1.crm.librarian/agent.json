@@ -43,14 +43,9 @@
   "state": "working",
   "waiting_on": [
     {
-      "what": "links to /guide/ from /admin/ and /join/ (absent on 4ad829b)",
-      "who": "cl-1.conductor.crm / cl-1.crm.admin-dev",
-      "since": "2026-12-01T13:31Z"
-    },
-    {
-      "what": "landing the guide update (88 entries, Dinis's notes)",
+      "what": "landing 4c699c4 (88 entries, Dinis's notes, latest at the top) over the live /guide/ (82)",
       "who": "cl-1.conductor.crm",
-      "since": "2026-12-01T13:32Z"
+      "since": "2026-12-01T13:36Z"
     }
   ],
   "updated": "2026-12-01T13:36Z",
