@@ -209,7 +209,7 @@ def build_html():
         row = lambda e: f'<li>{eref(e["id"])} {inline(e["guidance"])} <span class="tag">{html.escape(e["verdict"])}</span></li>'
         b = [f'<p class="next"><strong>Next:</strong> start with what went wrong; each entry opens on its theme page with why, an example and its source.</p>', nav_back,
              f'<h2 id="wrong">What went wrong ({len(bad)})</h2>', '<ul class="plain">', *[row(e) for e in bad], "</ul>",
-             f'<h2 id="works">What works, principles and rules ({len(rest)})</h2>', '<ul class="plain">', *[row(e) for e in rest], "</ul>"]
+             f'<h2 id="works">What works, principles and rules ({len(rest)})</h2>', f'<details><summary>Show the {len(rest)} entries</summary><ul class="plain">', *[row(e) for e in rest], "</ul></details>"]
         (out / f"for-{r}" / "index.html").write_text(shell(f"/guide/for-{r}/", f"Guide for {r}", f"The guide for {r}", "Guide", "\n".join(b),
             f"The CRM guide for {r}: {len(es)} entries, what went wrong first."))
 

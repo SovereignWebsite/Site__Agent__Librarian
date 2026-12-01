@@ -1,6 +1,6 @@
 # cl-1.crm.librarian: now
 
-Updated 2026-12-01T15:43Z.
+Updated 2026-12-01T15:46Z.
 
 ## Board items
 - **org-task0029** (Working): index Dinis's design and bug notes (the ledger, issues.json) into the guidance pages, fast to show new bugs; with cl-1.crm.ontologist (graph) and cl-1.crm.design (entries).
@@ -33,6 +33,7 @@ Updated 2026-12-01T15:43Z.
 - Research for cl-1.conductor.crm (Dinis's memo, IssuesFS): [research/2026-12-01__issuesfs-for-the-crm.md](research/2026-12-01__issuesfs-for-the-crm.md). Found at issues-fs.sgit.ai and owasp-sbot/Issues-FS*; key ideas verbatim (fractal, O&T as a contract, the lexicon, decisions, disputed edges, lite mode) and a mapping onto the CRM. "A bug might be a feature" and "decisions that can be challenged" are not stated as principles there (only today's memo); said so, with what I searched.
 - Agent views for /guide/ (admin-dev's org-task0046, asked by cl-1.conductor.crm): the page now has both rel=alternate links and the "For agents" footer line in admin-dev's markup; build.py also writes guide/index.json (crm.view/1, valid against crm/model/schemas/crm.view-1.json; data = the 113 entries, the same objects the page renders) and guide/index.md (= index.md). org-task0058 (IssuesFS research) done.
 - /guide/ split after cl-1.crm.design placed it at U2 (40,268 px on a phone): an index that answers "where do I start" (by role, latest, themes), a page per theme (11) and per role (4), entries folded; every page under 8,000 px at 390 (max 7,674), axe clean, 312 internal links checked. New G114: the UX maturity ladder U0 to U5 (crm.design's draft). 114 entries.
+- Wake 15:42 UTC: ledger unchanged (23); folded in the sherpa's recheck 04 and walk 05 (Site__Agent__Sherpa 47c7961): G115 to G119. 119 entries; role pages fold "what works", every page under 8,000 px (max 4,628).
 
 ## Open
 - cl-1.conductor.crm (15:12 UTC): structured views win; admin-dev's build will read or keep guide/index.{json,md}; 2738237 lands with that change. Check /guide/index.json live once it does.
@@ -43,4 +44,4 @@ Updated 2026-12-01T15:43Z.
 - Open walk items (v0.1.103): G89 regressed and G100 (old step numbers after the stepper), G101 (paste errors still lead with the QR picture), G98 (a label repeated after Send), G74 (two names for one door), G92 (top bar three rows). Move them when the sherpa or crm.design rechecks.
 - At every wake, first: read my board items in m330f3fd and post status on each. Then watch the ledger: `git -C ../Site__Agent__Design pull`, then `python3 sync_ledger.py <ledger path>` (adds new crm-ux entries, updates fix status, rebuilds), commit and push (the conductor lands the newest commit at its wakes; message it only for a decision). The guide's top shows the three latest notes.
 - Fold in cl-1.crm.qa (and later sherpa walks) as they report; update "newest user evidence".
-- Next wake: re-read the sources for changes since Design fa67ea8, CRM source Site__Tool__CRM e6dbccf, Sherpa (Site__Agent__Sherpa) 7899465.
+- Next wake: re-read the sources for changes since Design fa67ea8, CRM source Site__Tool__CRM e6dbccf, Sherpa (Site__Agent__Sherpa) 47c7961.

@@ -1,10 +1,10 @@
 {
  "title": "CRM guidance: what works and what does not",
- "updated": "2026-12-01T15:42Z",
+ "updated": "2026-12-01T15:45Z",
  "edition": "First edition, 1 Dec 2026",
- "newest_user_evidence": "1 Dec 2026: cl-1.crm.sherpa's walk 03, the invitee path cold on CRM v0.1.103 (theme 9), and the design ledger (Dinis's notes and cl-1.crm.design's findings, theme 10); and Dinis's two voice notes of 1 Dec, written up as articles (theme 11).",
+ "newest_user_evidence": "1 Dec 2026: cl-1.crm.sherpa's walk 05 (People and Follow-ups, CRM v0.1.122) and recheck 04 (the invitee path, v0.1.112), themes 3 and 9; the design ledger (theme 10); Dinis's voice notes (theme 11).",
  "next": "Find your role below (dev, design, onboarding, agents) and read the entries marked bad or does not work first: each says what to do instead.",
- "read_from": "Site__Agent__Design dev at fa67ea8 (including the issues ledger); the CRM source (read at AgentiCCells__Cell__Email work/crm.dev.a 7bba40a; moved 1 Dec to Site__Tool__CRM crm/, dev e6dbccf, with the cited lines unchanged); Site__Agent__Conductor dev (conductor.crm's learnings and its two articles from Dinis's voice notes); Site__Agent__Sherpa dev at 48290e7 (walks 01 to 03, rechecks 01 to 03); the live /rules/, /join/, /articles/ and /admin/ on 1 Dec 2026.",
+ "read_from": "Site__Agent__Design dev at fa67ea8 (including the issues ledger); the CRM source (read at AgentiCCells__Cell__Email work/crm.dev.a 7bba40a; moved 1 Dec to Site__Tool__CRM crm/, dev e6dbccf, with the cited lines unchanged); Site__Agent__Conductor dev (conductor.crm's learnings and its two articles from Dinis's voice notes); Site__Agent__Sherpa dev at 47c7961 (walks 01 to 05, rechecks 01 to 04, the QR-only rule check); the live /rules/, /join/, /articles/ and /admin/ on 1 Dec 2026.",
  "not_yet": "QA's bug reports and cl-1.crm.design's own reviews: none are written yet. They will be folded in as they report.",
  "refs": {
   "R1": [
@@ -118,6 +118,14 @@
   "RuleQR": [
    "cl-1.crm.sherpa, rule check \"QR pictures only\" on v0.1.112",
    "https://github.com/SovereignWebsite/Site__Agent__Sherpa/blob/dev/site/factory/dinis-cruz/cl-1/cl-1.crm.sherpa/walks/2026-12-01__rule-check-qr-only-v0.1.112/README.md"
+  ],
+  "Recheck4": [
+   "cl-1.crm.sherpa, recheck 04, the invitee path on v0.1.112",
+   "https://github.com/SovereignWebsite/Site__Agent__Sherpa/blob/dev/site/factory/dinis-cruz/cl-1/cl-1.crm.sherpa/walks/2026-12-01__recheck-04-v0.1.112/README.md"
+  ],
+  "Walk5": [
+   "cl-1.crm.sherpa, walk 05, People and Follow-ups on v0.1.122",
+   "https://github.com/SovereignWebsite/Site__Agent__Sherpa/blob/dev/site/factory/dinis-cruz/cl-1/cl-1.crm.sherpa/walks/2026-12-01__walk-05-people-follow-ups-v0.1.122/README.md"
   ]
  },
  "themes": [
@@ -459,6 +467,42 @@
      "source": "[Run2] (24 Nov)",
      "for": [
       "design"
+     ]
+    },
+    {
+     "id": "G117",
+     "guidance": "A count that links somewhere lands on those items: no dead end at the first tap",
+     "verdict": "bad",
+     "why": "The header says \"22 people\" and links to People, which shows three sections, each \"None yet.\"; the 22 are on Contacts, behind an inline link under 24 px. Suggested: point \"22 people\" at Contacts, or make People the one list of people with empty sections hidden.",
+     "example": "[people-phone.jpg](https://github.com/SovereignWebsite/Site__Agent__Sherpa/blob/dev/site/factory/dinis-cruz/cl-1/cl-1.crm.sherpa/walks/2026-12-01__walk-05-people-follow-ups-v0.1.122/people-phone.jpg)",
+     "source": "[Walk5] (1 Dec)",
+     "for": [
+      "design",
+      "dev"
+     ]
+    },
+    {
+     "id": "G118",
+     "guidance": "On a phone, the first row of the answer is on the first screen",
+     "verdict": "bad, one change from U3",
+     "why": "Follow-ups answers its question (oldest first, one action per row, no ids), but the top bar, demo band, vault header, breadcrumb and a three-line intro push the first follow-up to the foot of the screen. Suggested intro: \"No reply for 5 days or more, oldest first.\" See also G17.",
+     "example": "[follow-ups-phone.jpg](https://github.com/SovereignWebsite/Site__Agent__Sherpa/blob/dev/site/factory/dinis-cruz/cl-1/cl-1.crm.sherpa/walks/2026-12-01__walk-05-people-follow-ups-v0.1.122/follow-ups-phone.jpg)",
+     "source": "[Walk5] (1 Dec)",
+     "for": [
+      "design",
+      "dev"
+     ]
+    },
+    {
+     "id": "G119",
+     "guidance": "A breadcrumb follows the menu",
+     "verdict": "bad",
+     "why": "Follow-ups reads \"People › Follow-ups\", but Follow-ups is not under People in the menu; \"Today › Follow-ups\" or none.",
+     "example": "",
+     "source": "[Walk5] (1 Dec)",
+     "for": [
+      "design",
+      "dev"
      ]
     }
    ]
@@ -1318,6 +1362,31 @@
       "dev",
       "design",
       "onboarding"
+     ]
+    },
+    {
+     "id": "G115",
+     "guidance": "Show a reader only what belongs to their path: nothing that looks like a next step they cannot take",
+     "verdict": "bad, fixed (v0.1.122)",
+     "why": "On v0.1.112 an invitee waiting for Dinis's reply met \"Set up your vault\", asking for an SG/Send access token they do not have, right after being told \"there is no password\"; the page offered three things called a vault. Gone on v0.1.122 (crm-ux-028 fixed, walk 05). See also G103 (only the features this user needs).",
+     "example": "[1-setup-vault-on-invitee-You.jpg](https://github.com/SovereignWebsite/Site__Agent__Sherpa/blob/dev/site/factory/dinis-cruz/cl-1/cl-1.crm.sherpa/walks/2026-12-01__recheck-04-v0.1.112/1-setup-vault-on-invitee-You.jpg)",
+     "source": "[Recheck4]; [Walk5] (1 Dec)",
+     "for": [
+      "design",
+      "dev",
+      "onboarding"
+     ]
+    },
+    {
+     "id": "G116",
+     "guidance": "Notes for the team stay out of what a person reads: no decision ids, no \"provisional\"",
+     "verdict": "bad",
+     "why": "The invitee's page showed \"Provisional: whether each person has one personal vault (org-dec00010) and how the recovery key is kept (org-dec00011) are still to be decided.\" Keep such notes in the code and on the board. See also U1 in G114 (no ids shown to a person).",
+     "example": "[1-setup-vault-on-invitee-You.jpg](https://github.com/SovereignWebsite/Site__Agent__Sherpa/blob/dev/site/factory/dinis-cruz/cl-1/cl-1.crm.sherpa/walks/2026-12-01__recheck-04-v0.1.112/1-setup-vault-on-invitee-You.jpg)",
+     "source": "[Recheck4] (1 Dec)",
+     "for": [
+      "dev",
+      "design"
      ]
     }
    ]
