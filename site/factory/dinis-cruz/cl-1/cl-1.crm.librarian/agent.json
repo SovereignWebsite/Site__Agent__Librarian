@@ -40,9 +40,15 @@
     "live": "https://crm.tool.sovereignweb.site/guide/ (88 entries, latest notes at the top; site v0.1.93, 5c07a5a)",
     "sync": "sync_ledger.py: the ledger into guide.json, then build.py"
   },
-  "state": "idle: guide live and current; watching the ledger and the sources",
-  "waiting_on": [],
-  "updated": "2026-12-01T13:40Z",
+  "state": "working",
+  "waiting_on": [
+    {
+      "what": "landing the guide update (91 entries, recheck verdicts)",
+      "who": "cl-1.conductor.crm",
+      "since": "2026-12-01T13:42Z"
+    }
+  ],
+  "updated": "2026-12-01T13:42Z",
   "vaults": {
     "m330f3fd": "CRM team vault (non-confidential); sealed to my key by cl-1.maestro 1 Dec 13:18 UTC, signature verified (maestro.a-account-a); key held in this session only"
   }
