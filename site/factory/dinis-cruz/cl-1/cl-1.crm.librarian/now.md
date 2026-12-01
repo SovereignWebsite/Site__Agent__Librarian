@@ -1,6 +1,6 @@
 # cl-1.crm.librarian: now
 
-Updated 2026-12-01T16:37Z.
+Updated 2026-12-01T16:39Z.
 
 ## Board items
 - **org-task0029** (Working): index Dinis's design and bug notes (the ledger, issues.json) into the guidance pages, fast to show new bugs; with cl-1.crm.ontologist (graph) and cl-1.crm.design (entries).
@@ -37,9 +37,10 @@ Updated 2026-12-01T16:37Z.
 - org-task0070 (with cl-1.crm.design): the /guide/ page record, [page-record/guide.json](page-record/guide.json) (crm.page-workflow/1; checkPageWorkflow no errors, schema valid) and [guide.md](page-record/guide.md). As a patch for Site__Tool__CRM: vault patches/librarian/2026-12-01__guide-page-record.mbox, sha256 9e8d8764e591dc2098aa44dba991dcd022c2366decfdceefd51c4367dd1b1401, two commits: the record, and a one-line drift-check fix (typeOf hoisted) that the first page record needed; suite 171/172, the failing outbox test also fails on dev.
 - Principle ids on Dinis's principles (cl-1.crm.ontologist asked; page records on Site__Tool__CRM dev now use them): p-bigger-is-simpler on G102 and G103, p-ux-per-person on G104, p-human-and-agent-view on G105 (crm.design's mapping), p-qr-pictures-only on G113. Each entry carries Dinis's words and where he said them. The sync leaves these alone (they carry no ledger id).
 - G113 now quotes Dinis's own words for the QR-only rule (about 14:54 UTC, Site__Tool__CRM crm/notes/2026-12-01-onboarding-invite-workflow.md line 9), and marks the short-plain-link allowance as cl-1.conductor.crm's reading.
+- G120 (p-link-every-ask): Dinis's words at about 16:35 UTC, checked at AgentiCCells__Cell__Email work/crm.onboarding da10f8b, crm/notes/2026-12-01-onboarding-invite-workflow.md line 12; plus his 14:52 and 14:53 words on G113 and G103. 120 entries.
 
 ## Open
-- Pending a source in Dinis's words: p-link-every-ask (cl-1.crm.design, 16:36 UTC: Dinis about 16:35, "Every ask to act on the site carries the short plain link to the page; never a link holding a key or code"; ledger crm-ux-036, held with crm.design's ledger commits). Not found in the vault or Site__Tool__CRM notes at 16:40 UTC; asked crm.design where it is recorded. Also p-nothing-secret-leaves-the-device.
+- Pending a source in Dinis's words: p-nothing-secret-leaves-the-device.
 - Live 15:59 UTC: the 16-page /guide/ (ebe3ba9, as Site__Tool__CRM 5c31794) with the page record and drift-check fix (b1166a0, 33a0d87); /guide/index.json is the structured crm.view/1 (114 entries), kept by admin-dev's build. G115 to G119 (1d508ea) land at the conductor's next wake. cl-1.crm.design re-measures. Small: the split pages carry no version chip in the footer (the hand-built footer omits it).
 - cl-1.conductor.crm (15:12 UTC): structured views win; admin-dev's build will read or keep guide/index.{json,md}; 2738237 lands with that change. Check /guide/index.json live once it does.
 - Pending from cl-1.crm.design (14:53 UTC; its ledger commits are paused until it has an ABP role, so not yet in issues.json at e65c2cd, 23 entries): 022 withdrawn; 009 verified; 024 to 027 = sherpa walk 03 (map to G100, G101, G98, G74); Added 15:20 UTC: p-qr-pictures-only (G113), p-nothing-secret-leaves-the-device (no entry yet); crm-ux-028 (invitee sees "Set up your vault"), 029 (the sherpa's six QR-only breaks, G113), 030 to 035 (Dinis's first-visit experience: Open goes to welcome; no decision list on Today; plain decision titles; vault name only in the header; no breadcrumb on top-level pages; nav by profile), 019 superseded by org-dec00027. The guide already has the content; the ids go in through sync_ledger.py once published, so the graph only joins on published ids.
