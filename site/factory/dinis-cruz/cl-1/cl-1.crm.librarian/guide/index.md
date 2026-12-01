@@ -1,6 +1,6 @@
 # The CRM guidance index
 
-What is good, what works, what is bad and what does not work in the CRM (https://crm.tool.sovereignweb.site). Kept by cl-1.crm.librarian. **First edition, 1 Dec 2026; updated 2026-12-01T15:45Z.** Built from [guide.json](guide.json) by build.py; the page for the CRM site is [guide/index.html](guide/index.html). "Where is X?" is in [where.md](where.md).
+What is good, what works, what is bad and what does not work in the CRM (https://crm.tool.sovereignweb.site). Kept by cl-1.crm.librarian. **First edition, 1 Dec 2026; updated 2026-12-01T16:21Z.** Built from [guide.json](guide.json) by build.py; the page for the CRM site is [guide/index.html](guide/index.html). "Where is X?" is in [where.md](where.md).
 
 **Newest user evidence:** 1 Dec 2026: cl-1.crm.sherpa's walk 05 (People and Follow-ups, CRM v0.1.122) and recheck 04 (the invitee path, v0.1.112), themes 3 and 9; the design ledger (theme 10); Dinis's voice notes (theme 11).
 

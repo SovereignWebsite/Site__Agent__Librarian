@@ -4,7 +4,7 @@
  "title": "What works and what does not",
  "vault": null,
  "confidential": false,
- "at": "2026-12-01T15:45:00Z",
+ "at": "2026-12-01T16:21:00Z",
  "filters": {},
  "flows": [],
  "data": {
@@ -1551,6 +1551,10 @@
      "dev",
      "agents"
     ],
+    "principle_ids": [
+     "p-bigger-is-simpler"
+    ],
+    "principle_id": "p-bigger-is-simpler",
     "theme": "Dinis's principles (from his voice notes)"
    },
    {
@@ -1564,6 +1568,10 @@
      "design",
      "dev"
     ],
+    "principle_ids": [
+     "p-bigger-is-simpler"
+    ],
+    "principle_id": "p-bigger-is-simpler",
     "theme": "Dinis's principles (from his voice notes)"
    },
    {
@@ -1577,6 +1585,10 @@
      "design",
      "dev"
     ],
+    "principle_ids": [
+     "p-ux-per-person"
+    ],
+    "principle_id": "p-ux-per-person",
     "theme": "Dinis's principles (from his voice notes)"
    },
    {
@@ -1590,6 +1602,10 @@
      "dev",
      "agents"
     ],
+    "principle_ids": [
+     "p-human-and-agent-view"
+    ],
+    "principle_id": "p-human-and-agent-view",
     "theme": "Dinis's principles (from his voice notes)"
    },
    {
@@ -1693,6 +1709,10 @@
      "onboarding",
      "agents"
     ],
+    "principle_ids": [
+     "p-qr-pictures-only"
+    ],
+    "principle_id": "p-qr-pictures-only",
     "theme": "Dinis's principles (from his voice notes)"
    }
   ],

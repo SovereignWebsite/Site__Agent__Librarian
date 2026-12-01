@@ -1,6 +1,6 @@
 {
  "title": "CRM guidance: what works and what does not",
- "updated": "2026-12-01T15:45Z",
+ "updated": "2026-12-01T16:21Z",
  "edition": "First edition, 1 Dec 2026",
  "newest_user_evidence": "1 Dec 2026: cl-1.crm.sherpa's walk 05 (People and Follow-ups, CRM v0.1.122) and recheck 04 (the invitee path, v0.1.112), themes 3 and 9; the design ledger (theme 10); Dinis's voice notes (theme 11).",
  "next": "Find your role below (dev, design, onboarding, agents) and read the entries marked bad or does not work first: each says what to do instead.",
@@ -1601,7 +1601,11 @@
       "design",
       "dev",
       "agents"
-     ]
+     ],
+     "principle_ids": [
+      "p-bigger-is-simpler"
+     ],
+     "principle_id": "p-bigger-is-simpler"
     },
     {
      "id": "G103",
@@ -1613,7 +1617,11 @@
      "for": [
       "design",
       "dev"
-     ]
+     ],
+     "principle_ids": [
+      "p-bigger-is-simpler"
+     ],
+     "principle_id": "p-bigger-is-simpler"
     },
     {
      "id": "G104",
@@ -1625,7 +1633,11 @@
      "for": [
       "design",
       "dev"
-     ]
+     ],
+     "principle_ids": [
+      "p-ux-per-person"
+     ],
+     "principle_id": "p-ux-per-person"
     },
     {
      "id": "G105",
@@ -1637,7 +1649,11 @@
      "for": [
       "dev",
       "agents"
-     ]
+     ],
+     "principle_ids": [
+      "p-human-and-agent-view"
+     ],
+     "principle_id": "p-human-and-agent-view"
     },
     {
      "id": "G106",
@@ -1732,7 +1748,11 @@
       "design",
       "onboarding",
       "agents"
-     ]
+     ],
+     "principle_ids": [
+      "p-qr-pictures-only"
+     ],
+     "principle_id": "p-qr-pictures-only"
     }
    ]
   }
