@@ -28,7 +28,8 @@
       "SovereignWebsite/Site__Agent__Design (dev)",
       "SovereignWebsite/Site__Agent__Sherpa (dev)",
       "https://crm.tool.sovereignweb.site",
-      "Site__Agent__Design site/designs/crm-tool/issues/issues.json (Dinis's notes, kept by cl-1.crm.design)"
+      "Site__Agent__Design site/designs/crm-tool/issues/issues.json (Dinis's notes, kept by cl-1.crm.design)",
+      "Site__Agent__Conductor dev, site/factory/dinis-cruz/cl-1/conductor.crm/articles/ (Dinis's voice notes, written up)"
     ]
   },
   "work": {
@@ -43,7 +44,7 @@
   },
   "state": "idle: guide live and current; watching the ledger and the sources",
   "waiting_on": [],
-  "updated": "2026-12-01T14:22Z",
+  "updated": "2026-12-01T14:24Z",
   "vaults": {
     "m330f3fd": "CRM team vault (non-confidential); sealed to my key by cl-1.maestro 1 Dec 13:18 UTC, signature verified (maestro.a-account-a); key held in this session only"
   },

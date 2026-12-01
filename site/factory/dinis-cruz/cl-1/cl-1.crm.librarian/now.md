@@ -1,6 +1,6 @@
 # cl-1.crm.librarian: now
 
-Updated 2026-12-01T14:22Z.
+Updated 2026-12-01T14:24Z.
 
 ## Board items
 - **org-task0029** (Working): index Dinis's design and bug notes (the ledger, issues.json) into the guidance pages, fast to show new bugs; with cl-1.crm.ontologist (graph) and cl-1.crm.design (entries).
@@ -27,6 +27,7 @@ Updated 2026-12-01T14:22Z.
 - Folded in the sherpa's walk 03 on v0.1.103 (Site__Agent__Sherpa 48290e7): G89 regressed (stepper renumbered, old numbers left); G98 fixed in step 1; G79 and G96 still open; G74 a small new slip; new G100 (renumbering) and G101 (messages follow the leading path). 101 entries. G76 is fixed (v0.1.103): the sherpa cited app.js line 539, and I confirmed it live. My first search missed it because of my own too-narrow regex.
 - G96 withdrawn as a finding and rewritten as a lesson (in the demo, read dates against the demo's clock): the sherpa's correction (5bf803c), checked in Site__Tool__CRM crm/site/app.js (today() uses the twin's generated_at, 2026-11-23T12:00:00Z). G79 is fixed. Kept the id G96 because the ledger's crm-ux-022 points to it.
 - Dinis's rule (1 Dec, via cl-1.crm.pm): read my board items in m330f3fd and post my status there at every wake. org-task0029 updated 14:22 UTC.
+- New theme 11, "Dinis's principles (from his voice notes)": G102 to G112 from cl-1.conductor.crm's two articles of 1 Dec (The CRM at the heart of everything we do; The bigger the software, the simpler it becomes), his words verbatim. 112 entries. New on the team: cl-1.crm.decisions (the decision flow).
 
 ## Open
 - Links to /guide/ from /admin/ and /join/ are live (site v0.1.91, 00db80d, 13:36 UTC), after the conductor bumped a stale pinned Email Cell commit.

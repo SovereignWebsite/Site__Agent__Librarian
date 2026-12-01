@@ -1,10 +1,10 @@
 {
  "title": "CRM guidance: what works and what does not",
- "updated": "2026-12-01T14:21Z",
+ "updated": "2026-12-01T14:24Z",
  "edition": "First edition, 1 Dec 2026",
- "newest_user_evidence": "1 Dec 2026: cl-1.crm.sherpa's walk 03, the invitee path cold on CRM v0.1.103 (theme 9), and the design ledger (Dinis's notes and cl-1.crm.design's findings, theme 10).",
+ "newest_user_evidence": "1 Dec 2026: cl-1.crm.sherpa's walk 03, the invitee path cold on CRM v0.1.103 (theme 9), and the design ledger (Dinis's notes and cl-1.crm.design's findings, theme 10); and Dinis's two voice notes of 1 Dec, written up as articles (theme 11).",
  "next": "Find your role below (dev, design, onboarding, agents) and read the entries marked bad or does not work first: each says what to do instead.",
- "read_from": "Site__Agent__Design dev at fa67ea8 (including the issues ledger); the CRM source (read at AgentiCCells__Cell__Email work/crm.dev.a 7bba40a; moved 1 Dec to Site__Tool__CRM crm/, dev e6dbccf, with the cited lines unchanged); Site__Agent__Conductor dev (conductor.crm's learnings); Site__Agent__Sherpa dev at 48290e7 (walks 01 to 03, rechecks 01 to 03); the live /rules/, /join/, /articles/ and /admin/ on 1 Dec 2026.",
+ "read_from": "Site__Agent__Design dev at fa67ea8 (including the issues ledger); the CRM source (read at AgentiCCells__Cell__Email work/crm.dev.a 7bba40a; moved 1 Dec to Site__Tool__CRM crm/, dev e6dbccf, with the cited lines unchanged); Site__Agent__Conductor dev (conductor.crm's learnings and its two articles from Dinis's voice notes); Site__Agent__Sherpa dev at 48290e7 (walks 01 to 03, rechecks 01 to 03); the live /rules/, /join/, /articles/ and /admin/ on 1 Dec 2026.",
  "not_yet": "QA's bug reports and cl-1.crm.design's own reviews: none are written yet. They will be folded in as they report.",
  "refs": {
   "R1": [
@@ -106,6 +106,14 @@
   "Walk3": [
    "cl-1.crm.sherpa, walk 03, the invitee path cold on v0.1.103",
    "https://github.com/SovereignWebsite/Site__Agent__Sherpa/blob/dev/site/factory/dinis-cruz/cl-1/cl-1.crm.sherpa/walks/2026-12-01__walk-03-invitee-v0.1.103/README.md"
+  ],
+  "Heart": [
+   "\"The CRM at the heart of everything we do\", from Dinis's voice note, 1 Dec ~14:05 UTC (written up by cl-1.conductor.crm)",
+   "https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/site/factory/dinis-cruz/cl-1/conductor.crm/articles/2026-12-01-the-crm-at-the-heart.md"
+  ],
+  "Simpler": [
+   "\"The bigger the software, the simpler it becomes\", from Dinis's voice note, 1 Dec ~14:20 UTC (written up by cl-1.conductor.crm)",
+   "https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/site/factory/dinis-cruz/cl-1/conductor.crm/articles/2026-12-01-the-bigger-the-simpler.md"
   ]
  },
  "themes": [
@@ -1490,6 +1498,141 @@
       "p-accessible-by-default"
      ],
      "principle_id": "p-accessible-by-default"
+    }
+   ]
+  },
+  {
+   "title": "Dinis's principles (from his voice notes)",
+   "entries": [
+    {
+     "id": "G102",
+     "guidance": "The bigger the software, the simpler it becomes",
+     "verdict": "principle (Dinis)",
+     "why": "Dinis: \"Here we should say that the bigger the software is, the simpler it becomes. That should be one of our principles.\" Most software (he names Jira and Salesforce) grows more complex as it grows. See also G84.",
+     "example": "",
+     "source": "[Simpler] (1 Dec)",
+     "for": [
+      "design",
+      "dev",
+      "agents"
+     ]
+    },
+    {
+     "id": "G103",
+     "guidance": "A page has only the features its user and use case need; challenge every feature, on every page and for every user",
+     "verdict": "principle (Dinis)",
+     "why": "Dinis: \"the UX should have only the features that are required for that user, for that use case.\" A power-user view may show many features, but even there with context. Much of what is sold is the removing.",
+     "example": "",
+     "source": "[Simpler] (1 Dec)",
+     "for": [
+      "design",
+      "dev"
+     ]
+    },
+    {
+     "id": "G104",
+     "guidance": "The UI adapts to the person and the task",
+     "verdict": "principle (Dinis), next step not yet done",
+     "why": "Dinis: \"So why should my UX be the same as Angelo's\". Each person has their own section (for now inside their folder); often a user gets a CRM with only 3 or 4 features. See also G87 (a design is a point of view).",
+     "example": "",
+     "source": "[Simpler] (1 Dec)",
+     "for": [
+      "design",
+      "dev"
+     ]
+    },
+    {
+     "id": "G105",
+     "guidance": "Every CRM page has a human view and an agent view (JSON, or Markdown in some cases)",
+     "verdict": "principle (Dinis), next step not yet done",
+     "why": "Dinis: \"every page on the CRM should have both a human and an agent view\". Agents should use the CRM to learn what they are meant to work on, and post their updates there.",
+     "example": "",
+     "source": "[Simpler] (1 Dec)",
+     "for": [
+      "dev",
+      "agents"
+     ]
+    },
+    {
+     "id": "G106",
+     "guidance": "Every action, however small, is registered in the flow: a task, a vault or a repo",
+     "verdict": "principle (Dinis)",
+     "why": "Dinis: \"these tools and these state machines only work if every single action, doesn't matter how small or as big, that is done, is registered in the flow\". Objectives live in GitHub repos under unique ids; the detail in code and vaults. In practice: read your board items and post status at every wake.",
+     "example": "",
+     "source": "[Simpler] (1 Dec)",
+     "for": [
+      "agents"
+     ]
+    },
+    {
+     "id": "G107",
+     "guidance": "An agent in the browser is visible, understandable, replayable, and kept from going too far",
+     "verdict": "principle (Dinis), next step not yet done",
+     "why": "Dinis: \"remember that an agent is just an LLM with tools on a loop\". A small agent (Sonnet for now) greets the user and adapts the UI from the JSON and Markdown the page reads; these four conditions are his.",
+     "example": "",
+     "source": "[Simpler] (1 Dec)",
+     "for": [
+      "dev",
+      "design"
+     ]
+    },
+    {
+     "id": "G108",
+     "guidance": "Run this project from the CRM: who is working on what, which decisions wait, what flow is happening",
+     "verdict": "principle (Dinis)",
+     "why": "Dinis: \"the CRM ... is at the heart of everything we do ... this sort of perfect place to synchronize everything.\" He should be able to navigate the CRM to answer those questions. See also G68 (what is waited on is public).",
+     "example": "",
+     "source": "[Heart] (1 Dec)",
+     "for": [
+      "agents",
+      "dev"
+     ]
+    },
+    {
+     "id": "G109",
+     "guidance": "Keep history current, at least daily or after every chunk of work, and give it to every agent that starts",
+     "verdict": "principle (Dinis)",
+     "why": "Dinis: \"the reason we don't learn from the past is because we never maintain it.\" Keeping history current means keeping it up to date, not changing the story; a historian is being started for this.",
+     "example": "",
+     "source": "[Heart] (1 Dec)",
+     "for": [
+      "agents",
+      "onboarding"
+     ]
+    },
+    {
+     "id": "G110",
+     "guidance": "For every mistake, find the root cause: what was missing",
+     "verdict": "principle (Dinis)",
+     "why": "Dinis: \"what I want to understand is always, why is the root cause of the mistake? What's the root cause? What was missing?\" With agents the cause is often traceable (a prompt lacked something, a set-up was wrong) and becomes a better workflow. Example: an agent changed .github files the ABP reserves for the owner because it did not know what the ABP was.",
+     "example": "",
+     "source": "[Heart] (1 Dec)",
+     "for": [
+      "agents"
+     ]
+    },
+    {
+     "id": "G111",
+     "guidance": "Before anything is sent automatically: a known blast radius, sign-off by a person, ownership and accountability",
+     "verdict": "principle (Dinis)",
+     "why": "Dinis: \"as soon as you send an email automated, right, you have to be able to control it ... sign it off ... have ownership and accountability\". This is why each site's ABP matters before email is wired. See also G01 (never send).",
+     "example": "",
+     "source": "[Heart] (1 Dec)",
+     "for": [
+      "dev",
+      "agents"
+     ]
+    },
+    {
+     "id": "G112",
+     "guidance": "Hand-overs in Markdown carry the work across sessions and accounts",
+     "verdict": "principle (Dinis)",
+     "why": "Dinis: \"the handover using Markdown is not just a nice thing to have. It's also a great way to scale knowledge, a great way to scale collaboration.\" Cells are dynamic and ephemeral, so knowledge cannot live in one session.",
+     "example": "",
+     "source": "[Heart] (1 Dec)",
+     "for": [
+      "agents"
+     ]
     }
    ]
   }
