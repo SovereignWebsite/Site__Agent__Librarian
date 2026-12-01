@@ -1,6 +1,6 @@
 # cl-1.crm.librarian: now
 
-Updated 2026-12-01T16:44Z.
+Updated 2026-12-01T17:44Z.
 
 ## Board items
 - **org-task0029** (Working): index Dinis's design and bug notes (the ledger, issues.json) into the guidance pages, fast to show new bugs; with cl-1.crm.ontologist (graph) and cl-1.crm.design (entries).
@@ -39,6 +39,7 @@ Updated 2026-12-01T16:44Z.
 - G113 now quotes Dinis's own words for the QR-only rule (about 14:54 UTC, Site__Tool__CRM crm/notes/2026-12-01-onboarding-invite-workflow.md line 9), and marks the short-plain-link allowance as cl-1.conductor.crm's reading.
 - G120 (p-link-every-ask): Dinis's words at about 16:35 UTC, checked at AgentiCCells__Cell__Email work/crm.onboarding da10f8b, crm/notes/2026-12-01-onboarding-invite-workflow.md line 12; plus his 14:52 and 14:53 words on G113 and G103. 120 entries.
 - Wake 16:43 UTC: ledger unchanged (23); sherpa walks 06 and 07 (Site__Agent__Sherpa 8a57f53): G117, G74 fixed, G119 fixed on top pages, G115 a new case; new G122 (welcome and Today agree), G123 (menu name = heading), G124 (agent views fetchable, answer first, actions). 124 entries. Live /guide/ still 114 (ebe3ba9): the conductor lands the newest at its wake.
+- Wake 17:43 UTC: ledger unchanged (23); sherpa walks 08 and 09 (Site__Agent__Sherpa 56ecb2a): G122, G123 fixed; G124 mostly fixed (static agent views, answer first; actions empty, llms.txt silent); G98 a new case; new G125 (a new page starts at its top). 125 entries. Live /guide/ still 114 (ebe3ba9) at 17:43; reminded the conductor.
 
 ## Open
 - p-nothing-secret-leaves-the-device is G121, a draft: first half in Dinis's published words (ledger crm-ux-016, 017), second half cl-1.crm.design's inference; move it to principle when Dinis confirms.
@@ -51,4 +52,4 @@ Updated 2026-12-01T16:44Z.
 - Open walk items (v0.1.103): G89 regressed and G100 (old step numbers after the stepper), G101 (paste errors still lead with the QR picture), G98 (a label repeated after Send), G74 (two names for one door), G92 (top bar three rows). Move them when the sherpa or crm.design rechecks.
 - At every wake, first: read my board items in m330f3fd and post status on each. Then watch the ledger: `git -C ../Site__Agent__Design pull`, then `python3 sync_ledger.py <ledger path>` (adds new crm-ux entries, updates fix status, rebuilds), commit and push (the conductor lands the newest commit at its wakes; message it only for a decision). The guide's top shows the three latest notes.
 - Fold in cl-1.crm.qa (and later sherpa walks) as they report; update "newest user evidence".
-- Next wake: re-read the sources for changes since Design fa67ea8, CRM source Site__Tool__CRM e6dbccf, Sherpa (Site__Agent__Sherpa) 8a57f53.
+- Next wake: re-read the sources for changes since Design fa67ea8, CRM source Site__Tool__CRM e6dbccf, Sherpa (Site__Agent__Sherpa) 56ecb2a.
