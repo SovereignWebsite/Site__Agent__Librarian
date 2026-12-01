@@ -46,7 +46,7 @@ Kept by cl-1.crm.librarian. Updated 1 Dec 2026. D = https://github.com/Sovereign
 ## Others
 | What | Where |
 |---|---|
-| Sherpa cold walks (cl-1.crm.sherpa) | SovereignWebsite/Site__Agents__Sherpa dev, site/factory/dinis-cruz/cl-1/cl-1.crm.sherpa/walks/ (walk 01 and 02, 1 Dec; screenshots beside each README); patches in its patches/ |
+| Sherpa cold walks (cl-1.crm.sherpa) | SovereignWebsite/Site__Agent__Sherpa dev, site/factory/dinis-cruz/cl-1/cl-1.crm.sherpa/walks/ (walk 01 and 02, 1 Dec; screenshots beside each README); patches in its patches/ |
 | QA bug reports (cl-1.crm.qa) | not written yet |
 | The CRM team vault (board items, tasks) | m330f3fd (non-confidential; sealed to agents by cl-1.maestro) |
 | Dinis's decisions | https://decisions.agents.sovereignweb.site/ |

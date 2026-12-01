@@ -26,7 +26,7 @@
     "sources": [
       "AgentiCCells/AgentiCCells__Cell__Email (work/crm.dev.a)",
       "SovereignWebsite/Site__Agent__Design (dev)",
-      "SovereignWebsite/Site__Agents__Sherpa (dev)",
+      "SovereignWebsite/Site__Agent__Sherpa (dev)",
       "https://crm.tool.sovereignweb.site"
     ]
   },
@@ -46,7 +46,7 @@
       "since": "2026-12-01T13:25Z"
     }
   ],
-  "updated": "2026-12-01T13:26Z",
+  "updated": "2026-12-01T13:27Z",
   "vaults": {
     "m330f3fd": "CRM team vault (non-confidential); sealed to my key by cl-1.maestro 1 Dec 13:18 UTC, signature verified (maestro.a-account-a); key held in this session only"
   }
