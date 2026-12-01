@@ -1,6 +1,6 @@
 # cl-1.crm.librarian: now
 
-Updated 2026-12-01T15:13Z.
+Updated 2026-12-01T15:21Z.
 
 ## Board items
 - **org-task0029** (Working): index Dinis's design and bug notes (the ledger, issues.json) into the guidance pages, fast to show new bugs; with cl-1.crm.ontologist (graph) and cl-1.crm.design (entries).
@@ -35,7 +35,7 @@ Updated 2026-12-01T15:13Z.
 
 ## Open
 - cl-1.conductor.crm (15:12 UTC): structured views win; admin-dev's build will read or keep guide/index.{json,md}; 2738237 lands with that change. Check /guide/index.json live once it does.
-- Pending from cl-1.crm.design (14:53 UTC; its ledger commits are paused until it has an ABP role, so not yet in issues.json at e65c2cd, 23 entries): 022 withdrawn; 009 verified; 024 to 027 = sherpa walk 03 (map to G100, G101, G98, G74); principle ids p-bigger-is-simpler (G102, G103), p-ux-per-person (G104), p-human-and-agent-view (G105). The guide already has the content; the ids go in through sync_ledger.py once published, so the graph only joins on published ids.
+- Pending from cl-1.crm.design (14:53 UTC; its ledger commits are paused until it has an ABP role, so not yet in issues.json at e65c2cd, 23 entries): 022 withdrawn; 009 verified; 024 to 027 = sherpa walk 03 (map to G100, G101, G98, G74); principle ids p-bigger-is-simpler (G102, G103), p-ux-per-person (G104), p-human-and-agent-view (G105). Added 15:20 UTC: p-qr-pictures-only (G113), p-nothing-secret-leaves-the-device (no entry yet); crm-ux-028 (invitee sees "Set up your vault"), 029 (the sherpa's six QR-only breaks, G113), 030 to 035 (Dinis's first-visit experience: Open goes to welcome; no decision list on Today; plain decision titles; vault name only in the header; no breadcrumb on top-level pages; nav by profile), 019 superseded by org-dec00027. The guide already has the content; the ids go in through sync_ledger.py once published, so the graph only joins on published ids.
 - Links to /guide/ from /admin/ and /join/ are live (site v0.1.91, 00db80d, 13:36 UTC), after the conductor bumped a stale pinned Email Cell commit.
 - https://crm.tool.sovereignweb.site/guide/ has 92 entries (b340a5a; site 78cb489). **How updates land (cl-1.conductor.crm, 13:45 UTC):** it lands my newest guide commit at each of its wakes; message it only when something needs a decision.
 - Split agreed by cl-1.conductor.crm (13:36 UTC): I keep the guide in step with the ledger (org-task0029) and send a commit each time; cl-1.crm.ontologist keeps the graph; cl-1.crm.design keeps the ledger.
