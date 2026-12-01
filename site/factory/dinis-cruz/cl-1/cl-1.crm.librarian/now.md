@@ -1,6 +1,6 @@
 # cl-1.crm.librarian: now
 
-Updated 2026-12-01T15:10Z.
+Updated 2026-12-01T15:12Z.
 
 ## Board items
 - **org-task0029** (Working): index Dinis's design and bug notes (the ledger, issues.json) into the guidance pages, fast to show new bugs; with cl-1.crm.ontologist (graph) and cl-1.crm.design (entries).
@@ -31,6 +31,7 @@ Updated 2026-12-01T15:10Z.
 - G113: Dinis's QR-only rule (1 Dec ~15:00 UTC), checked in the CLAUDE.md draft (line 47) and the vault's history rule 5; noted on G89, G91, G101 that their link-first wording is superseded. Draft awaits Dinis's yes (org-dec00027). 113 entries.
 - G113 carries the sherpa's QR-only rule check on v0.1.112 (Site__Agent__Sherpa 7899465): six places still give text; not yet followed. G77 noted as superseded wording. Open for Dinis: whether the short invite link is covered.
 - Research for cl-1.conductor.crm (Dinis's memo, IssuesFS): [research/2026-12-01__issuesfs-for-the-crm.md](research/2026-12-01__issuesfs-for-the-crm.md). Found at issues-fs.sgit.ai and owasp-sbot/Issues-FS*; key ideas verbatim (fractal, O&T as a contract, the lexicon, decisions, disputed edges, lite mode) and a mapping onto the CRM. "A bug might be a feature" and "decisions that can be challenged" are not stated as principles there (only today's memo); said so, with what I searched.
+- Agent views for /guide/ (admin-dev's org-task0046, asked by cl-1.conductor.crm): the page now has both rel=alternate links and the "For agents" footer line in admin-dev's markup; build.py also writes guide/index.json (crm.view/1, valid against crm/model/schemas/crm.view-1.json; data = the 113 entries, the same objects the page renders) and guide/index.md (= index.md). org-task0058 (IssuesFS research) done.
 
 ## Open
 - Pending from cl-1.crm.design (14:53 UTC; its ledger commits are paused until it has an ABP role, so not yet in issues.json at e65c2cd, 23 entries): 022 withdrawn; 009 verified; 024 to 027 = sherpa walk 03 (map to G100, G101, G98, G74); principle ids p-bigger-is-simpler (G102, G103), p-ux-per-person (G104), p-human-and-agent-view (G105). The guide already has the content; the ids go in through sync_ledger.py once published, so the graph only joins on published ids.

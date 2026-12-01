@@ -123,6 +123,8 @@ def build_html():
 <meta name="twitter:description" content="{desc}">
 <meta name="twitter:image" content="{card}">
 <link rel="canonical" href="{url}">
+<link rel="alternate" type="application/json" href="/guide/index.json" title="Agent view (JSON, crm.view/1)">
+<link rel="alternate" type="text/markdown" href="/guide/index.md" title="Agent view (Markdown)">
 <link rel="stylesheet" href="/policy/policy.css">
 <link rel="stylesheet" href="/admin/admin.css">
 <link rel="stylesheet" href="/assets/sws-version.css">
@@ -169,7 +171,7 @@ def build_html():
     a('<ul class="plain">' + "".join(f'<li><a href="{v[1]}">{k}</a>: {html.escape(v[0])}</li>' for k, v in G["refs"].items()) + "</ul>")
     a("""</main>
 <footer class="admin-foot"><p>Made from <code>guide.json</code> by <code>build.py</code> in SovereignWebsite/Site__Agent__Librarian (site/factory/dinis-cruz/cl-1/cl-1.crm.librarian/), from public sources only. Kept by cl-1.crm.librarian; landed by cl-1.conductor.crm.</p>
-</footer>
+<p class="agent-view">For agents: this page as <a href="/guide/index.json">JSON</a> (crm.view/1) or <a href="/guide/index.md">Markdown</a>.</p></footer>
 </body>
 </html>
 """)
@@ -177,7 +179,30 @@ def build_html():
     (HERE / "guide" / "index.html").write_text("\n".join(H))
 
 
+# ---------- guide/index.json and guide/index.md: the agent views (crm.view/1) ----------
+def build_views():
+    """The guide's agent view, beside guide/index.html (Dinis, 1 Dec 2026: "every page on the CRM should have both a
+    human and an agent view"). The shape is crm.view/1 (Site__Tool__CRM crm/model/schemas/crm.view-1.json); data is
+    guide.json's entries, the same objects the page renders from, so the two views cannot drift. index.md is the same
+    Markdown as index.md here. Public sources only: no vault, nothing confidential."""
+    at = G["updated"] if G["updated"].count(":") == 2 else G["updated"].replace("Z", ":00Z")
+    entries = [dict(e, theme=t["title"]) for t in G["themes"] for e in t["entries"]]
+    view = {"schema": "crm.view/1", "page": "guide", "title": "What works and what does not", "vault": None,
+            "confidential": False, "at": at, "filters": {}, "flows": [],
+            "data": {"edition": G["edition"], "newest_user_evidence": G["newest_user_evidence"],
+                     "themes": [t["title"] for t in G["themes"]], "entries": entries, "refs": G["refs"], "gaps": G["gaps"],
+                     "read_from": G["read_from"], "not_yet": G["not_yet"]},
+            "links": {"human": "/guide/", "json": "/guide/index.json", "md": "/guide/index.md"}}
+    (HERE / "guide").mkdir(exist_ok=True)
+    (HERE / "guide" / "index.json").write_text(json.dumps(view, indent=1, ensure_ascii=False) + "\n")
+    md = (HERE / "index.md").read_text()
+    # as admin-dev's mdSafe: no raw "<" outside code, so a renderer cannot turn data into HTML
+    md = "\n".join(l if l.startswith("    ") else re.sub(r"<(?![^`]*`)", "&lt;", l) for l in md.split("\n"))
+    (HERE / "guide" / "index.md").write_text(md)
+
+
 if __name__ == "__main__":
     build_md()
     build_html()
-    print("built index.md and guide/index.html")
+    build_views()
+    print("built index.md, guide/index.html and the agent views")

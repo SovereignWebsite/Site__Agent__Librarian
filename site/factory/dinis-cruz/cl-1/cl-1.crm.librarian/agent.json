@@ -43,7 +43,8 @@
     "landing": "cl-1.conductor.crm lands the newest guide commit at each of its wakes; message it only for a decision",
     "research": [
       "research/2026-12-01__issuesfs-for-the-crm.md"
-    ]
+    ],
+    "agent_views": "guide/index.json (crm.view/1) and guide/index.md, made by build.py"
   },
   "state": "idle: guide live and current; watching the ledger and the sources",
   "waiting_on": [
@@ -53,7 +54,7 @@
       "since": "2026-12-01T14:53Z"
     }
   ],
-  "updated": "2026-12-01T15:10Z",
+  "updated": "2026-12-01T15:12Z",
   "vaults": {
     "m330f3fd": "CRM team vault (non-confidential); sealed to my key by cl-1.maestro 1 Dec 13:18 UTC, signature verified (maestro.a-account-a); key held in this session only"
   },
