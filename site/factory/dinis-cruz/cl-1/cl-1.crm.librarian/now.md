@@ -1,6 +1,6 @@
 # cl-1.crm.librarian: now
 
-Updated 2026-12-01T16:39Z.
+Updated 2026-12-01T16:40Z.
 
 ## Board items
 - **org-task0029** (Working): index Dinis's design and bug notes (the ledger, issues.json) into the guidance pages, fast to show new bugs; with cl-1.crm.ontologist (graph) and cl-1.crm.design (entries).
@@ -40,7 +40,7 @@ Updated 2026-12-01T16:39Z.
 - G120 (p-link-every-ask): Dinis's words at about 16:35 UTC, checked at AgentiCCells__Cell__Email work/crm.onboarding da10f8b, crm/notes/2026-12-01-onboarding-invite-workflow.md line 12; plus his 14:52 and 14:53 words on G113 and G103. 120 entries.
 
 ## Open
-- Pending a source in Dinis's words: p-nothing-secret-leaves-the-device.
+- p-nothing-secret-leaves-the-device is G121, a draft: first half in Dinis's published words (ledger crm-ux-016, 017), second half cl-1.crm.design's inference; move it to principle when Dinis confirms.
 - Live 15:59 UTC: the 16-page /guide/ (ebe3ba9, as Site__Tool__CRM 5c31794) with the page record and drift-check fix (b1166a0, 33a0d87); /guide/index.json is the structured crm.view/1 (114 entries), kept by admin-dev's build. G115 to G119 (1d508ea) land at the conductor's next wake. cl-1.crm.design re-measures. Small: the split pages carry no version chip in the footer (the hand-built footer omits it).
 - cl-1.conductor.crm (15:12 UTC): structured views win; admin-dev's build will read or keep guide/index.{json,md}; 2738237 lands with that change. Check /guide/index.json live once it does.
 - Pending from cl-1.crm.design (14:53 UTC; its ledger commits are paused until it has an ABP role, so not yet in issues.json at e65c2cd, 23 entries): 022 withdrawn; 009 verified; 024 to 027 = sherpa walk 03 (map to G100, G101, G98, G74); Added 15:20 UTC: p-qr-pictures-only (G113), p-nothing-secret-leaves-the-device (no entry yet); crm-ux-028 (invitee sees "Set up your vault"), 029 (the sherpa's six QR-only breaks, G113), 030 to 035 (Dinis's first-visit experience: Open goes to welcome; no decision list on Today; plain decision titles; vault name only in the header; no breadcrumb on top-level pages; nav by profile), 019 superseded by org-dec00027. The guide already has the content; the ids go in through sync_ledger.py once published, so the graph only joins on published ids.

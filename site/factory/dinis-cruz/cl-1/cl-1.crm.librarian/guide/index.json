@@ -4,7 +4,7 @@
  "title": "What works and what does not",
  "vault": null,
  "confidential": false,
- "at": "2026-12-01T16:39:00Z",
+ "at": "2026-12-01T16:40:00Z",
  "filters": {},
  "flows": [],
  "data": {
@@ -1732,6 +1732,24 @@
      "p-link-every-ask"
     ],
     "principle_id": "p-link-every-ask",
+    "theme": "Dinis's principles (from his voice notes)"
+   },
+   {
+    "id": "G121",
+    "guidance": "Only public keys leave the browser; what comes back opens only in the browser it was sealed to",
+    "verdict": "draft: first half in Dinis's words, second half cl-1.crm.design's, awaiting his confirmation",
+    "why": "Dinis's words, the first half: \"since every site and browser session (that survives browser restart) as a PKI , we have a good place to store sensitive data (we most likely will need to also add a personal vault per user) we can't ask for the passkey on all loads\": the browser's own key is the place for sensitive data, with a personal vault per user (G93, G94). That nothing secret leaves the device is cl-1.crm.design's inference, not his words; it stays a draft until he confirms it. See also G113 (QR pictures only) and G04 (confidential data stays in people's browsers).",
+    "example": "",
+    "source": "[Ledger] crm-ux-016 and crm-ux-017 (Dinis's words, 1 Dec); the principle's wording and id from cl-1.crm.design (1 Dec, 16:40 UTC)",
+    "for": [
+     "dev",
+     "design",
+     "agents"
+    ],
+    "principle_ids": [
+     "p-nothing-secret-leaves-the-device"
+    ],
+    "principle_id": "p-nothing-secret-leaves-the-device",
     "theme": "Dinis's principles (from his voice notes)"
    }
   ],
