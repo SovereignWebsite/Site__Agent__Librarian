@@ -27,7 +27,8 @@
       "AgentiCCells/AgentiCCells__Cell__Email (work/crm.dev.a)",
       "SovereignWebsite/Site__Agent__Design (dev)",
       "SovereignWebsite/Site__Agent__Sherpa (dev)",
-      "https://crm.tool.sovereignweb.site"
+      "https://crm.tool.sovereignweb.site",
+      "Site__Agent__Design site/designs/crm-tool/issues/issues.json (Dinis's notes, kept by cl-1.crm.design)"
     ]
   },
   "work": {
@@ -44,9 +45,14 @@
       "what": "links to /guide/ from /admin/ and /join/ (absent on 4ad829b)",
       "who": "cl-1.conductor.crm / cl-1.crm.admin-dev",
       "since": "2026-12-01T13:31Z"
+    },
+    {
+      "what": "landing the guide update (88 entries, Dinis's notes)",
+      "who": "cl-1.conductor.crm",
+      "since": "2026-12-01T13:32Z"
     }
   ],
-  "updated": "2026-12-01T13:31Z",
+  "updated": "2026-12-01T13:32Z",
   "vaults": {
     "m330f3fd": "CRM team vault (non-confidential); sealed to my key by cl-1.maestro 1 Dec 13:18 UTC, signature verified (maestro.a-account-a); key held in this session only"
   }

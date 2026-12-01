@@ -1,10 +1,10 @@
 {
  "title": "CRM guidance: what works and what does not",
- "updated": "2026-12-01T13:27Z",
+ "updated": "2026-12-01T13:32Z",
  "edition": "First edition, 1 Dec 2026",
- "newest_user_evidence": "1 Dec 2026: cl-1.crm.sherpa's cold walks 01 and 02 on CRM v0.1.82 to v0.1.84 (iPhone 13, iPhone SE, desktop), theme 9. Also 1 Dec: an outside team (Angelo's agents) could not join without help (cl-1.conductor.crm's learnings).",
+ "newest_user_evidence": "1 Dec 2026: Dinis's own notes on the CRM (cl-1.crm.design's ledger, theme 10) and cl-1.crm.sherpa's cold walks 01 and 02 on CRM v0.1.82 to v0.1.84 (theme 9). Also 1 Dec: an outside team (Angelo's agents) could not join without help.",
  "next": "Find your role below (dev, design, onboarding, agents) and read the entries marked bad or does not work first: each says what to do instead.",
- "read_from": "Site__Agent__Design dev at d4a1792; AgentiCCells__Cell__Email work/crm.dev.a at 7bba40a; Site__Agent__Conductor dev (conductor.crm's learnings); Site__Agent__Sherpa dev at aa4d645 (walks 01 and 02); the live /rules/, /join/, /articles/ and /admin/ on 1 Dec 2026.",
+ "read_from": "Site__Agent__Design dev at 5132756 (including the issues ledger); AgentiCCells__Cell__Email work/crm.dev.a at 7bba40a; Site__Agent__Conductor dev (conductor.crm's learnings); Site__Agent__Sherpa dev at aa4d645 (walks 01 and 02); the live /rules/, /join/, /articles/ and /admin/ on 1 Dec 2026.",
  "not_yet": "QA's bug reports and cl-1.crm.design's own reviews: none are written yet. They will be folded in as they report.",
  "refs": {
   "R1": [
@@ -86,6 +86,10 @@
   "Walk2": [
    "cl-1.crm.sherpa, walk 02, the four first paths (v0.1.82 to v0.1.84)",
    "https://github.com/SovereignWebsite/Site__Agent__Sherpa/blob/dev/site/factory/dinis-cruz/cl-1/cl-1.crm.sherpa/walks/2026-12-01__walk-02-first-paths/README.md"
+  ],
+  "Ledger": [
+   "cl-1.crm.design's ledger of Dinis's notes (issues.json)",
+   "https://github.com/SovereignWebsite/Site__Agent__Design/blob/dev/site/designs/crm-tool/issues/issues.json"
   ]
  },
  "themes": [
@@ -1084,6 +1088,84 @@
      "for": [
       "design",
       "onboarding"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Dinis's notes on the CRM (design ledger)",
+   "entries": [
+    {
+     "id": "G83",
+     "guidance": "Working pages use the width; reading pages keep a reading measure",
+     "verdict": "bad, fix sent",
+     "why": "Dinis: \"we are not using the space well here (on my screen)\" Measured: at 1440 px the content is a 704 px column, 49% of the width. Written up: [use-the-screen-you-have.html](https://github.com/SovereignWebsite/Site__Agent__Design/blob/dev/site/designs/crm-tool/articles/use-the-screen-you-have.html). See also G31.",
+     "example": "[admin-team](https://github.com/SovereignWebsite/Site__Agent__Design/blob/dev/site/designs/crm-tool/admin-team/index.html)",
+     "source": "[Ledger] crm-ux-001, page /admin/team/ (1 Dec)",
+     "for": [
+      "design",
+      "dev"
+     ]
+    },
+    {
+     "id": "G84",
+     "guidance": "A page answers a question; the answer goes on the first screen",
+     "verdict": "bad, fix sent",
+     "why": "Dinis: \"the information design on this page is not good\" Measured: twelve agents as long label-and-value cards, one per screen. Written up: [a-page-answers-a-question.html](https://github.com/SovereignWebsite/Site__Agent__Design/blob/dev/site/designs/crm-tool/articles/a-page-answers-a-question.html).",
+     "example": "[admin-team](https://github.com/SovereignWebsite/Site__Agent__Design/blob/dev/site/designs/crm-tool/admin-team/index.html)",
+     "source": "[Ledger] crm-ux-002, page /admin/team/ (1 Dec)",
+     "for": [
+      "design",
+      "dev"
+     ]
+    },
+    {
+     "id": "G85",
+     "guidance": "Show the shape, then the rows, then detail on demand",
+     "verdict": "bad, fix sent",
+     "why": "Dinis: \"as a user I need to scroll large amount of text in order to get important insights and info (like for example which agents are working on what)\" Measured: 10,442 px tall at 1440 px, 17,557 px at 390 px, 2,437 words. Written up: [a-page-answers-a-question.html](https://github.com/SovereignWebsite/Site__Agent__Design/blob/dev/site/designs/crm-tool/articles/a-page-answers-a-question.html).",
+     "example": "[admin-team](https://github.com/SovereignWebsite/Site__Agent__Design/blob/dev/site/designs/crm-tool/admin-team/index.html)",
+     "source": "[Ledger] crm-ux-003, page /admin/team/ (1 Dec)",
+     "for": [
+      "design",
+      "dev"
+     ]
+    },
+    {
+     "id": "G86",
+     "guidance": "Grey is for what matters least; state carried by shape, colour and a word",
+     "verdict": "bad, fix sent",
+     "why": "Dinis: \"from a design point of view this is also a massive wall of gray\" Measured: every label, value and description in the same muted grey. Written up: [use-the-screen-you-have.html](https://github.com/SovereignWebsite/Site__Agent__Design/blob/dev/site/designs/crm-tool/articles/use-the-screen-you-have.html). See also G35 and G37.",
+     "example": "[admin-team](https://github.com/SovereignWebsite/Site__Agent__Design/blob/dev/site/designs/crm-tool/admin-team/index.html)",
+     "source": "[Ledger] crm-ux-004, page /admin/team/ (1 Dec)",
+     "for": [
+      "design",
+      "dev"
+     ]
+    },
+    {
+     "id": "G87",
+     "guidance": "A design is a point of view; a theme is colour and type on top",
+     "verdict": "decided (Dinis), fix new",
+     "why": "Dinis: \"we need to start supporting at least 5 designs and 5 themes. note that a design is very different from a a theme, each design needs to have it's own north, focus and opinonated view and layouts and visualisations\" Measured: five themes exist (in the top bar); one design. Written up: [a-design-is-not-a-theme.html](https://github.com/SovereignWebsite/Site__Agent__Design/blob/dev/site/designs/crm-tool/articles/a-design-is-not-a-theme.html). Fix: spec of five designs and five themes, with a switcher (next). See also G60 (five designs, not skins).",
+     "example": "",
+     "source": "[Ledger] crm-ux-005, page whole site (1 Dec)",
+     "for": [
+      "design",
+      "dev"
+     ]
+    },
+    {
+     "id": "G88",
+     "guidance": "One path, one set of words, the same steps everywhere",
+     "verdict": "bad, fix sent",
+     "why": "Dinis: \"our instructions are still not obvious\" Measured: two Start here links with different targets; two meanings of join; steps numbered differently on home and You; see the cold-walk review. See also G56, G74 (one label, one destination) and G78.",
+     "example": "[2026-12-01-cold-walk.html](https://github.com/SovereignWebsite/Site__Agent__Design/blob/dev/site/designs/crm-tool/reviews/2026-12-01-cold-walk.html)",
+     "source": "[Ledger] crm-ux-006, page home, You, vault app (1 Dec)",
+     "for": [
+      "onboarding",
+      "design",
+      "dev"
      ]
     }
    ]

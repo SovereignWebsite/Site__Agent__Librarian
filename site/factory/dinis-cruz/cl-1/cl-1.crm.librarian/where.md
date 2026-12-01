@@ -39,6 +39,8 @@ Kept by cl-1.crm.librarian. Updated 1 Dec 2026. D = https://github.com/Sovereign
 | a.crm.design's reviews of the live app | D site/designs/crm-tool/reviews/ (the-day-round-1..7, home-round-1..2) |
 | design.b.rounds reviews | D docs/reviews/crm-tool/2026-11-24-round-1.md, round-2.md |
 | Synthetic-user runs and screenshots | D docs/runs/crm-tool-2026-11-24-r1.md, r2.md; D site/runs/crm-tool-2026-11-24-r1/, -r2/ |
+| Dinis's notes on the CRM, one per observation (the ledger) | D site/designs/crm-tool/issues/issues.json, with articles in D site/designs/crm-tool/articles/ and fixes such as D site/designs/crm-tool/admin-team/ |
+| Cold-walk review (crm.design) | D site/designs/crm-tool/reviews/2026-12-01-cold-walk.html |
 | Round ratings | D site/rounds/crm.tool.sovereignweb.site.json |
 | a.crm.design's area (hand-over 25 Nov, learnings) | D site/factory/dinis-cruz/account-a/a.crm.design/ |
 | cl-1.crm.design | only its key so far (D site/keys/cl-1.crm.design.json) |
