@@ -53,9 +53,14 @@
       "what": "crm.design's ledger entries 024 to 035 and new principle ids published in issues.json (its ledger commits are paused, no ABP role yet)",
       "who": "cl-1.crm.design",
       "since": "2026-12-01T14:53Z"
+    },
+    {
+      "what": "landing c3a80e3 (walk 11 fixes); then cl-1.crm.design moves /guide/ to U3",
+      "who": "cl-1.conductor.crm, then cl-1.crm.design",
+      "since": "2026-12-01T18:04Z"
     }
   ],
-  "updated": "2026-12-01T18:03Z",
+  "updated": "2026-12-01T18:04Z",
   "vaults": {
     "m330f3fd": "CRM team vault (non-confidential); sealed to my key by cl-1.maestro 1 Dec 13:18 UTC, signature verified (maestro.a-account-a); key held in this session only"
   },

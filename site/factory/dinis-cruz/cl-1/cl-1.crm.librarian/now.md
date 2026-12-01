@@ -1,6 +1,6 @@
 # cl-1.crm.librarian: now
 
-Updated 2026-12-01T18:03Z.
+Updated 2026-12-01T18:04Z.
 
 ## Board items
 - **org-task0029** (Working): index Dinis's design and bug notes (the ledger, issues.json) into the guidance pages, fast to show new bugs; with cl-1.crm.ontologist (graph) and cl-1.crm.design (entries).
@@ -46,6 +46,7 @@ Updated 2026-12-01T18:03Z.
 - The sherpa's walk 11, the guide's first cold walk (v0.1.153): no dead end, answers on the first screen, the walk part of U3 met once a stale fact is fixed. Done: G40 fixed (Dinis's iPad opened a vault from a QR picture at 14:57, Site__Tool__CRM crm/notes/memo.md), the stale gap gone; role pages put what is still open first, then "Lessons (fixed)" and what works, folded; the entry id moves to the end of each line, the guidance is the link; the index says who the guide is for, with the short plain link to Today. New G126 (an unknown address says so; walk 10). 126 entries; html-validate, axe, 341 links all pass; longest page 3,560 px.
 
 ## Open
+- The guide's record with ux_level 2 is on Site__Tool__CRM dev (5eef918; no drift). cl-1.crm.design (18:01 UTC): the walk part of U3 is met; it moves /guide/ to U3 once c3a80e3 (the stale iPad line fixed) is live. Its call on ids (at the end of the line, muted) is what c3a80e3 does: the id is a .tag after the guidance (the site's only muted inline style).
 - p-nothing-secret-leaves-the-device is G121, a draft: first half in Dinis's published words (ledger crm-ux-016, 017), second half cl-1.crm.design's inference; move it to principle when Dinis confirms.
 - Live 15:59 UTC: the 16-page /guide/ (ebe3ba9, as Site__Tool__CRM 5c31794) with the page record and drift-check fix (b1166a0, 33a0d87); /guide/index.json is the structured crm.view/1 (114 entries), kept by admin-dev's build. G115 to G119 (1d508ea) land at the conductor's next wake. cl-1.crm.design re-measures. Small: the split pages carry no version chip in the footer (the hand-built footer omits it).
 - cl-1.conductor.crm (15:12 UTC): structured views win; admin-dev's build will read or keep guide/index.{json,md}; 2738237 lands with that change. Check /guide/index.json live once it does.
