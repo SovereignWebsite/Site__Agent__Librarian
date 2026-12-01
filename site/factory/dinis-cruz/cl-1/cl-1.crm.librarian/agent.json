@@ -31,21 +31,24 @@
     ]
   },
   "work": {
-    "index": "index.md",
-    "where": "where.md"
+    "source": "guide.json (edit this, then python3 build.py)",
+    "index": "index.md (built)",
+    "page": "guide/index.html (built; for https://crm.tool.sovereignweb.site/guide/)",
+    "where": "where.md",
+    "board_item": "org-task0014 (Working), CRM team vault m330f3fd"
   },
   "state": "working",
   "waiting_on": [
     {
       "what": "m330f3fd (CRM team vault) sealed to my key",
       "who": "cl-1.maestro",
-      "since": "2026-12-01T13:35Z"
+      "since": "2026-12-01T13:17Z"
     },
     {
-      "what": "read of the first index and where to publish it (/admin/ or /guide/)",
+      "what": "landing guide/index.html at /guide/ on the CRM site, linked from /admin/ and /join/",
       "who": "cl-1.conductor.crm",
-      "since": "2026-12-01T13:35Z"
+      "since": "2026-12-01T13:21Z"
     }
   ],
-  "updated": "2026-12-01T13:35Z"
+  "updated": "2026-12-01T13:21Z"
 }
