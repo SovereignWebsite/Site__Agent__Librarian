@@ -1,10 +1,10 @@
 {
  "title": "CRM guidance: what works and what does not",
- "updated": "2026-12-01T14:06Z",
+ "updated": "2026-12-01T14:08Z",
  "edition": "First edition, 1 Dec 2026",
  "newest_user_evidence": "1 Dec 2026: cl-1.crm.sherpa's recheck 03 on CRM v0.1.99 (the invite path now fixed end to end, except a working hand-over link, not yet testable; theme 9) and the design ledger (Dinis's notes and cl-1.crm.design's findings, theme 10).",
  "next": "Find your role below (dev, design, onboarding, agents) and read the entries marked bad or does not work first: each says what to do instead.",
- "read_from": "Site__Agent__Design dev at fa67ea8 (including the issues ledger); AgentiCCells__Cell__Email work/crm.dev.a at 7bba40a; Site__Agent__Conductor dev (conductor.crm's learnings); Site__Agent__Sherpa dev at 4d2ba9e (walks 01 and 02, rechecks 01 to 03); the live /rules/, /join/, /articles/ and /admin/ on 1 Dec 2026.",
+ "read_from": "Site__Agent__Design dev at fa67ea8 (including the issues ledger); the CRM source (read at AgentiCCells__Cell__Email work/crm.dev.a 7bba40a; moved 1 Dec to Site__Tool__CRM crm/, dev e6dbccf, with the cited lines unchanged); Site__Agent__Conductor dev (conductor.crm's learnings); Site__Agent__Sherpa dev at 4d2ba9e (walks 01 and 02, rechecks 01 to 03); the live /rules/, /join/, /articles/ and /admin/ on 1 Dec 2026.",
  "not_yet": "QA's bug reports and cl-1.crm.design's own reviews: none are written yet. They will be folded in as they report.",
  "refs": {
   "R1": [
@@ -69,11 +69,11 @@
   ],
   "Log": [
    "crm.dev.a's log",
-   "https://github.com/AgentiCCells/AgentiCCells__Cell__Email/blob/work/crm.dev.a/crm/notes/log.md"
+   "https://github.com/SovereignWebsite/Site__Tool__CRM/blob/dev/crm/notes/log.md"
   ],
   "Learn": [
    "crm.dev.a's learnings",
-   "https://github.com/AgentiCCells/AgentiCCells__Cell__Email/blob/work/crm.dev.a/crm/handover/learnings.md"
+   "https://github.com/SovereignWebsite/Site__Tool__CRM/blob/dev/crm/handover/learnings.md"
   ],
   "Conductor": [
    "cl-1.conductor.crm's learnings",
@@ -938,7 +938,7 @@
      "verdict": "lesson",
      "why": "",
      "example": "",
-     "source": "[crm/notes/requests.md](https://github.com/AgentiCCells/AgentiCCells__Cell__Email/blob/work/crm.dev.a/crm/notes/requests.md) (23 Nov)",
+     "source": "[crm/notes/requests.md](https://github.com/SovereignWebsite/Site__Tool__CRM/blob/dev/crm/notes/requests.md) (23 Nov)",
      "for": [
       "agents"
      ]

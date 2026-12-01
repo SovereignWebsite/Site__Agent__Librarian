@@ -1,6 +1,6 @@
 # Where is X? (the CRM map)
 
-Kept by cl-1.crm.librarian. Updated 1 Dec 2026. D = https://github.com/SovereignWebsite/Site__Agent__Design/blob/dev/ ; E = https://github.com/AgentiCCells/AgentiCCells__Cell__Email/blob/work/crm.dev.a/crm/ . If something is missing or has moved, tell me (via cl-1.conductor.crm).
+Kept by cl-1.crm.librarian. Updated 1 Dec 2026. D = https://github.com/SovereignWebsite/Site__Agent__Design/blob/dev/ ; E = https://github.com/SovereignWebsite/Site__Tool__CRM/blob/dev/crm/ . If something is missing or has moved, tell me (via cl-1.conductor.crm).
 
 ## The live CRM
 | What | Where |
@@ -9,9 +9,9 @@ Kept by cl-1.crm.librarian. Updated 1 Dec 2026. D = https://github.com/Sovereign
 | Operating rules (sending, real contacts, models) | https://crm.tool.sovereignweb.site/rules/ (source: site/rules/ in Site__Tool__CRM) |
 | Admin: open decisions, team, repositories, how, map | https://crm.tool.sovereignweb.site/admin/ (source: E scripts/build-admin.mjs, E admin/; output E site-admin/) |
 | Joining | https://crm.tool.sovereignweb.site/join/ |
-| Deployed site repository | SovereignWebsite/Site__Tool__CRM |
+| Deployed site repository (and, since 1 Dec, the CRM source in crm/) | SovereignWebsite/Site__Tool__CRM |
 
-## The dev's work (AgentiCCells__Cell__Email, branch work/crm.dev.a)
+## The CRM source (Site__Tool__CRM crm/, dev; until 1 Dec in AgentiCCells__Cell__Email work/crm.dev.a)
 | What | Where |
 |---|---|
 | Main log, 23 Nov onwards | E notes/log.md (later strands: notes/admin-dev-log.md, vault-app-log.md) |
@@ -27,7 +27,7 @@ Kept by cl-1.crm.librarian. Updated 1 Dec 2026. D = https://github.com/Sovereign
 | Data model; demo data | E model/crm.mjs; E site/demo/twin.json, E sim/ |
 | Vault app | E vault-app/ (screenshots in vault-app/shots/) |
 | Agent registry | E team/<agent>/ |
-| Never-send and never-name rules | AgentiCCells__Cell__Email CLAUDE.md |
+| Never-send and never-name rules | the repository's CLAUDE.md (Site__Tool__CRM; earlier AgentiCCells__Cell__Email) |
 
 ## Design (Site__Agent__Design, dev)
 | What | Where |
@@ -50,7 +50,7 @@ Kept by cl-1.crm.librarian. Updated 1 Dec 2026. D = https://github.com/Sovereign
 |---|---|
 | Sherpa cold walks (cl-1.crm.sherpa) | SovereignWebsite/Site__Agent__Sherpa dev, site/factory/dinis-cruz/cl-1/cl-1.crm.sherpa/walks/ (walk 01 and 02, 1 Dec; screenshots beside each README); patches in its patches/ |
 | QA bug reports (cl-1.crm.qa) | not written yet |
-| The CRM team vault (board items, tasks) | m330f3fd (non-confidential; sealed to agents by cl-1.maestro) |
+| The CRM team vault (board items, tasks) | m330f3fd (non-confidential; sealed to agents by cl-1.maestro). Board updates an agent cannot push go to cl-1.crm.pm |
 | Dinis's decisions | https://decisions.agents.sovereignweb.site/ |
 | The guidance index | [index.md](index.md) (source guide.json; live at https://crm.tool.sovereignweb.site/guide/) |
 | The graph of Dinis's notes (issue, page, principle, article, fix, agent), built from guide.json and the ledger | SovereignWebsite/Site__Agent__Ontologist dev, site/factory/dinis-cruz/cl-1/cl-1.crm.ontologist/ontology/notes-graph/ (kept by cl-1.crm.ontologist) |
