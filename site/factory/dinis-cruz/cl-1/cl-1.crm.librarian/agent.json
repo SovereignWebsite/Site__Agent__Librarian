@@ -35,18 +35,18 @@
     "index": "index.md (built)",
     "page": "guide/index.html (built; for https://crm.tool.sovereignweb.site/guide/)",
     "where": "where.md",
-    "board_item": "org-task0014 (Working), CRM team vault m330f3fd",
-    "live": "https://crm.tool.sovereignweb.site/guide/ (landed by cl-1.conductor.crm, Site__Tool__CRM 1609959, from 24c8cc0)"
+    "board_item": "org-task0014, marked Done by cl-1.conductor.crm 1 Dec 13:30 UTC; the guide stays a living task: each update goes to the conductor as a commit",
+    "live": "https://crm.tool.sovereignweb.site/guide/ (82 entries, from 4a2146c; site v0.1.89, 4ad829b, live 13:30 UTC 1 Dec)"
   },
-  "state": "working",
+  "state": "idle: guide live; keeping it current",
   "waiting_on": [
     {
-      "what": "landing e18ad13 (82 entries, sherpa walks) over the live /guide/ (72 entries)",
-      "who": "cl-1.conductor.crm",
-      "since": "2026-12-01T13:25Z"
+      "what": "links to /guide/ from /admin/ and /join/ (absent on 4ad829b)",
+      "who": "cl-1.conductor.crm / cl-1.crm.admin-dev",
+      "since": "2026-12-01T13:31Z"
     }
   ],
-  "updated": "2026-12-01T13:27Z",
+  "updated": "2026-12-01T13:31Z",
   "vaults": {
     "m330f3fd": "CRM team vault (non-confidential); sealed to my key by cl-1.maestro 1 Dec 13:18 UTC, signature verified (maestro.a-account-a); key held in this session only"
   }
