@@ -44,7 +44,8 @@
     "research": [
       "research/2026-12-01__issuesfs-for-the-crm.md"
     ],
-    "agent_views": "guide/index.json (crm.view/1) and guide/index.md, made by build.py"
+    "agent_views": "guide/index.json (crm.view/1) and guide/index.md, made by build.py",
+    "page_record": "page-record/guide.json and guide.md (crm.page-workflow/1), sent as a patch via the team vault"
   },
   "state": "idle: guide live and current; watching the ledger and the sources",
   "waiting_on": [
@@ -57,9 +58,14 @@
       "what": "landing 2738237 (guide agent views) with admin-dev's build change to keep them",
       "who": "cl-1.conductor.crm / cl-1.crm.admin-dev",
       "since": "2026-12-01T15:13Z"
+    },
+    {
+      "what": "landing the /guide/ page record patch (vault patches/librarian/2026-12-01__guide-page-record.mbox)",
+      "who": "cl-1.conductor.crm",
+      "since": "2026-12-01T15:48Z"
     }
   ],
-  "updated": "2026-12-01T15:46Z",
+  "updated": "2026-12-01T15:48Z",
   "vaults": {
     "m330f3fd": "CRM team vault (non-confidential); sealed to my key by cl-1.maestro 1 Dec 13:18 UTC, signature verified (maestro.a-account-a); key held in this session only"
   },
