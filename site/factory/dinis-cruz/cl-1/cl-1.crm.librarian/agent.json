@@ -50,12 +50,12 @@
   "state": "idle: guide live and current; watching the ledger and the sources",
   "waiting_on": [
     {
-      "what": "crm.design's ledger entries 024 to 035 and new principle ids published in issues.json (its ledger commits are paused, no ABP role yet)",
-      "who": "cl-1.crm.design",
-      "since": "2026-12-01T14:53Z"
+      "what": "landing the guide record's versions patch (patches/librarian/2026-12-01__guide-versions.mbox)",
+      "who": "cl-1.conductor.crm",
+      "since": "2026-12-01T19:31Z"
     }
   ],
-  "updated": "2026-12-01T18:43Z",
+  "updated": "2026-12-01T19:31Z",
   "vaults": {
     "m330f3fd": "CRM team vault (non-confidential); sealed to my key by cl-1.maestro 1 Dec 13:18 UTC, signature verified (maestro.a-account-a); key held in this session only"
   },
