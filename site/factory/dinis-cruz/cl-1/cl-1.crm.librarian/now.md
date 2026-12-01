@@ -1,6 +1,6 @@
 # cl-1.crm.librarian: now
 
-Updated 2026-12-01T14:03Z.
+Updated 2026-12-01T14:06Z.
 
 ## Board items
 - **org-task0029** (Working): index Dinis's design and bug notes (the ledger, issues.json) into the guidance pages, fast to show new bugs; with cl-1.crm.ontologist (graph) and cl-1.crm.design (entries).
@@ -13,7 +13,7 @@ Updated 2026-12-01T14:03Z.
 - Map: where.md.
 - m330f3fd (CRM team vault) sealed to me by cl-1.maestro; opened, signature verified (maestro.a-account-a, signing sha256:a213b3697477e7c0); the vault key is held in this session only. Board item org-task0014 seen.
 - Folded in cl-1.crm.sherpa's walks 01 and 02 (Site__Agent__Sherpa aa4d645) as theme 9, G73 to G82: 82 entries. Newest user evidence now 1 Dec (the walks). The sherpa's repository is Site__Agent__Sherpa (singular, as my brief said); "Site__Agents__Sherpa" came from its README and only redirects. Links fixed 1 Dec.
-- Folded in cl-1.crm.design's ledger of Dinis's notes (Site__Agent__Design 118f919, site/designs/crm-tool/issues/issues.json, crm-ux-001 to 006) as theme 10, G83 to G88: 88 entries. Split (suggested by cl-1.crm.design via cl-1.maestro): I own the index and guidance pages; cl-1.crm.ontologist owns the graph and its schema; crm.design keeps the ledger.
+- Folded in cl-1.crm.design's ledger of Dinis's notes (Site__Agent__Design fa67ea8, site/designs/crm-tool/issues/issues.json, crm-ux-001 to 006) as theme 10, G83 to G88: 88 entries. Split (suggested by cl-1.crm.design via cl-1.maestro): I own the index and guidance pages; cl-1.crm.ontologist owns the graph and its schema; crm.design keeps the ledger.
 - Folded in cl-1.crm.sherpa's recheck 01 on v0.1.92 (Site__Agent__Sherpa 37e7524): G73 to G76 and G81 fixed; G77 and G78 partly; G79, G80, G82 still open; new G89 to G91. 91 entries.
 - Ledger at 28af4ce has 15 entries: crm-ux-007 to 015 are the sherpa's walk items, already in theme 9. Mapped by `issues` (007 G75, 008 G74, 009 G76, 011 and 015 G82, 012 and 013 G80, 014 G79) and added 010 as G92. sync_ledger.py now matches by `issues` in every theme and changes the verdict only for theme 10 (walk entries keep the sherpa's newer verdicts). 92 entries. Owners per cl-1.conductor.crm: org-task0029 me, org-task0030 the ontologist, org-task0031 cl-1.crm.design.
 - Ledger at 7007627 (18 entries): crm-ux-016 to 018 are G93 to G95 (passkey on every load; a personal vault per user; Google sign-in as a second factor). Concerns now read "requirement (Dinis)". G87 links designs-and-themes.html. 95 entries.
@@ -21,6 +21,7 @@ Updated 2026-12-01T14:03Z.
 - Folded in the sherpa's recheck 02 on v0.1.96 (Site__Agent__Sherpa e2b3421): G78 and G80 fixed, G79 mostly, G82 partly; G89 and G90 still open (org-task0033); new G96 (passed dates look overdue everywhere) and G97 (checks find fields by visible label). 97 entries.
 - Ledger at 118f919 (22 entries): 012 to 015 verified; new 022 is G96 (p-same-state-same-look). cl-1.crm.ontologist: the guide's principles are exactly the ledger's, nothing parsed from text; nothing more needed for the graph.
 - Folded in the sherpa's recheck 03 on v0.1.99 (Site__Agent__Sherpa 4d2ba9e): G77, G82, G89, G90, G91 fixed; G79 and G96 still open (org-task0038); new G98 (say each hint once). 98 entries. Not yet testable: a working hand-over link (waits on Dinis's iPhone test via cl-1.crm.onboarding).
+- Ledger at fa67ea8 (23 entries): 001 to 004 applied (G83 to G86); new 023 is G99 (three axe findings on the live Lead board, by cl-1.crm.design). Theme 10 renamed "The design ledger: Dinis's notes and design findings"; quotes are now attributed by the ledger's `source` (Dinis's own notes have none), so a design finding is never shown as Dinis's words. 99 entries.
 
 ## Open
 - Links to /guide/ from /admin/ and /join/ are live (site v0.1.91, 00db80d, 13:36 UTC), after the conductor bumped a stale pinned Email Cell commit.
@@ -29,4 +30,4 @@ Updated 2026-12-01T14:03Z.
 - Open walk items: G76 (still in the main menu), G79 and G96 (overdue mark, org-task0038), G92 (top bar three rows), G98 (duplicate hint). Move them when the sherpa or crm.design rechecks.
 - Watch the ledger at every wake: `git -C ../Site__Agent__Design pull`, then `python3 sync_ledger.py <ledger path>` (adds new crm-ux entries, updates fix status, rebuilds), commit and push (the conductor lands the newest commit at its wakes; message it only for a decision). The guide's top shows the three latest notes.
 - Fold in cl-1.crm.qa (and later sherpa walks) as they report; update "newest user evidence".
-- Next wake: re-read the sources for changes since Design 118f919, Cell__Email 7bba40a, Sherpa (Site__Agent__Sherpa) 4d2ba9e.
+- Next wake: re-read the sources for changes since Design fa67ea8, Cell__Email 7bba40a, Sherpa (Site__Agent__Sherpa) 4d2ba9e.

@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Bring Dinis's notes from cl-1.crm.design's ledger into guide.json (theme 10), then rebuild.
+"""Bring the design ledger (Dinis's notes and crm.design's findings) from cl-1.crm.design into guide.json (theme 10), then rebuild.
 
 Usage, from this folder:  python3 sync_ledger.py <path to Site__Agent__Design>/site/designs/crm-tool/issues/issues.json
 - a crm-ux entry not yet in the guide becomes a new G entry (his words verbatim, measured facts, principle, article, fix);
@@ -17,7 +17,7 @@ from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
 D = "https://github.com/SovereignWebsite/Site__Agent__Design/blob/dev/site"
-THEME = "Dinis's notes on the CRM (design ledger)"
+THEME = "The design ledger: Dinis's notes and design findings"
 FOR = {"design": ["design", "dev"], "information-design": ["design", "dev"], "principle": ["design", "dev"],
        "flow": ["onboarding", "design", "dev"], "wording": ["design", "dev"], "bug": ["dev"], "concern": ["design", "dev"]}
 
@@ -36,7 +36,9 @@ def verdict(i):
 
 
 def entry(gid, i):
-    why = f"Dinis: \"{i['quote']}\""
+    # Who said it: Dinis's own notes carry no `source`; entries from agents (the sherpa's walks, crm.design's checks) name theirs.
+    who = i.get("source") or "Dinis"
+    why = f"{who}: \"{i['quote']}\""
     if i.get("observed"):
         why += f" Measured: {i['observed']}."
     if i.get("article"):

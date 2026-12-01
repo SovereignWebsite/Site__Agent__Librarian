@@ -53,7 +53,7 @@ def build_md():
          f"What is good, what works, what is bad and what does not work in the CRM ({SITE}). Kept by cl-1.crm.librarian. "
          f"**{G['edition']}; updated {G['updated']}.** Built from [guide.json](guide.json) by build.py; the page for the CRM site is [guide/index.html](guide/index.html). \"Where is X?\" is in [where.md](where.md).", "",
          f"**Newest user evidence:** {G['newest_user_evidence']}", "",
-         "**Latest notes from Dinis:** " + "; ".join(f"{e['id']} {e['guidance']} [{e['verdict']}]" for e in latest_entries()) + ".", "",
+         "**Latest from the design ledger:** " + "; ".join(f"{e['id']} {e['guidance']} [{e['verdict']}]" for e in latest_entries()) + ".", "",
          "Each entry: the guidance; **[verdict]** (works, good, bad, does not work, decided, requirement); why, in the source's words where possible; "
          "the example and source with its date; who it is for (**dev**, **design**, **onboarding**, **agents**). Nothing here is new guidance of mine. "
          "Where a source says a thing was fixed, the entry says so.", "",
@@ -76,8 +76,8 @@ def build_md():
 
 
 def latest_entries(n=3):
-    """The newest entries from Dinis's notes (theme 10), newest first, so a new bug shows at the top at once."""
-    t = next((t for t in G["themes"] if t["title"].startswith("Dinis's notes")), None)
+    """The newest entries from the design ledger (theme 10), newest first, so a new bug shows at the top at once."""
+    t = next((t for t in G["themes"] if t["title"].startswith("The design ledger")), None)
     return list(reversed(t["entries"]))[:n] if t else []
 
 
@@ -86,7 +86,7 @@ def latest_html():
     if not es:
         return ""
     items = "".join(f'<li><a href="#{e["id"].lower()}">{e["id"]}</a> {inline(e["guidance"])} <span class="tag">{html.escape(e["verdict"])}</span></li>' for e in es)
-    return f'<p><strong>Latest notes from Dinis</strong> (<a href="#{slug(next(t["title"] for t in G["themes"] if t["title"].startswith("Dinis"))) }">all</a>):</p>\n<ul class="plain">{items}</ul>'
+    return f'<p><strong>Latest from the design ledger</strong> (Dinis&#39;s notes and crm.design&#39;s findings) (<a href="#{slug(next(t["title"] for t in G["themes"] if t["title"].startswith("The design ledger"))) }">all</a>):</p>\n<ul class="plain">{items}</ul>'
 
 
 # ---------- guide/index.html ----------

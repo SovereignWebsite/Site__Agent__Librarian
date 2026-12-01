@@ -1,10 +1,10 @@
 {
  "title": "CRM guidance: what works and what does not",
- "updated": "2026-12-01T14:02Z",
+ "updated": "2026-12-01T14:06Z",
  "edition": "First edition, 1 Dec 2026",
- "newest_user_evidence": "1 Dec 2026: cl-1.crm.sherpa's recheck 03 on CRM v0.1.99 (the invite path now fixed end to end, except a working hand-over link, not yet testable; theme 9) and Dinis's own notes on the CRM (cl-1.crm.design's ledger, theme 10).",
+ "newest_user_evidence": "1 Dec 2026: cl-1.crm.sherpa's recheck 03 on CRM v0.1.99 (the invite path now fixed end to end, except a working hand-over link, not yet testable; theme 9) and the design ledger (Dinis's notes and cl-1.crm.design's findings, theme 10).",
  "next": "Find your role below (dev, design, onboarding, agents) and read the entries marked bad or does not work first: each says what to do instead.",
- "read_from": "Site__Agent__Design dev at 118f919 (including the issues ledger); AgentiCCells__Cell__Email work/crm.dev.a at 7bba40a; Site__Agent__Conductor dev (conductor.crm's learnings); Site__Agent__Sherpa dev at 4d2ba9e (walks 01 and 02, rechecks 01 to 03); the live /rules/, /join/, /articles/ and /admin/ on 1 Dec 2026.",
+ "read_from": "Site__Agent__Design dev at fa67ea8 (including the issues ledger); AgentiCCells__Cell__Email work/crm.dev.a at 7bba40a; Site__Agent__Conductor dev (conductor.crm's learnings); Site__Agent__Sherpa dev at 4d2ba9e (walks 01 and 02, rechecks 01 to 03); the live /rules/, /join/, /articles/ and /admin/ on 1 Dec 2026.",
  "not_yet": "QA's bug reports and cl-1.crm.design's own reviews: none are written yet. They will be folded in as they report.",
  "refs": {
   "R1": [
@@ -1268,12 +1268,12 @@
    ]
   },
   {
-   "title": "Dinis's notes on the CRM (design ledger)",
+   "title": "The design ledger: Dinis's notes and design findings",
    "entries": [
     {
      "id": "G83",
      "guidance": "Working pages use the width; reading pages keep a reading measure",
-     "verdict": "bad, fix sent",
+     "verdict": "bad, fix applied",
      "why": "Dinis: \"we are not using the space well here (on my screen)\" Measured: at 1440 px the content is a 704 px column, 49% of the width. Written up: [use-the-screen-you-have.html](https://github.com/SovereignWebsite/Site__Agent__Design/blob/dev/site/designs/crm-tool/articles/use-the-screen-you-have.html). See also G31.",
      "example": "[admin-team](https://github.com/SovereignWebsite/Site__Agent__Design/blob/dev/site/designs/crm-tool/admin-team/index.html)",
      "source": "[Ledger] crm-ux-001, page /admin/team/ (1 Dec)",
@@ -1292,7 +1292,7 @@
     {
      "id": "G84",
      "guidance": "A page answers a question; the answer goes on the first screen",
-     "verdict": "bad, fix sent",
+     "verdict": "bad, fix applied",
      "why": "Dinis: \"the information design on this page is not good\" Measured: twelve agents as long label-and-value cards, one per screen. Written up: [a-page-answers-a-question.html](https://github.com/SovereignWebsite/Site__Agent__Design/blob/dev/site/designs/crm-tool/articles/a-page-answers-a-question.html).",
      "example": "[admin-team](https://github.com/SovereignWebsite/Site__Agent__Design/blob/dev/site/designs/crm-tool/admin-team/index.html)",
      "source": "[Ledger] crm-ux-002, page /admin/team/ (1 Dec)",
@@ -1311,7 +1311,7 @@
     {
      "id": "G85",
      "guidance": "Show the shape, then the rows, then detail on demand",
-     "verdict": "bad, fix sent",
+     "verdict": "bad, fix applied",
      "why": "Dinis: \"as a user I need to scroll large amount of text in order to get important insights and info (like for example which agents are working on what)\" Measured: 10,442 px tall at 1440 px, 17,557 px at 390 px, 2,437 words. Written up: [a-page-answers-a-question.html](https://github.com/SovereignWebsite/Site__Agent__Design/blob/dev/site/designs/crm-tool/articles/a-page-answers-a-question.html).",
      "example": "[admin-team](https://github.com/SovereignWebsite/Site__Agent__Design/blob/dev/site/designs/crm-tool/admin-team/index.html)",
      "source": "[Ledger] crm-ux-003, page /admin/team/ (1 Dec)",
@@ -1330,7 +1330,7 @@
     {
      "id": "G86",
      "guidance": "Grey is for what matters least; state carried by shape, colour and a word",
-     "verdict": "bad, fix sent",
+     "verdict": "bad, fix applied",
      "why": "Dinis: \"from a design point of view this is also a massive wall of gray\" Measured: every label, value and description in the same muted grey. Written up: [use-the-screen-you-have.html](https://github.com/SovereignWebsite/Site__Agent__Design/blob/dev/site/designs/crm-tool/articles/use-the-screen-you-have.html). See also G35 and G37.",
      "example": "[admin-team](https://github.com/SovereignWebsite/Site__Agent__Design/blob/dev/site/designs/crm-tool/admin-team/index.html)",
      "source": "[Ledger] crm-ux-004, page /admin/team/ (1 Dec)",
@@ -1442,6 +1442,24 @@
       "p-more-than-one-factor"
      ],
      "principle_id": "p-more-than-one-factor"
+    },
+    {
+     "id": "G99",
+     "guidance": "Every page passes the same accessibility checks the deploy runs",
+     "verdict": "bad, fix new",
+     "why": "cl-1.crm.design, axe on the live app: \"axe (wcag2a/aa, 2.1, best-practice) on the live Lead board at 390 px: region on #banner, select-name on #theme, color-contrast on .q-wait\" Measured: v0.1.96 to 0.1.98, unpatched. Fix: Put the banner inside a landmark; give the theme select a label it wraps or aria-labelledby; darken .q-wait to 4.5:1.. See also G33.",
+     "example": "",
+     "source": "[Ledger] crm-ux-023, page /app/#/board (1 Dec)",
+     "for": [
+      "dev"
+     ],
+     "issues": [
+      "crm-ux-023"
+     ],
+     "principle_ids": [
+      "p-accessible-by-default"
+     ],
+     "principle_id": "p-accessible-by-default"
     }
    ]
   }
