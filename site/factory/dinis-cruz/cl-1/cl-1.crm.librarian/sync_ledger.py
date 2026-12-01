@@ -7,6 +7,7 @@ Usage, from this folder:  python3 sync_ledger.py <path to Site__Agent__Design>/s
   Dinis's notes (theme 10), its verdict's fix status is updated (sent, applied, verified ...); the rest of the
   entry (including any "See also" added by hand) is left alone;
 - keeps two join fields for cl-1.crm.ontologist's graph: `issues` (the ledger ids) and `principle_ids` / `principle_id` (from the ledger);
+- never touches `cites`: ledger ids an entry quotes without owning (each ledger id sits in exactly one entry's `issues`);
 - prints what changed, so now.md and the commit message can say it. Never deletes an entry.
 """
 import json

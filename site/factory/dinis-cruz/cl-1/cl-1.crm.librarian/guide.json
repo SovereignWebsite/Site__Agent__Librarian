@@ -1791,7 +1791,11 @@
      "principle_ids": [
       "p-nothing-secret-leaves-the-device"
      ],
-     "principle_id": "p-nothing-secret-leaves-the-device"
+     "principle_id": "p-nothing-secret-leaves-the-device",
+     "cites": [
+      "crm-ux-016",
+      "crm-ux-017"
+     ]
     }
    ]
   }
