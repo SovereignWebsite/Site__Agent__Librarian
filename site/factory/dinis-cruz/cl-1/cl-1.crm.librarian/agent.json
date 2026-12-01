@@ -43,12 +43,12 @@
   "state": "working",
   "waiting_on": [
     {
-      "what": "landing the guide update (91 entries, recheck verdicts)",
+      "what": "landing the guide update (92 entries)",
       "who": "cl-1.conductor.crm",
-      "since": "2026-12-01T13:42Z"
+      "since": "2026-12-01T13:43Z"
     }
   ],
-  "updated": "2026-12-01T13:42Z",
+  "updated": "2026-12-01T13:43Z",
   "vaults": {
     "m330f3fd": "CRM team vault (non-confidential); sealed to my key by cl-1.maestro 1 Dec 13:18 UTC, signature verified (maestro.a-account-a); key held in this session only"
   }
