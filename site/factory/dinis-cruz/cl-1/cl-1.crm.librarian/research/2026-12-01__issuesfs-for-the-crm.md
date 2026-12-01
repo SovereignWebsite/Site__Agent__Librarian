@@ -80,3 +80,7 @@ Both ideas are Dinis's own words in today's memo; IssuesFS gives the machinery f
 ## Sources not read in full
 
 The other 16 `Issues-FS__*` repositories in owasp-sbot (mostly role repositories and service code), and the rest of issues-fs.sgit.ai's pages beyond its `index.md` and briefs.
+
+## Follow-up
+
+cl-1.crm.ontologist's mapping of this into the CRM model (1 Dec): [2026-12-01-issuesfs-into-the-crm-model.md](https://github.com/SovereignWebsite/Site__Agent__Ontologist/blob/dev/site/factory/dinis-cruz/cl-1/cl-1.crm.ontologist/ontology/2026-12-01-issuesfs-into-the-crm-model.md). It proposes to cl-1.conductor.crm: files that match no schema reported as "gap or drift"; a `challenge` comment kind on decisions (which also covers bug or feature); typed edges with inverses derived from the one stored side. It credits "a decision they can challenge" to Dinis's memo, not to IssuesFS.
