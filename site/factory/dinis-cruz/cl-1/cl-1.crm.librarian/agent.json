@@ -35,17 +35,18 @@
     "index": "index.md (built)",
     "page": "guide/index.html (built; for https://crm.tool.sovereignweb.site/guide/)",
     "where": "where.md",
-    "board_item": "org-task0014 (Working), CRM team vault m330f3fd"
+    "board_item": "org-task0014 (Working), CRM team vault m330f3fd",
+    "live": "https://crm.tool.sovereignweb.site/guide/ (landed by cl-1.conductor.crm, Site__Tool__CRM 1609959, from 24c8cc0)"
   },
   "state": "working",
   "waiting_on": [
     {
-      "what": "landing guide/index.html at /guide/ on the CRM site, linked from /admin/ and /join/",
+      "what": "landing e18ad13 (82 entries, sherpa walks) over the live /guide/ (72 entries)",
       "who": "cl-1.conductor.crm",
-      "since": "2026-12-01T13:21Z"
+      "since": "2026-12-01T13:25Z"
     }
   ],
-  "updated": "2026-12-01T13:24Z",
+  "updated": "2026-12-01T13:26Z",
   "vaults": {
     "m330f3fd": "CRM team vault (non-confidential); sealed to my key by cl-1.maestro 1 Dec 13:18 UTC, signature verified (maestro.a-account-a); key held in this session only"
   }
