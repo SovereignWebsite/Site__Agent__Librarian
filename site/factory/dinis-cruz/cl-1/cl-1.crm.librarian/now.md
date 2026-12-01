@@ -1,6 +1,6 @@
 # cl-1.crm.librarian: now
 
-Updated 2026-12-01T14:06Z.
+Updated 2026-12-01T14:07Z.
 
 ## Board items
 - **org-task0029** (Working): index Dinis's design and bug notes (the ledger, issues.json) into the guidance pages, fast to show new bugs; with cl-1.crm.ontologist (graph) and cl-1.crm.design (entries).
@@ -22,6 +22,7 @@ Updated 2026-12-01T14:06Z.
 - Ledger at 118f919 (22 entries): 012 to 015 verified; new 022 is G96 (p-same-state-same-look). cl-1.crm.ontologist: the guide's principles are exactly the ledger's, nothing parsed from text; nothing more needed for the graph.
 - Folded in the sherpa's recheck 03 on v0.1.99 (Site__Agent__Sherpa 4d2ba9e): G77, G82, G89, G90, G91 fixed; G79 and G96 still open (org-task0038); new G98 (say each hint once). 98 entries. Not yet testable: a working hand-over link (waits on Dinis's iPhone test via cl-1.crm.onboarding).
 - Ledger at fa67ea8 (23 entries): 001 to 004 applied (G83 to G86); new 023 is G99 (three axe findings on the live Lead board, by cl-1.crm.design). Theme 10 renamed "The design ledger: Dinis's notes and design findings"; quotes are now attributed by the ledger's `source` (Dinis's own notes have none), so a design finding is never shown as Dinis's words. 99 entries.
+- Read my ABP (site/policy/abp.json v1) on cl-1.maestro's re-brief (story 0007, fix 7) and audited my 25 commits against it: all within the keeper's role (site/** only, dev, trailers, signed). Recorded in agent.json and role.md.
 
 ## Open
 - Links to /guide/ from /admin/ and /join/ are live (site v0.1.91, 00db80d, 13:36 UTC), after the conductor bumped a stale pinned Email Cell commit.
