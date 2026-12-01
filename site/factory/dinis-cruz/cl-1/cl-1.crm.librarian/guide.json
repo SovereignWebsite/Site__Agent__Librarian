@@ -1,10 +1,10 @@
 {
  "title": "CRM guidance: what works and what does not",
- "updated": "2026-12-01T13:51Z",
+ "updated": "2026-12-01T13:52Z",
  "edition": "First edition, 1 Dec 2026",
  "newest_user_evidence": "1 Dec 2026: cl-1.crm.sherpa's recheck 02 on CRM v0.1.96 (walk 02's fixes hold; theme 9) and Dinis's own notes on the CRM (cl-1.crm.design's ledger, theme 10).",
  "next": "Find your role below (dev, design, onboarding, agents) and read the entries marked bad or does not work first: each says what to do instead.",
- "read_from": "Site__Agent__Design dev at c5b958f (including the issues ledger); AgentiCCells__Cell__Email work/crm.dev.a at 7bba40a; Site__Agent__Conductor dev (conductor.crm's learnings); Site__Agent__Sherpa dev at e2b3421 (walks 01 and 02, rechecks 01 and 02); the live /rules/, /join/, /articles/ and /admin/ on 1 Dec 2026.",
+ "read_from": "Site__Agent__Design dev at 118f919 (including the issues ledger); AgentiCCells__Cell__Email work/crm.dev.a at 7bba40a; Site__Agent__Conductor dev (conductor.crm's learnings); Site__Agent__Sherpa dev at e2b3421 (walks 01 and 02, rechecks 01 and 02); the live /rules/, /join/, /articles/ and /admin/ on 1 Dec 2026.",
  "not_yet": "QA's bug reports and cl-1.crm.design's own reviews: none are written yet. They will be folded in as they report.",
  "refs": {
   "R1": [
@@ -1224,11 +1224,18 @@
      "verdict": "bad",
      "why": "On v0.1.96 \"Needed by 25 Nov\", six days past, is plain muted text on the decision and on Today, while Today marks overdue next steps in red. Suggested: \"Overdue since 25 Nov\". See also G35.",
      "example": "[8-decision-phone.jpg](https://github.com/SovereignWebsite/Site__Agent__Sherpa/blob/dev/site/factory/dinis-cruz/cl-1/cl-1.crm.sherpa/walks/2026-12-01__recheck-02-v0.1.96/8-decision-phone.jpg)",
-     "source": "[Recheck2] (1 Dec)",
+     "source": "[Recheck2] (1 Dec); [Ledger] crm-ux-022",
      "for": [
       "design",
       "dev"
-     ]
+     ],
+     "issues": [
+      "crm-ux-022"
+     ],
+     "principle_ids": [
+      "p-same-state-same-look"
+     ],
+     "principle_id": "p-same-state-same-look"
     },
     {
      "id": "G97",
