@@ -4,12 +4,12 @@
  "title": "What works and what does not",
  "vault": null,
  "confidential": false,
- "at": "2026-12-01T16:40:00Z",
+ "at": "2026-12-01T16:44:00Z",
  "filters": {},
  "flows": [],
  "data": {
   "edition": "First edition, 1 Dec 2026",
-  "newest_user_evidence": "1 Dec 2026: cl-1.crm.sherpa's walk 05 (People and Follow-ups, CRM v0.1.122) and recheck 04 (the invitee path, v0.1.112), themes 3 and 9; the design ledger (theme 10); Dinis's voice notes (theme 11).",
+  "newest_user_evidence": "1 Dec 2026: cl-1.crm.sherpa's walks 06 (the first-visit fix, CRM v0.1.125) and 07 (the agent views, v0.1.136); the design ledger (theme 10); Dinis's voice notes and words (theme 11).",
   "themes": [
    "Trust, safety and the rules",
    "Demo mode and \"which vault am I in?\"",
@@ -382,10 +382,10 @@
    {
     "id": "G117",
     "guidance": "A count that links somewhere lands on those items: no dead end at the first tap",
-    "verdict": "bad",
-    "why": "The header says \"22 people\" and links to People, which shows three sections, each \"None yet.\"; the 22 are on Contacts, behind an inline link under 24 px. Suggested: point \"22 people\" at Contacts, or make People the one list of people with empty sections hidden.",
+    "verdict": "bad, fixed (v0.1.136)",
+    "why": "The header says \"22 people\" and links to People, which shows three sections, each \"None yet.\"; the 22 are on Contacts, behind an inline link under 24 px. Suggested: point \"22 people\" at Contacts, or make People the one list of people with empty sections hidden. Fixed on v0.1.136: People says \"Your 22 contacts are on Contacts.\" with Open Contacts; no dead end ([Walk7]).",
     "example": "[people-phone.jpg](https://github.com/SovereignWebsite/Site__Agent__Sherpa/blob/dev/site/factory/dinis-cruz/cl-1/cl-1.crm.sherpa/walks/2026-12-01__walk-05-people-follow-ups-v0.1.122/people-phone.jpg)",
-    "source": "[Walk5] (1 Dec)",
+    "source": "[Walk5] (1 Dec); [Walk7] (1 Dec)",
     "for": [
      "design",
      "dev"
@@ -408,10 +408,36 @@
    {
     "id": "G119",
     "guidance": "A breadcrumb follows the menu",
-    "verdict": "bad",
-    "why": "Follow-ups reads \"People › Follow-ups\", but Follow-ups is not under People in the menu; \"Today › Follow-ups\" or none.",
+    "verdict": "bad, fixed on top pages (v0.1.125)",
+    "why": "Follow-ups reads \"People › Follow-ups\", but Follow-ups is not under People in the menu; \"Today › Follow-ups\" or none. On v0.1.125 there is no breadcrumb on Welcome, Today, Decisions, Board, People or You ([Walk6]).",
     "example": "",
-    "source": "[Walk5] (1 Dec)",
+    "source": "[Walk5] (1 Dec); [Walk6] (1 Dec)",
+    "for": [
+     "design",
+     "dev"
+    ],
+    "theme": "Today, the board and lists"
+   },
+   {
+    "id": "G122",
+    "guidance": "Two pages never disagree about what needs you: the welcome's next step is Today's first item",
+    "verdict": "bad",
+    "why": "On v0.1.125 the demo welcome says \"Your next step: Nothing needs you right now. Go to Today\"; Today then says \"1 decision waits for you\" and \"Needs you, Owner A 4\". The prototype had the same fault and fixed it (walk 04, v3); the build did not carry the fix. Still so on v0.1.136. See also G24 (the board and the company page must agree).",
+    "example": "[welcome-ipad.jpg](https://github.com/SovereignWebsite/Site__Agent__Sherpa/blob/dev/site/factory/dinis-cruz/cl-1/cl-1.crm.sherpa/walks/2026-12-01__walk-06-first-visit-v0.1.125/welcome-ipad.jpg), [today-ipad.jpg](https://github.com/SovereignWebsite/Site__Agent__Sherpa/blob/dev/site/factory/dinis-cruz/cl-1/cl-1.crm.sherpa/walks/2026-12-01__walk-06-first-visit-v0.1.125/today-ipad.jpg)",
+    "source": "[Walk6]; [Walk7] (1 Dec)",
+    "for": [
+     "design",
+     "dev"
+    ],
+    "theme": "Today, the board and lists"
+   },
+   {
+    "id": "G123",
+    "guidance": "A page's name in the menu and its heading are the same",
+    "verdict": "bad",
+    "why": "The menu says Board; the page's heading says Lead board (v0.1.125, still on v0.1.136). Pick one. The mirror of G74 (one label, one destination).",
+    "example": "",
+    "source": "[Walk6]; [Walk7] (1 Dec)",
     "for": [
      "design",
      "dev"
@@ -984,6 +1010,19 @@
     "theme": "How the agents work (process lessons)"
    },
    {
+    "id": "G124",
+    "guidance": "An agent view can be fetched without a browser, leads with the page's answer, and says how to act",
+    "verdict": "bad",
+    "why": "On v0.1.136 Today, Decisions and People have agent views, but as hash routes (#/today?view=agent) drawn by the page's script: a plain fetch gets the HTML shell, so only an agent driving a browser can read them, while Dinis asked that agents \"also consume it ... directly\" (G105). Today's JSON is 14,494 characters of cards and counts without the page's one-line answer; no view says how to answer a decision or post an update; the Markdown view nests JSON in table cells. Suggested: a static path per view, the answer first (needs_you, decisions_waiting), an actions list with who may take each. What works: one schema (crm.view/1), the demo's own clock in at, confidential stated. A working static example: /guide/index.json.",
+    "example": "[agent-view-people.json](https://github.com/SovereignWebsite/Site__Agent__Sherpa/blob/dev/site/factory/dinis-cruz/cl-1/cl-1.crm.sherpa/walks/2026-12-01__walk-07-agent-views-v0.1.136/agent-view-people.json), [agent-view-today-excerpt.md](https://github.com/SovereignWebsite/Site__Agent__Sherpa/blob/dev/site/factory/dinis-cruz/cl-1/cl-1.crm.sherpa/walks/2026-12-01__walk-07-agent-views-v0.1.136/agent-view-today-excerpt.md)",
+    "source": "[Walk7] (1 Dec)",
+    "for": [
+     "dev",
+     "agents"
+    ],
+    "theme": "How the agents work (process lessons)"
+   },
+   {
     "id": "G73",
     "guidance": "Never show an error for something the reader did not do",
     "verdict": "bad, fixed (v0.1.92)",
@@ -998,10 +1037,10 @@
    {
     "id": "G74",
     "guidance": "One label, one destination: links that share a name go to the same place",
-    "verdict": "bad, fixed (v0.1.92), a small new slip (v0.1.103)",
-    "why": "Four \"Start here\" links on the home page went to two places; three (top bar, footer, menu) open the site owner's page, which tells an invitee to make a GitHub account. Fixed on v0.1.92: the top bar and footer say \"Joining the team?\" and go to /#start; one Start here button ([Recheck1]). On v0.1.103 the reverse slip: one door, two names: \"Invited to a vault?\" in the top bar and \"I was invited: connect\" in the hero ([Walk3]).",
+    "verdict": "bad, fixed (v0.1.136)",
+    "why": "Four \"Start here\" links on the home page went to two places; three (top bar, footer, menu) open the site owner's page, which tells an invitee to make a GitHub account. Fixed on v0.1.92: the top bar and footer say \"Joining the team?\" and go to /#start; one Start here button ([Recheck1]). On v0.1.103 the reverse slip: one door, two names: \"Invited to a vault?\" in the top bar and \"I was invited: connect\" in the hero ([Walk3]). Fixed on v0.1.136: the top bar and the hero both say \"Open my invitation\" ([Walk7]).",
     "example": "[1-home-phone.jpg](https://github.com/SovereignWebsite/Site__Agent__Sherpa/blob/dev/site/factory/dinis-cruz/cl-1/cl-1.crm.sherpa/walks/2026-12-01__cold-walk-01/1-home-phone.jpg), [2-start-page-phone.jpg](https://github.com/SovereignWebsite/Site__Agent__Sherpa/blob/dev/site/factory/dinis-cruz/cl-1/cl-1.crm.sherpa/walks/2026-12-01__cold-walk-01/2-start-page-phone.jpg), now: [1-home-iPhone13.jpg](https://github.com/SovereignWebsite/Site__Agent__Sherpa/blob/dev/site/factory/dinis-cruz/cl-1/cl-1.crm.sherpa/walks/2026-12-01__walk-03-invitee-v0.1.103/1-home-iPhone13.jpg)",
-    "source": "[Walk1] fix 2; [Walk2] path A (1 Dec); [Recheck1] (1 Dec); [Walk3] (1 Dec)",
+    "source": "[Walk1] fix 2; [Walk2] path A (1 Dec); [Recheck1] (1 Dec); [Walk3] (1 Dec); [Walk7] (1 Dec)",
     "for": [
      "dev",
      "design",
@@ -1314,10 +1353,10 @@
    {
     "id": "G115",
     "guidance": "Show a reader only what belongs to their path: nothing that looks like a next step they cannot take",
-    "verdict": "bad, fixed (v0.1.122)",
-    "why": "On v0.1.112 an invitee waiting for Dinis's reply met \"Set up your vault\", asking for an SG/Send access token they do not have, right after being told \"there is no password\"; the page offered three things called a vault. Gone on v0.1.122 (crm-ux-028 fixed, walk 05). See also G103 (only the features this user needs).",
+    "verdict": "bad, a new case (v0.1.136)",
+    "why": "On v0.1.112 an invitee waiting for Dinis's reply met \"Set up your vault\", asking for an SG/Send access token they do not have, right after being told \"there is no password\"; the page offered three things called a vault. Gone on v0.1.122 (crm-ux-028 fixed, walk 05). See also G103 (only the features this user needs). A new case on v0.1.136: after Send, the invitee's You page shows a settings block, How it looks (design, theme) and Requests, while they wait for Dinis's QR picture ([Walk7]).",
     "example": "[1-setup-vault-on-invitee-You.jpg](https://github.com/SovereignWebsite/Site__Agent__Sherpa/blob/dev/site/factory/dinis-cruz/cl-1/cl-1.crm.sherpa/walks/2026-12-01__recheck-04-v0.1.112/1-setup-vault-on-invitee-You.jpg)",
-    "source": "[Recheck4]; [Walk5] (1 Dec)",
+    "source": "[Recheck4]; [Walk5] (1 Dec); [Walk7] (1 Dec)",
     "for": [
      "design",
      "dev",
@@ -1881,6 +1920,14 @@
    "Invite": [
     "cl-1.crm.onboarding's invite workflow note, section 0 (Dinis's words, first-hand), at da10f8b",
     "https://github.com/AgentiCCells/AgentiCCells__Cell__Email/blob/da10f8b/crm/notes/2026-12-01-onboarding-invite-workflow.md"
+   ],
+   "Walk6": [
+    "cl-1.crm.sherpa, walk 06, the first-visit fix on v0.1.125",
+    "https://github.com/SovereignWebsite/Site__Agent__Sherpa/blob/dev/site/factory/dinis-cruz/cl-1/cl-1.crm.sherpa/walks/2026-12-01__walk-06-first-visit-v0.1.125/README.md"
+   ],
+   "Walk7": [
+    "cl-1.crm.sherpa, walk 07, the agent views on v0.1.136",
+    "https://github.com/SovereignWebsite/Site__Agent__Sherpa/blob/dev/site/factory/dinis-cruz/cl-1/cl-1.crm.sherpa/walks/2026-12-01__walk-07-agent-views-v0.1.136/README.md"
    ]
   },
   "gaps": [
@@ -1889,7 +1936,7 @@
    "Open decisions waiting on Dinis that affect guidance: the home design and the mark (a.crm.design, 25 Nov), and those on /admin/.",
    "The QR hand-over has not been tested on a real iPad (G40)."
   ],
-  "read_from": "Site__Agent__Design dev at fa67ea8 (including the issues ledger); the CRM source (read at AgentiCCells__Cell__Email work/crm.dev.a 7bba40a; moved 1 Dec to Site__Tool__CRM crm/, dev e6dbccf, with the cited lines unchanged); Site__Agent__Conductor dev (conductor.crm's learnings and its two articles from Dinis's voice notes); Site__Agent__Sherpa dev at 47c7961 (walks 01 to 05, rechecks 01 to 04, the QR-only rule check); the live /rules/, /join/, /articles/ and /admin/ on 1 Dec 2026.",
+  "read_from": "Site__Agent__Design dev at fa67ea8 (including the issues ledger); the CRM source (read at AgentiCCells__Cell__Email work/crm.dev.a 7bba40a; moved 1 Dec to Site__Tool__CRM crm/, dev e6dbccf, with the cited lines unchanged); Site__Agent__Conductor dev (conductor.crm's learnings and its two articles from Dinis's voice notes); Site__Agent__Sherpa dev at 8a57f53 (walks 01 to 07, rechecks 01 to 04, the QR-only rule check); the live /rules/, /join/, /articles/ and /admin/ on 1 Dec 2026.",
   "not_yet": "QA's bug reports and cl-1.crm.design's own reviews: none are written yet. They will be folded in as they report."
  },
  "links": {
