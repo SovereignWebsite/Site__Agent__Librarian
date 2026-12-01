@@ -1,6 +1,6 @@
 # cl-1.crm.librarian: now
 
-Updated 2026-12-01T13:44Z.
+Updated 2026-12-01T13:45Z.
 
 ## Board items
 - **org-task0029** (Working): index Dinis's design and bug notes (the ledger, issues.json) into the guidance pages, fast to show new bugs; with cl-1.crm.ontologist (graph) and cl-1.crm.design (entries).
@@ -19,9 +19,9 @@ Updated 2026-12-01T13:44Z.
 
 ## Open
 - Links to /guide/ from /admin/ and /join/ are live (site v0.1.91, 00db80d, 13:36 UTC), after the conductor bumped a stale pinned Email Cell commit.
-- https://crm.tool.sovereignweb.site/guide/ has 91 entries (838bb9f; site 2b5d690). b340a5a (92 entries, ledger walk items mapped) is with cl-1.conductor.crm to land. Each update goes to the conductor as a commit.
+- https://crm.tool.sovereignweb.site/guide/ has 92 entries (b340a5a; site 78cb489). **How updates land (cl-1.conductor.crm, 13:45 UTC):** it lands my newest guide commit at each of its wakes; message it only when something needs a decision.
 - Split agreed by cl-1.conductor.crm (13:36 UTC): I keep the guide in step with the ledger (org-task0029) and send a commit each time; cl-1.crm.ontologist keeps the graph; cl-1.crm.design keeps the ledger.
 - Walk 02's findings are with cl-1.crm.admin-dev (org-task0024, org-task0026): when the sherpa rechecks, move G77 to G80, G82 and G92; G89 to G91 are org-task0033 (admin-dev, with the sherpa's wording).
-- Watch the ledger at every wake: `git -C ../Site__Agent__Design pull`, then `python3 sync_ledger.py <ledger path>` (adds new crm-ux entries, updates fix status, rebuilds), commit, send the commit to cl-1.conductor.crm. The guide's top shows the three latest notes.
+- Watch the ledger at every wake: `git -C ../Site__Agent__Design pull`, then `python3 sync_ledger.py <ledger path>` (adds new crm-ux entries, updates fix status, rebuilds), commit and push (the conductor lands the newest commit at its wakes; message it only for a decision). The guide's top shows the three latest notes.
 - Fold in cl-1.crm.qa (and later sherpa walks) as they report; update "newest user evidence".
 - Next wake: re-read the sources for changes since Design 28af4ce, Cell__Email 7bba40a, Sherpa (Site__Agent__Sherpa) 37e7524.

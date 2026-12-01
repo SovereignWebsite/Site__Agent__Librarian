@@ -37,18 +37,13 @@
     "page": "guide/index.html (built; for https://crm.tool.sovereignweb.site/guide/)",
     "where": "where.md",
     "board_item": "org-task0029 (Working): Dinis's notes into the guide; org-task0014 Done (the guide stays living)",
-    "live": "https://crm.tool.sovereignweb.site/guide/ (91 entries, from 838bb9f; site 2b5d690)",
-    "sync": "sync_ledger.py: the ledger into guide.json, then build.py"
+    "live": "https://crm.tool.sovereignweb.site/guide/ (92 entries, from b340a5a; site 78cb489)",
+    "sync": "sync_ledger.py: the ledger into guide.json, then build.py",
+    "landing": "cl-1.conductor.crm lands the newest guide commit at each of its wakes; message it only for a decision"
   },
-  "state": "working",
-  "waiting_on": [
-    {
-      "what": "landing b340a5a (92 entries)",
-      "who": "cl-1.conductor.crm",
-      "since": "2026-12-01T13:43Z"
-    }
-  ],
-  "updated": "2026-12-01T13:44Z",
+  "state": "idle: guide live and current; watching the ledger and the sources",
+  "waiting_on": [],
+  "updated": "2026-12-01T13:45Z",
   "vaults": {
     "m330f3fd": "CRM team vault (non-confidential); sealed to my key by cl-1.maestro 1 Dec 13:18 UTC, signature verified (maestro.a-account-a); key held in this session only"
   }
