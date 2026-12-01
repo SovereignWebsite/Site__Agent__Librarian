@@ -54,7 +54,7 @@ def build_md():
          f"**{G['edition']}; updated {G['updated']}.** Built from [guide.json](guide.json) by build.py; the page for the CRM site is [guide/index.html](guide/index.html). \"Where is X?\" is in [where.md](where.md).", "",
          f"**Newest user evidence:** {G['newest_user_evidence']}", "",
          "**Latest notes from Dinis:** " + "; ".join(f"{e['id']} {e['guidance']} [{e['verdict']}]" for e in latest_entries()) + ".", "",
-         "Each entry: the guidance; **[verdict]** (works, good, bad, does not work, decided); why, in the source's words where possible; "
+         "Each entry: the guidance; **[verdict]** (works, good, bad, does not work, decided, requirement); why, in the source's words where possible; "
          "the example and source with its date; who it is for (**dev**, **design**, **onboarding**, **agents**). Nothing here is new guidance of mine. "
          "Where a source says a thing was fixed, the entry says so.", "",
          f"Read from: {G['read_from']} Not yet covered: {G['not_yet']}", "",

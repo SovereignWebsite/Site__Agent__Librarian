@@ -32,11 +32,13 @@ def link(p):
 
 
 def verdict(i):
-    return {"principle": "decided (Dinis)"}.get(i["kind"], "bad") + f", fix {i['status']}"
+    return {"principle": "decided (Dinis)", "concern": "requirement (Dinis)"}.get(i["kind"], "bad") + f", fix {i['status']}"
 
 
 def entry(gid, i):
-    why = f"Dinis: \"{i['quote']}\" Measured: {i['observed']}."
+    why = f"Dinis: \"{i['quote']}\""
+    if i.get("observed"):
+        why += f" Measured: {i['observed']}."
     if i.get("article"):
         why += f" Written up: {link(i['article'])}."
     ex = link(i["fix"]) if i.get("fix", "").startswith("/") else ""
