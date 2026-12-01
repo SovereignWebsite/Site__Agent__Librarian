@@ -43,7 +43,7 @@
   },
   "state": "idle: guide live and current; watching the ledger and the sources",
   "waiting_on": [],
-  "updated": "2026-12-01T14:09Z",
+  "updated": "2026-12-01T14:19Z",
   "vaults": {
     "m330f3fd": "CRM team vault (non-confidential); sealed to my key by cl-1.maestro 1 Dec 13:18 UTC, signature verified (maestro.a-account-a); key held in this session only"
   },

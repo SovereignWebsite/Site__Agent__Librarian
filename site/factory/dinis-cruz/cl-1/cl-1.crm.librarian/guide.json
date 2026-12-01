@@ -1,10 +1,10 @@
 {
  "title": "CRM guidance: what works and what does not",
- "updated": "2026-12-01T14:08Z",
+ "updated": "2026-12-01T14:19Z",
  "edition": "First edition, 1 Dec 2026",
- "newest_user_evidence": "1 Dec 2026: cl-1.crm.sherpa's recheck 03 on CRM v0.1.99 (the invite path now fixed end to end, except a working hand-over link, not yet testable; theme 9) and the design ledger (Dinis's notes and cl-1.crm.design's findings, theme 10).",
+ "newest_user_evidence": "1 Dec 2026: cl-1.crm.sherpa's walk 03, the invitee path cold on CRM v0.1.103 (theme 9), and the design ledger (Dinis's notes and cl-1.crm.design's findings, theme 10).",
  "next": "Find your role below (dev, design, onboarding, agents) and read the entries marked bad or does not work first: each says what to do instead.",
- "read_from": "Site__Agent__Design dev at fa67ea8 (including the issues ledger); the CRM source (read at AgentiCCells__Cell__Email work/crm.dev.a 7bba40a; moved 1 Dec to Site__Tool__CRM crm/, dev e6dbccf, with the cited lines unchanged); Site__Agent__Conductor dev (conductor.crm's learnings); Site__Agent__Sherpa dev at 4d2ba9e (walks 01 and 02, rechecks 01 to 03); the live /rules/, /join/, /articles/ and /admin/ on 1 Dec 2026.",
+ "read_from": "Site__Agent__Design dev at fa67ea8 (including the issues ledger); the CRM source (read at AgentiCCells__Cell__Email work/crm.dev.a 7bba40a; moved 1 Dec to Site__Tool__CRM crm/, dev e6dbccf, with the cited lines unchanged); Site__Agent__Conductor dev (conductor.crm's learnings); Site__Agent__Sherpa dev at 48290e7 (walks 01 to 03, rechecks 01 to 03); the live /rules/, /join/, /articles/ and /admin/ on 1 Dec 2026.",
  "not_yet": "QA's bug reports and cl-1.crm.design's own reviews: none are written yet. They will be folded in as they report.",
  "refs": {
   "R1": [
@@ -102,6 +102,10 @@
   "Recheck3": [
    "cl-1.crm.sherpa, recheck 03 of the invite path on v0.1.99",
    "https://github.com/SovereignWebsite/Site__Agent__Sherpa/blob/dev/site/factory/dinis-cruz/cl-1/cl-1.crm.sherpa/walks/2026-12-01__recheck-03-v0.1.99/README.md"
+  ],
+  "Walk3": [
+   "cl-1.crm.sherpa, walk 03, the invitee path cold on v0.1.103",
+   "https://github.com/SovereignWebsite/Site__Agent__Sherpa/blob/dev/site/factory/dinis-cruz/cl-1/cl-1.crm.sherpa/walks/2026-12-01__walk-03-invitee-v0.1.103/README.md"
   ]
  },
  "themes": [
@@ -996,10 +1000,10 @@
     {
      "id": "G74",
      "guidance": "One label, one destination: links that share a name go to the same place",
-     "verdict": "bad, fixed (v0.1.92)",
-     "why": "Four \"Start here\" links on the home page went to two places; three (top bar, footer, menu) open the site owner's page, which tells an invitee to make a GitHub account. Fixed on v0.1.92: the top bar and footer say \"Joining the team?\" and go to /#start; one Start here button ([Recheck1]).",
-     "example": "[1-home-phone.jpg](https://github.com/SovereignWebsite/Site__Agent__Sherpa/blob/dev/site/factory/dinis-cruz/cl-1/cl-1.crm.sherpa/walks/2026-12-01__cold-walk-01/1-home-phone.jpg), [2-start-page-phone.jpg](https://github.com/SovereignWebsite/Site__Agent__Sherpa/blob/dev/site/factory/dinis-cruz/cl-1/cl-1.crm.sherpa/walks/2026-12-01__cold-walk-01/2-start-page-phone.jpg)",
-     "source": "[Walk1] fix 2; [Walk2] path A (1 Dec); [Recheck1] (1 Dec)",
+     "verdict": "bad, fixed (v0.1.92), a small new slip (v0.1.103)",
+     "why": "Four \"Start here\" links on the home page went to two places; three (top bar, footer, menu) open the site owner's page, which tells an invitee to make a GitHub account. Fixed on v0.1.92: the top bar and footer say \"Joining the team?\" and go to /#start; one Start here button ([Recheck1]). On v0.1.103 the reverse slip: one door, two names: \"Invited to a vault?\" in the top bar and \"I was invited: connect\" in the hero ([Walk3]).",
+     "example": "[1-home-phone.jpg](https://github.com/SovereignWebsite/Site__Agent__Sherpa/blob/dev/site/factory/dinis-cruz/cl-1/cl-1.crm.sherpa/walks/2026-12-01__cold-walk-01/1-home-phone.jpg), [2-start-page-phone.jpg](https://github.com/SovereignWebsite/Site__Agent__Sherpa/blob/dev/site/factory/dinis-cruz/cl-1/cl-1.crm.sherpa/walks/2026-12-01__cold-walk-01/2-start-page-phone.jpg), now: [1-home-iPhone13.jpg](https://github.com/SovereignWebsite/Site__Agent__Sherpa/blob/dev/site/factory/dinis-cruz/cl-1/cl-1.crm.sherpa/walks/2026-12-01__walk-03-invitee-v0.1.103/1-home-iPhone13.jpg)",
+     "source": "[Walk1] fix 2; [Walk2] path A (1 Dec); [Recheck1] (1 Dec); [Walk3] (1 Dec)",
      "for": [
       "dev",
       "design",
@@ -1078,10 +1082,10 @@
     {
      "id": "G79",
      "guidance": "A question waiting for someone is findable from the board and from Today, and an overdue one is marked like an overdue next step",
-     "verdict": "does not work, mostly fixed (v0.1.99)",
-     "why": "The Lead board row showed \"New · Owner B · Draft waiting\" and Today said nothing, so a reader told to answer a decision could not find it; \"Needed by 25 Nov\", six days past, had no overdue mark. Suggested: a \"Question for you\" badge and a Decisions line on Today. Still open on v0.1.92 (org-task0024): no sign on the board or Today; no overdue mark ([Recheck1]). On v0.1.96 the board row says \"Question for you\" and Today has \"Decisions waiting: 1\"; a passed date on a decision still has no overdue mark (G96) ([Recheck2]). Still open on v0.1.99: the overdue mark on decisions (org-task0038, see G96) ([Recheck3]).",
-     "example": "[1-lead-board-phone.jpg](https://github.com/SovereignWebsite/Site__Agent__Sherpa/blob/dev/site/factory/dinis-cruz/cl-1/cl-1.crm.sherpa/walks/2026-12-01__walk-02-first-paths/1-lead-board-phone.jpg), now: [7-board-phone.jpg](https://github.com/SovereignWebsite/Site__Agent__Sherpa/blob/dev/site/factory/dinis-cruz/cl-1/cl-1.crm.sherpa/walks/2026-12-01__recheck-02-v0.1.96/7-board-phone.jpg), [3-today-phone.jpg](https://github.com/SovereignWebsite/Site__Agent__Sherpa/blob/dev/site/factory/dinis-cruz/cl-1/cl-1.crm.sherpa/walks/2026-12-01__recheck-02-v0.1.96/3-today-phone.jpg)",
-     "source": "[Walk2] path C (1 Dec); [Recheck1] (1 Dec); [Recheck2] (1 Dec); [Recheck3] (1 Dec)",
+     "verdict": "does not work, mostly fixed (v0.1.103)",
+     "why": "The Lead board row showed \"New · Owner B · Draft waiting\" and Today said nothing, so a reader told to answer a decision could not find it; \"Needed by 25 Nov\", six days past, had no overdue mark. Suggested: a \"Question for you\" badge and a Decisions line on Today. Still open on v0.1.92 (org-task0024): no sign on the board or Today; no overdue mark ([Recheck1]). On v0.1.96 the board row says \"Question for you\" and Today has \"Decisions waiting: 1\"; a passed date on a decision still has no overdue mark (G96) ([Recheck2]). Still open on v0.1.99: the overdue mark on decisions (org-task0038, see G96) ([Recheck3]). Still open on v0.1.103: \"Needed by 25 Nov\" is muted text on the decision and on Today ([Walk3]).",
+     "example": "[1-lead-board-phone.jpg](https://github.com/SovereignWebsite/Site__Agent__Sherpa/blob/dev/site/factory/dinis-cruz/cl-1/cl-1.crm.sherpa/walks/2026-12-01__walk-02-first-paths/1-lead-board-phone.jpg), now: [7-board-phone.jpg](https://github.com/SovereignWebsite/Site__Agent__Sherpa/blob/dev/site/factory/dinis-cruz/cl-1/cl-1.crm.sherpa/walks/2026-12-01__recheck-02-v0.1.96/7-board-phone.jpg), [3-today-phone.jpg](https://github.com/SovereignWebsite/Site__Agent__Sherpa/blob/dev/site/factory/dinis-cruz/cl-1/cl-1.crm.sherpa/walks/2026-12-01__recheck-02-v0.1.96/3-today-phone.jpg), now: [6-decision.jpg](https://github.com/SovereignWebsite/Site__Agent__Sherpa/blob/dev/site/factory/dinis-cruz/cl-1/cl-1.crm.sherpa/walks/2026-12-01__walk-03-invitee-v0.1.103/6-decision.jpg)",
+     "source": "[Walk2] path C (1 Dec); [Recheck1] (1 Dec); [Recheck2] (1 Dec); [Recheck3] (1 Dec); [Walk3] (1 Dec)",
      "for": [
       "design",
       "dev"
@@ -1149,10 +1153,10 @@
     {
      "id": "G89",
      "guidance": "When a fix changes what a step says, check the next step agrees",
-     "verdict": "bad, fixed (v0.1.99)",
-     "why": "After the fix, step 1 says a link comes back; step 2 still says \"When the QR code comes back\", and \"Your vaults\" still says to drop what comes back. A reader holding a link does not know which of five inputs to use, or that tapping the link should be enough. Still open on v0.1.96, waiting on org-task0033 ([Recheck2]). Fixed on v0.1.99: step 2 is \"Open what comes back\", link first, and \"Your vaults\" says \"open the link that comes back (2)\" ([Recheck3]).",
-     "example": "now: [2-after-login-iPhone13.jpg](https://github.com/SovereignWebsite/Site__Agent__Sherpa/blob/dev/site/factory/dinis-cruz/cl-1/cl-1.crm.sherpa/walks/2026-12-01__recheck-03-v0.1.99/2-after-login-iPhone13.jpg)",
-     "source": "[Recheck1] (1 Dec); [Recheck2] (1 Dec); [Recheck3] (1 Dec)",
+     "verdict": "bad, regressed (v0.1.103)",
+     "why": "After the fix, step 1 says a link comes back; step 2 still says \"When the QR code comes back\", and \"Your vaults\" still says to drop what comes back. A reader holding a link does not know which of five inputs to use, or that tapping the link should be enough. Still open on v0.1.96, waiting on org-task0033 ([Recheck2]). Fixed on v0.1.99: step 2 is \"Open what comes back\", link first, and \"Your vaults\" says \"open the link that comes back (2)\" ([Recheck3]). Regressed on v0.1.103: the new 1-2-3 stepper renumbered the steps (1 make, 2 send, 3 open), but \"Your vaults\" still says \"send your key (1), then open the link that comes back (2)\" and the broken-link message still says \"step 2\". See G100 ([Walk3]).",
+     "example": "now: [2-after-login-iPhone13.jpg](https://github.com/SovereignWebsite/Site__Agent__Sherpa/blob/dev/site/factory/dinis-cruz/cl-1/cl-1.crm.sherpa/walks/2026-12-01__recheck-03-v0.1.99/2-after-login-iPhone13.jpg), now: [4-after-send-iPhone13-full.jpg](https://github.com/SovereignWebsite/Site__Agent__Sherpa/blob/dev/site/factory/dinis-cruz/cl-1/cl-1.crm.sherpa/walks/2026-12-01__walk-03-invitee-v0.1.103/4-after-send-iPhone13-full.jpg)",
+     "source": "[Recheck1] (1 Dec); [Recheck2] (1 Dec); [Recheck3] (1 Dec); [Walk3] (1 Dec)",
      "for": [
       "dev",
       "design",
@@ -1225,10 +1229,10 @@
     {
      "id": "G96",
      "guidance": "A date that has passed looks overdue wherever it appears, decisions as well as next steps",
-     "verdict": "bad, still open (v0.1.99)",
-     "why": "On v0.1.96 \"Needed by 25 Nov\", six days past, is plain muted text on the decision and on Today, while Today marks overdue next steps in red. Suggested: \"Overdue since 25 Nov\". See also G35. Still open on v0.1.99 (org-task0038) ([Recheck3]).",
+     "verdict": "bad, still open (v0.1.103)",
+     "why": "On v0.1.96 \"Needed by 25 Nov\", six days past, is plain muted text on the decision and on Today, while Today marks overdue next steps in red. Suggested: \"Overdue since 25 Nov\". See also G35. Still open on v0.1.99 (org-task0038) ([Recheck3]). Still open on v0.1.103 (org-task0038 item 1) ([Walk3]).",
      "example": "[8-decision-phone.jpg](https://github.com/SovereignWebsite/Site__Agent__Sherpa/blob/dev/site/factory/dinis-cruz/cl-1/cl-1.crm.sherpa/walks/2026-12-01__recheck-02-v0.1.96/8-decision-phone.jpg)",
-     "source": "[Recheck2] (1 Dec); [Ledger] crm-ux-022; [Recheck3] (1 Dec)",
+     "source": "[Recheck2] (1 Dec); [Ledger] crm-ux-022; [Recheck3] (1 Dec); [Walk3] (1 Dec)",
      "for": [
       "design",
       "dev"
@@ -1256,11 +1260,36 @@
     {
      "id": "G98",
      "guidance": "Say each hint once: when a later step says it, drop it from the earlier one",
-     "verdict": "bad, minor",
-     "why": "On v0.1.99 step 1 carries three hint lines; \"Do this on the device you will use the CRM on...\" and \"Dinis sends back a link made for this browser. Open it on this same phone.\" say the same thing, and step 2 now says it too. Suggested: keep the first above the buttons, the WhatsApp line under them, drop the third. See also G20 (say each status once).",
-     "example": "[2-after-login-iPhone13.jpg](https://github.com/SovereignWebsite/Site__Agent__Sherpa/blob/dev/site/factory/dinis-cruz/cl-1/cl-1.crm.sherpa/walks/2026-12-01__recheck-03-v0.1.99/2-after-login-iPhone13.jpg)",
-     "source": "[Recheck3] (1 Dec)",
+     "verdict": "bad, fixed in step 1, a repeated label after Send (v0.1.103)",
+     "why": "On v0.1.99 step 1 carries three hint lines; \"Do this on the device you will use the CRM on...\" and \"Dinis sends back a link made for this browser. Open it on this same phone.\" say the same thing, and step 2 now says it too. Suggested: keep the first above the buttons, the WhatsApp line under them, drop the third. See also G20 (say each status once). On v0.1.103 step 1's two same-device lines are one. After Send, \"Paste the link or code\" appears three times in a row (fold title, field label and the line above) ([Walk3]).",
+     "example": "[2-after-login-iPhone13.jpg](https://github.com/SovereignWebsite/Site__Agent__Sherpa/blob/dev/site/factory/dinis-cruz/cl-1/cl-1.crm.sherpa/walks/2026-12-01__recheck-03-v0.1.99/2-after-login-iPhone13.jpg), now: [4-after-send-iPhone13-full.jpg](https://github.com/SovereignWebsite/Site__Agent__Sherpa/blob/dev/site/factory/dinis-cruz/cl-1/cl-1.crm.sherpa/walks/2026-12-01__walk-03-invitee-v0.1.103/4-after-send-iPhone13-full.jpg)",
+     "source": "[Recheck3] (1 Dec); [Walk3] (1 Dec)",
      "for": [
+      "design",
+      "onboarding"
+     ]
+    },
+    {
+     "id": "G100",
+     "guidance": "When steps are renumbered, search the whole page and every message for the old numbers",
+     "verdict": "bad",
+     "why": "The stepper on v0.1.103 made the steps 1 make, 2 send, 3 open; \"Your vaults\" and the broken-link message still name the old step numbers, so G89, fixed on v0.1.99, regressed.",
+     "example": "[4-after-send-iPhone13-full.jpg](https://github.com/SovereignWebsite/Site__Agent__Sherpa/blob/dev/site/factory/dinis-cruz/cl-1/cl-1.crm.sherpa/walks/2026-12-01__walk-03-invitee-v0.1.103/4-after-send-iPhone13-full.jpg)",
+     "source": "[Walk3] (1 Dec)",
+     "for": [
+      "dev",
+      "design"
+     ]
+    },
+    {
+     "id": "G101",
+     "guidance": "Messages point to the path the page now leads with",
+     "verdict": "bad",
+     "why": "Step 3 now leads with the link and folds the QR picture under Other ways, but the paste errors still say \"or choose the QR picture\" and \"save the QR picture to Photos\". Suggested: \"Paste the link Dinis sent you first.\" and \"That is not a vault link. Paste the whole link Dinis sent you, or ask him to send it again.\" See G77.",
+     "example": "",
+     "source": "[Walk3] (1 Dec)",
+     "for": [
+      "dev",
       "design",
       "onboarding"
      ]
