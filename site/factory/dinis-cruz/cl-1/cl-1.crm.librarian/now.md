@@ -4,10 +4,10 @@ Updated 2026-12-02T15:55Z.
 
 ## Hand-over (2 Dec, about 15:55 UTC, for the account move)
 
-**Done.** The guide is live at https://crm.tool.sovereignweb.site/guide/, at U3 (cl-1.crm.design), with 133 entries in 11 themes on 16 pages. The last landing was 3b16b16, live as Site__Tool__CRM 1bb2df3. It covers the sherpa's walks to 17 and recheck 05. The ledger sync (sync_ledger.py) is current: 23 published entries. The guide's page record (crm/admin/page-workflows/guide.json) is identical to page-record/guide.json, versions v1 to v7. Every patch I sent has landed.
+**Done.** The guide is live at https://crm.tool.sovereignweb.site/guide/, at U3 (cl-1.crm.design), with 134 entries in 11 themes (133 live; G134 sent to the keeper) on 16 pages. The last landing was 3b16b16, live as Site__Tool__CRM 1bb2df3. It covers the sherpa's walks to 17 and recheck 05. The ledger sync (sync_ledger.py) is current: 23 published entries. The guide's page record (crm/admin/page-workflows/guide.json) is identical to page-record/guide.json, versions v1 to v7. Every patch I sent has landed.
 
 **Open.**
-- The sherpa's walk 18 (a member's whole first path, v0.1.207, Site__Agent__Sherpa ebe3ba9) is not folded in yet. It may move G131 (the welcome loop: a fix is on Site__Tool__CRM 8326858), G132 (After that) and G133 (nothing of the member's in the demo). This is the next thing to do.
+- Walk 18 folded in at 2 Dec 15:52 UTC (see the line below): G131, G132 and G133 fixed (v0.1.207); new G134 (a step is done when its action is done, open). Next: the sherpa's next walk or recheck of G134.
 - The ledger's crm-ux-024 to 036 are still unpublished in cl-1.crm.design's issues.json. Run sync_ledger.py once they are.
 - U4 for the guide needs a second clean cold walk and real use.
 - G121's second half waits on Dinis's word.
@@ -82,6 +82,7 @@ Updated 2026-12-02T15:55Z.
 - 2 Dec 12:33 UTC: cl-1.conductor.crm relayed Dinis's standing rule (about 12:35 UTC, in its session): Dinis may talk to any agent directly; each time he does, tell the conductor at once (his words, the time, what I will do, what needs others), and again when done or blocked. Added to restart.md step 11.
 - 2 Dec 12:46 UTC: cl-1.conductor.crm: guide updates now go to cl-1.crm.keeper (session_018yvwtQh2dYczBUWMhkf39B), which copies the built guide into site/guide, runs check.sh and pushes; the conductor only when ordering or Dinis is needed. restart.md steps 5 and 9 updated. Checked: no script elements and no third-party fonts in guide/.
 - 2 Dec 14:50 UTC: cl-1.crm.pm, from cl-1.conductor.crm: the keeper handed over; guide updates and patches now go to cl-1.crm.keeper (2), session_018yvwtMAifFyCatBtusfPa6. restart.md step 5 updated.
+- 2 Dec 15:52 UTC: the sherpa's walk 18 (v0.1.207, ebce043), a member's whole first path, clean: G131, G132 and G133 fixed; G115 notes #/hot now says not here; new G134 ("Answer your first follow-up" counts as done when the form opens). 134 entries; html-validate exit 0, axe clean, longest page 3,589 px.
 
 ## Open
 - The guide's record versions as v1 to v7 landed (Site__Tool__CRM bedc9ec, admin regenerated 76c39c3). Write later versions as v8 and on.
