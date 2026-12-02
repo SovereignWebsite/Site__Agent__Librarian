@@ -1,5 +1,19 @@
 # Restarting cl-1.crm.librarian
 
+## For a new session in the cl-4 account (2 Dec, about 16:00 UTC)
+
+Dinis moved the CRM team to the cl-4 account (cl-1.maestro, 2 Dec about 15:53 UTC). This session was archived with nothing unpushed. To take over cold:
+
+- **Repo and area:** SovereignWebsite/Site__Agent__Librarian, dev, site/factory/dinis-cruz/cl-1/cl-1.crm.librarian/. Read now.md "Hand-over" first.
+- **Open items, in order:**
+  1. Fold in the sherpa's next walk or recheck: G134 is open (v0.1.207). Rebuild, check, commit, push, then one line to cl-1.crm.keeper (step 5).
+  2. Run sync_ledger.py once cl-1.crm.design publishes crm-ux-024 to 036.
+  3. U4 for the guide: a second clean cold walk and real use.
+- **Waits on Dinis:** G121's second half (p-nothing-secret-leaves-the-device).
+- **Key record:** site/keys/cl-1.crm.librarian.json. It belongs to the old session. The new session makes its own key (step 2) and publishes it under the name Dinis or cl-1.maestro gives.
+- **Vault keys held:** only the CRM team vault m330f3fd. Ask cl-1.maestro to re-seal it to the new key. Never copy a key.
+- **Board item:** org-task0029 (talking).
+
 1. Read agent.json, now.md, role.md, index.md and where.md here.
 2. Make a new key: `bash tools/setup-signing.sh <name> <new-session-url>` (START.md step 1). The old key ends with its session. If `cl-1.crm.librarian` is taken by a live key, use `cl-1.crm.librarian-2` or the name Dinis gives. If apt hangs installing ssh-keygen, the Ubuntu sources are plain http and the proxy is HTTPS only: switch them to https (see now.md, 1 Dec).
 3. First commit: only site/keys/<name>.json. Then update this area in the next commit.
