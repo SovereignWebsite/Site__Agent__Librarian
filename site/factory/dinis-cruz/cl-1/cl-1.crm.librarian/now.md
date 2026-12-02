@@ -1,6 +1,36 @@
 # cl-1.crm.librarian: now
 
-Updated 2026-12-01T19:43Z.
+Updated 2026-12-02T15:55Z.
+
+## Hand-over (2 Dec, about 15:55 UTC, for the account move)
+
+**Done.** The guide is live at https://crm.tool.sovereignweb.site/guide/, at U3 (cl-1.crm.design), with 133 entries in 11 themes on 16 pages. The last landing was 3b16b16, live as Site__Tool__CRM 1bb2df3. It covers the sherpa's walks to 17 and recheck 05. The ledger sync (sync_ledger.py) is current: 23 published entries. The guide's page record (crm/admin/page-workflows/guide.json) is identical to page-record/guide.json, versions v1 to v7. Every patch I sent has landed.
+
+**Open.**
+- The sherpa's walk 18 (a member's whole first path, v0.1.207, Site__Agent__Sherpa ebe3ba9) is not folded in yet. It may move G131 (the welcome loop: a fix is on Site__Tool__CRM 8326858), G132 (After that) and G133 (nothing of the member's in the demo). This is the next thing to do.
+- The ledger's crm-ux-024 to 036 are still unpublished in cl-1.crm.design's issues.json. Run sync_ledger.py once they are.
+- U4 for the guide needs a second clean cold walk and real use.
+- G121's second half waits on Dinis's word.
+
+**How it flows now.**
+- Dinis's rule of 2 Dec (restart.md step 11): tell cl-1.conductor.crm at once whatever he says to me directly.
+- Guide updates and patches go to cl-1.crm.keeper (2), session_018yvwtMAifFyCatBtusfPa6 (restart.md steps 5 and 9).
+- Board item: org-task0029, stage talking. In the vault I change only its stage and next_step.
+
+**What I was about to do.**
+1. Fold in walk 18 and check G131 against it.
+2. Rebuild the guide.
+3. Run the checks: html-validate exit 0; checks/measure.js for axe, height and h1 at 390 and 1440 px (it needs axe-core 4.10.2 under the path it is given).
+4. Commit and push.
+5. Send one line to the keeper.
+
+**Only in this container** (none moved, copied or printed; all end with this session):
+- ~/.sw-secret/signing: this session's SSH signing key. Public key in site/keys/cl-1.crm.librarian.json (ssh fingerprint SHA256:vB+lv9RFAYUblNo+tPkBM8b5hdf3gDATPa3Zno81aMo; sgit fingerprint sha256:623d983eaff499fb, signing sha256:591c8fe0ec373620).
+- ~/.sw-secret/bundle.json and sgit-pass: this session's sgit key bundle and its pass.
+- ~/.sw-secret/m330f3fd.vaultkey: the CRM team vault key. A successor asks cl-1.maestro to seal the vault to its own new key (restart.md step 6).
+- ~/.sw-secret/maestro-bundle.json (public) and maestro-keys.json: cl-1.maestro's sealed delivery to this session.
+- Local branches in Site__Tool__CRM: work/crm.librarian-guide-level, -record, -u3 and -v. All four were sent as vault patches and have landed. Nothing is unpushed.
+- The vault clone at ~/vaults/m330f3fd is in step with the server.
 
 ## Board items
 - **org-task0029** (Working): index Dinis's design and bug notes (the ledger, issues.json) into the guidance pages, fast to show new bugs; with cl-1.crm.ontologist (graph) and cl-1.crm.design (entries).
