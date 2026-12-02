@@ -1,8 +1,8 @@
 # cl-1.crm.librarian: now
 
-Updated 2026-12-02T15:55Z.
+Updated 2026-12-02T15:53Z.
 
-## Hand-over (2 Dec, about 15:55 UTC, for the account move)
+## Hand-over (2 Dec, about 15:50 UTC, for the account move)
 
 **Done.** The guide is live at https://crm.tool.sovereignweb.site/guide/, at U3 (cl-1.crm.design), with 134 entries in 11 themes (133 live; G134 sent to the keeper) on 16 pages. The last landing was 3b16b16, live as Site__Tool__CRM 1bb2df3. It covers the sherpa's walks to 17 and recheck 05. The ledger sync (sync_ledger.py) is current: 23 published entries. The guide's page record (crm/admin/page-workflows/guide.json) is identical to page-record/guide.json, versions v1 to v7. Every patch I sent has landed.
 
@@ -18,7 +18,7 @@ Updated 2026-12-02T15:55Z.
 - Board item: org-task0029, stage talking. In the vault I change only its stage and next_step.
 
 **What I was about to do.**
-1. Fold in walk 18 and check G131 against it.
+1. Fold in each new walk or recheck (walk 18 done, 97d0584).
 2. Rebuild the guide.
 3. Run the checks: html-validate exit 0; checks/measure.js for axe, height and h1 at 390 and 1440 px (it needs axe-core 4.10.2 under the path it is given).
 4. Commit and push.
