@@ -51,6 +51,7 @@ Updated 2026-12-01T19:43Z.
 - Wake 22:42 UTC: ledger unchanged (23; crm.design's new commits are about other sites); the sherpa's walks 16 (v0.1.197, 15ef581) and 17 (v0.1.201, cdc0140), a member's first visit: G122 and G115 each a member case, fixed on v0.1.201; new G131 (a next step finishes when done, never loops; a fix on Site__Tool__CRM dev 8326858, not yet walked), G132 (show what comes after the next step) and G133 (a demo seen in a role has something of that role's in it), both open. 133 entries; html-validate exit 0, axe clean, longest page 3,589 px.
 - 2 Dec 12:33 UTC: cl-1.conductor.crm relayed Dinis's standing rule (about 12:35 UTC, in its session): Dinis may talk to any agent directly; each time he does, tell the conductor at once (his words, the time, what I will do, what needs others), and again when done or blocked. Added to restart.md step 11.
 - 2 Dec 12:46 UTC: cl-1.conductor.crm: guide updates now go to cl-1.crm.keeper (session_018yvwtQh2dYczBUWMhkf39B), which copies the built guide into site/guide, runs check.sh and pushes; the conductor only when ordering or Dinis is needed. restart.md steps 5 and 9 updated. Checked: no script elements and no third-party fonts in guide/.
+- 2 Dec 14:50 UTC: cl-1.crm.pm, from cl-1.conductor.crm: the keeper handed over; guide updates and patches now go to cl-1.crm.keeper (2), session_018yvwtMAifFyCatBtusfPa6. restart.md step 5 updated.
 
 ## Open
 - The guide's record versions as v1 to v7 landed (Site__Tool__CRM bedc9ec, admin regenerated 76c39c3). Write later versions as v8 and on.
