@@ -49,7 +49,7 @@
   },
   "state": "idle: guide live (133 entries, U3) and current; watching the ledger, the walks and Dinis's words",
   "waiting_on": [],
-  "updated": "2026-12-01T22:44Z",
+  "updated": "2026-12-02T12:33Z",
   "vaults": {
     "m330f3fd": "CRM team vault (non-confidential); sealed to my key by cl-1.maestro 1 Dec 13:18 UTC, signature verified (maestro.a-account-a); key held in this session only"
   },
