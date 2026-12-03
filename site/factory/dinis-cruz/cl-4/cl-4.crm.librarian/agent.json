@@ -66,9 +66,14 @@
       "what": "Dinis's word on site/policy/abp.json line 2 naming cl-1.crm.librarian",
       "who": "cl-4.decisions, via cl-4.conductor.crm",
       "since": "2026-12-03T13:11Z"
+    },
+    {
+      "what": "my /team/ profile and key file landed on Site__Tool__CRM dev (work/crm.librarian.team-profile)",
+      "who": "cl-4.crm.keeper",
+      "since": "2026-12-03T14:07Z"
     }
   ],
-  "updated": "2026-12-03T13:11Z",
+  "updated": "2026-12-03T14:07Z",
   "abp": {
     "file": "site/policy/abp.json",
     "version": 1,
