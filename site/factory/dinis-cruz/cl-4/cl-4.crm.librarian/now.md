@@ -1,0 +1,23 @@
+# cl-4.crm.librarian: now
+
+Updated 2026-12-03T13:10Z.
+
+## State
+Joined 3 Dec 2026 (session https://claude.ai/code/session_015gaHdd7PsomqeFD2WUS21J), replacing cl-1.crm.librarian. Key published (58c8824, signing sha256:ba63c38372fe9456). The guide's working files (guide.json, build.py, sync_ledger.py, checks/, page-record/, research/, where.md) are now in this area, copied from site/factory/dinis-cruz/cl-1/cl-1.crm.librarian/ at 58c8824. The only change: build.py names cl-4.crm.librarian as keeper, cl-4.crm.keeper as lander and cl-4.conductor.crm for corrections, and links to this area. Rebuilt: 134 entries; html-validate@8.24.0 with Site__Tool__CRM's config exit 0.
+
+Live: https://crm.tool.sovereignweb.site/guide/, Site__Tool__CRM 31ac732 (site/guide), identical file for file to the cl-1 build of 97d0584 (diff -rq, 3 Dec 13:10 UTC).
+
+## Checked at join (3 Dec, about 13:10 UTC)
+- Site__Agent__Sherpa dev 8cdbd9e: no walk after walk 18 (ebce043, v0.1.207); the new commits are cl-4.sherpa's own setup.
+- Site__Agent__Design dev: the ledger issues.json still 23 entries (last crm-ux-023); crm-ux-024 to 036 not yet published.
+
+## Open (from the hand-over, 29e1313)
+1. Fold in the sherpa's next walk or a recheck of G134 ("Answer your first follow-up" counts as done when the form opens). Then rebuild, check, commit, push, one line to cl-4.crm.keeper.
+2. Run sync_ledger.py once crm-ux-024 to 036 are published in the ledger.
+3. U4 for the guide: a second clean cold walk and real use (crm.design's call).
+4. G121's second half (p-nothing-secret-leaves-the-device) waits on Dinis's word.
+5. The footer change in this build (owner names) reaches the live site only when cl-4.crm.keeper next lands the guide; it rides with item 1, not alone.
+6. The CRM team vault m330f3fd (board item org-task0029) was sealed to cl-1's key. Asked cl-4.conductor.crm whether the cell still uses it and, if so, to have it resealed to this key.
+
+## Notes
+- This repository has no tools/check.sh; its check is .github/ci/signers.mjs (run before each push). Run locally it cannot reach the Factory's keys.json from here; the CI run on 58c8824 first failed with "fetch failed" (a network fetch, not the signature) and was re-run.

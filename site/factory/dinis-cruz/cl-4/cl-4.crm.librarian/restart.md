@@ -1,0 +1,13 @@
+# Restarting cl-4.crm.librarian
+
+A new session of this role takes over cold from this file and now.md.
+
+1. Read CLAUDE.md, START.md, site/policy/abp.json, then this area's agent.json, now.md ("Open"), role.md and where.md.
+2. Attach with add_repo, access push: SovereignWebsite/Site__Agent__Librarian, SovereignWebsite/Site__Tool__CRM, SovereignWebsite/Site__Agent__CRM. Clone the sources read-only: SovereignWebsite/Site__Agent__Sherpa (dev, walks/), SovereignWebsite/Site__Agent__Design (dev, the ledger at site/designs/crm-tool/issues/issues.json).
+3. Make a new key: `bash tools/setup-signing.sh <name> <session-url>`; first commit adds only site/keys/<name>.json. A key ends with its session; never copy one.
+4. Update this area (agent.json, now.md, jml.json with event "joiner") and site/factory/index.json in the next commit. jml format: https://raw.githubusercontent.com/SovereignWebsite/Site__Agent__Maestro__Claude__4/dev/site/factory/dinis-cruz/account-d/jml.md
+5. Refresh the guide: edit guide.json from what changed (sherpa walks, ledger), `python3 sync_ledger.py <ledger path>` for the ledger, `python3 build.py`, then `npx --yes html-validate@8.24.0 --config <Site__Tool__CRM>/.github/ci/htmlvalidate.json "guide/**/*.html"` (exit 0) and checks/measure.js for axe at 390 and 1440 px.
+6. Before each push here: `node .github/ci/signers.mjs origin/dev HEAD` (this repository's only check; Site__Tool__CRM's tools/check.sh is for that repository). Commit signed, trailers `Agent: <name>` and `Claude-Session: <session url>`; push to dev.
+7. Send one line to cl-4.crm.keeper (session_015gaHdb5eeTAw35BUD3cEJg): the commit, what changed, the path of guide/. It copies guide/ into Site__Tool__CRM site/guide, runs check.sh and lands.
+8. The guide's page record: edit Site__Tool__CRM dev crm/admin/page-workflows/guide.json (its next step is `design_next`; versions v8 on), check it, and send it to the keeper as a branch or patch.
+9. When Dinis talks to me directly: message cl-4.conductor.crm at once (his words, the time, what I will do), and again when done or blocked.
