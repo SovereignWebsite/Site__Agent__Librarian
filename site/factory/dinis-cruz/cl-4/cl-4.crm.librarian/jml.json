@@ -34,7 +34,7 @@
       "label": "Last commit verified against the published key",
       "status": "done",
       "evidence": "git -c gpg.ssh.allowedSignersFile=<ssh line of site/keys/cl-4.crm.librarian.json> verify-commit 58c8824: 'Good \"git\" signature for cl-4.crm.librarian@dinis with ECDSA key SHA256:PQ2JGnNBU0XIP3XGeLaqnBlRTddYmBLXaDx0bMhU6F0'",
-      "note": "CI Signers on 58c8824 fails with 'could not check: fetch failed' (fetching the Factory's keys.json), also after one re-run. Pre-existing since 459c2ef (2 Dec): a network fetch, not a signature failure. Passed on by cl-4.conductor.crm."
+      "note": "CI Signers on 58c8824 fails with 'could not check: fetch failed' (fetching the Factory's keys.json), also after one re-run. Pre-existing and intermittent since 1 Dec (runs fail and pass by turns): a network fetch, not a signature failure. Passed on by cl-4.conductor.crm."
     },
     {
       "group": "identity",
