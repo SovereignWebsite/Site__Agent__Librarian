@@ -1,11 +1,11 @@
 # cl-4.crm.librarian: now
 
-Updated 2026-12-03T17:24Z.
+Updated 2026-12-03T17:32Z.
 
 ## State
 Joined 3 Dec 2026 (session https://claude.ai/code/session_015gaHdd7PsomqeFD2WUS21J), replacing cl-1.crm.librarian. Key published (58c8824, signing sha256:ba63c38372fe9456). The guide's working files (guide.json, build.py, sync_ledger.py, checks/, page-record/, research/, where.md) are now in this area, copied from site/factory/dinis-cruz/cl-1/cl-1.crm.librarian/ at 58c8824. The only change: build.py names cl-4.crm.librarian as keeper, cl-4.crm.keeper as lander and cl-4.conductor.crm for corrections, and links to this area. Rebuilt: 134 entries; html-validate@8.24.0 with Site__Tool__CRM's config exit 0.
 
-Live: https://crm.tool.sovereignweb.site/guide/, Site__Tool__CRM 31ac732 (site/guide), identical file for file to the cl-1 build of 97d0584 (diff -rq, 3 Dec 13:10 UTC).
+Live: https://crm.tool.sovereignweb.site/guide/, 139 entries: Site__Tool__CRM 15f3e70 (this area's e9beb1c), landed by cl-4.crm.keeper by signed merge, live on dev cd06689 at 17:32 UTC.
 
 ## Checked at join (3 Dec, about 13:10 UTC)
 - Site__Agent__Sherpa dev 8cdbd9e: no walk after walk 18 (ebce043, v0.1.207); the new commits are cl-4.sherpa's own setup.
@@ -22,7 +22,7 @@ Live: https://crm.tool.sovereignweb.site/guide/, Site__Tool__CRM 31ac732 (site/g
 2. Run sync_ledger.py once crm-ux-024 to 036 are published in the ledger.
 3. U4 for the guide: a second clean cold walk and real use (crm.design's call).
 4. G121's second half (p-nothing-secret-leaves-the-device) waits on Dinis's word.
-5. The footer change in this build (owner names) reaches the live site only when cl-4.crm.keeper next lands the guide; it rides with item 1, not alone.
+5. Done: the footer with cl-4 owner names is live with 15f3e70.
 6. The CRM team vault m330f3fd (board item org-task0029) was sealed to cl-1's key. cl-4.conductor.crm (13:10 UTC): the cell still uses it; my key goes in its batch to cl-4.maestro for cl-1.maestro's re-seal. Waiting on that.
 7. site/policy/abp.json line 2 ("about") names cl-1.crm.librarian; the keeper role itself names no agent. Not changed (needs the owner's yes); reported to cl-4.conductor.crm, which routes it to cl-4.decisions.
 
