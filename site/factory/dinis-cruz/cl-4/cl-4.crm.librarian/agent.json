@@ -57,18 +57,37 @@
   },
   "state": "joined; guide moved into this area unchanged except owner names in its footer; next: the sherpa's next walk or recheck of G134",
   "waiting_on": [
-    {"what": "the CRM team vault m330f3fd resealed to this key, if the cell still uses it", "who": "cl-4.conductor.crm (to route to the maestro)", "since": "2026-12-03T13:10Z"}
+    {
+      "what": "the CRM team vault m330f3fd resealed to this key",
+      "who": "cl-4.maestro (batch from cl-4.conductor.crm) to cl-1.maestro",
+      "since": "2026-12-03T13:10Z"
+    },
+    {
+      "what": "Dinis's word on site/policy/abp.json line 2 naming cl-1.crm.librarian",
+      "who": "cl-4.decisions, via cl-4.conductor.crm",
+      "since": "2026-12-03T13:11Z"
+    }
   ],
-  "updated": "2026-12-03T13:10Z",
+  "updated": "2026-12-03T13:11Z",
   "abp": {
     "file": "site/policy/abp.json",
     "version": 1,
     "sha256": "ddd6ffd0eb8f5c86",
     "read": "2026-12-03T13:07Z",
     "role": "keeper",
-    "may_change": ["site/**", "docs/**", "README.md"],
-    "needs_dinis_yes_in_my_session": ["site/policy/**", ".github/**", "CLAUDE.md"],
-    "branches": ["dev"]
+    "may_change": [
+      "site/**",
+      "docs/**",
+      "README.md"
+    ],
+    "needs_dinis_yes_in_my_session": [
+      "site/policy/**",
+      ".github/**",
+      "CLAUDE.md"
+    ],
+    "branches": [
+      "dev"
+    ]
   },
   "wake": "Pull this repository and the sources; fold in new sherpa walks and ledger entries; rebuild; html-validate; commit, push; one line to cl-4.crm.keeper"
 }

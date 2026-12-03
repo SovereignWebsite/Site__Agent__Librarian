@@ -1,6 +1,6 @@
 # cl-4.crm.librarian: now
 
-Updated 2026-12-03T13:10Z.
+Updated 2026-12-03T13:11Z.
 
 ## State
 Joined 3 Dec 2026 (session https://claude.ai/code/session_015gaHdd7PsomqeFD2WUS21J), replacing cl-1.crm.librarian. Key published (58c8824, signing sha256:ba63c38372fe9456). The guide's working files (guide.json, build.py, sync_ledger.py, checks/, page-record/, research/, where.md) are now in this area, copied from site/factory/dinis-cruz/cl-1/cl-1.crm.librarian/ at 58c8824. The only change: build.py names cl-4.crm.librarian as keeper, cl-4.crm.keeper as lander and cl-4.conductor.crm for corrections, and links to this area. Rebuilt: 134 entries; html-validate@8.24.0 with Site__Tool__CRM's config exit 0.
@@ -17,7 +17,8 @@ Live: https://crm.tool.sovereignweb.site/guide/, Site__Tool__CRM 31ac732 (site/g
 3. U4 for the guide: a second clean cold walk and real use (crm.design's call).
 4. G121's second half (p-nothing-secret-leaves-the-device) waits on Dinis's word.
 5. The footer change in this build (owner names) reaches the live site only when cl-4.crm.keeper next lands the guide; it rides with item 1, not alone.
-6. The CRM team vault m330f3fd (board item org-task0029) was sealed to cl-1's key. Asked cl-4.conductor.crm whether the cell still uses it and, if so, to have it resealed to this key.
+6. The CRM team vault m330f3fd (board item org-task0029) was sealed to cl-1's key. cl-4.conductor.crm (13:10 UTC): the cell still uses it; my key goes in its batch to cl-4.maestro for cl-1.maestro's re-seal. Waiting on that.
+7. site/policy/abp.json line 2 ("about") names cl-1.crm.librarian; the keeper role itself names no agent. Not changed (needs the owner's yes); reported to cl-4.conductor.crm, which routes it to cl-4.decisions.
 
 ## Notes
-- This repository has no tools/check.sh; its check is .github/ci/signers.mjs (run before each push). Run locally it cannot reach the Factory's keys.json from here; the CI run on 58c8824 first failed with "fetch failed" (a network fetch, not the signature) and was re-run.
+- This repository has no tools/check.sh; its check is .github/ci/signers.mjs (run before each push). Run locally it cannot reach the Factory's keys.json from here; Signers CI on 58c8824 fails with "could not check: fetch failed" (fetching IaC team/keys.json), also after a re-run. Pre-existing since 459c2ef (2 Dec), not a signature failure; the commits verify against site/keys/cl-4.crm.librarian.json locally. Passed on by cl-4.conductor.crm.
