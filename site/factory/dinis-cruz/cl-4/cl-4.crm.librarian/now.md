@@ -1,6 +1,6 @@
 # cl-4.crm.librarian: now
 
-Updated 2026-12-03T16:59Z.
+Updated 2026-12-03T17:24Z.
 
 ## State
 Joined 3 Dec 2026 (session https://claude.ai/code/session_015gaHdd7PsomqeFD2WUS21J), replacing cl-1.crm.librarian. Key published (58c8824, signing sha256:ba63c38372fe9456). The guide's working files (guide.json, build.py, sync_ledger.py, checks/, page-record/, research/, where.md) are now in this area, copied from site/factory/dinis-cruz/cl-1/cl-1.crm.librarian/ at 58c8824. The only change: build.py names cl-4.crm.librarian as keeper, cl-4.crm.keeper as lander and cl-4.conductor.crm for corrections, and links to this area. Rebuilt: 134 entries; html-validate@8.24.0 with Site__Tool__CRM's config exit 0.
@@ -18,7 +18,7 @@ Live: https://crm.tool.sovereignweb.site/guide/, Site__Tool__CRM 31ac732 (site/g
 - The ledger is still 23 entries.
 
 ## Open (from the hand-over, 29e1313)
-1. Done for walks 19 and 20a (above); sent to cl-4.crm.keeper. Next: the sherpa's next walk or recheck (G135 to G139 open).
+1. Done for walks 19 and 20a (above); sent to cl-4.crm.keeper as branch work/crm.librarian.guide on Site__Tool__CRM (head 15f3e70, mbox sha256 be67264e), as it asked at 17:22 UTC. Next: the sherpa's next walk or recheck (G135 to G139 open).
 2. Run sync_ledger.py once crm-ux-024 to 036 are published in the ledger.
 3. U4 for the guide: a second clean cold walk and real use (crm.design's call).
 4. G121's second half (p-nothing-secret-leaves-the-device) waits on Dinis's word.
