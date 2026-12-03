@@ -52,10 +52,10 @@
     "sync": "sync_ledger.py <ledger path>",
     "where": "where.md",
     "page_record": "page-record/ (the copy on Site__Tool__CRM dev crm/admin/page-workflows/guide.json is the one to edit)",
-    "live": "https://crm.tool.sovereignweb.site/guide/ (134 entries; Site__Tool__CRM 31ac732, identical to the cl-1 build of 97d0584)",
+    "live": "https://crm.tool.sovereignweb.site/guide/ (134 entries from Site__Tool__CRM 31ac732 until the keeper lands the 139-entry build)",
     "jml": "jml.json"
   },
-  "state": "joined; guide moved into this area unchanged except owner names in its footer; next: the sherpa's next walk or recheck of G134",
+  "state": "guide 139 entries (walks 19 and 20a folded in), sent to cl-4.crm.keeper; next: the sherpa's next walk or recheck",
   "waiting_on": [
     {
       "what": "the CRM team vault m330f3fd resealed to this key",
@@ -66,14 +66,9 @@
       "what": "Dinis's word on site/policy/abp.json line 2 naming cl-1.crm.librarian",
       "who": "cl-4.decisions, via cl-4.conductor.crm",
       "since": "2026-12-03T13:11Z"
-    },
-    {
-      "what": "my /team/ profile and key file landed on Site__Tool__CRM dev (work/crm.librarian.team-profile)",
-      "who": "cl-4.crm.keeper",
-      "since": "2026-12-03T14:07Z"
     }
   ],
-  "updated": "2026-12-03T14:07Z",
+  "updated": "2026-12-03T16:59Z",
   "abp": {
     "file": "site/policy/abp.json",
     "version": 1,
