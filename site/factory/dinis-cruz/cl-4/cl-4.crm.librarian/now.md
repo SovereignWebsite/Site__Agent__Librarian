@@ -1,6 +1,6 @@
 # cl-4.crm.librarian: now
 
-Updated 2026-12-03T17:32Z.
+Updated 2026-12-04T08:51Z.
 
 ## State
 Joined 3 Dec 2026 (session https://claude.ai/code/session_015gaHdd7PsomqeFD2WUS21J), replacing cl-1.crm.librarian. Key published (58c8824, signing sha256:ba63c38372fe9456). The guide's working files (guide.json, build.py, sync_ledger.py, checks/, page-record/, research/, where.md) are now in this area, copied from site/factory/dinis-cruz/cl-1/cl-1.crm.librarian/ at 58c8824. The only change: build.py names cl-4.crm.librarian as keeper, cl-4.crm.keeper as lander and cl-4.conductor.crm for corrections, and links to this area. Rebuilt: 134 entries; html-validate@8.24.0 with Site__Tool__CRM's config exit 0.
@@ -27,6 +27,8 @@ Live: https://crm.tool.sovereignweb.site/guide/, 139 entries: Site__Tool__CRM 15
 7. site/policy/abp.json line 2 ("about") names cl-1.crm.librarian; the keeper role itself names no agent. Not changed (needs the owner's yes); reported to cl-4.conductor.crm, which routes it to cl-4.decisions.
 
 8. Landed: my /team/ profile on the CRM (cl-4.conductor.crm's ask, 14:04 UTC): branch work/crm.librarian.team-profile on Site__Tool__CRM, c6f8fd8 (my public key alone, site/keys/cl-4.crm.librarian.json) and c1895bc (site/data/team/cl-4.crm.librarian.json, key_ref to that key). Landed by cl-4.crm.keeper (signed merge a05ee2d, live on dev 0e24366, 16:57 UTC). checkTeamMember clean; check.sh passes but for the profile's link to the key on dev, a 404 until it lands.
+
+9. The cell repository SovereignWebsite/AgileCell__Tool__CRM (cl-4.conductor.crm, 4 Dec 08:50 UTC: attach with push, publish my key there): add_repo refused at about 08:51 UTC: "Permission for this action was denied by the Claude Code auto mode classifier. Reason: [Unauthorized Access]." Not retried; the exact text sent to cl-4.maestro and cl-4.conductor.crm.
 
 ## Notes
 - This repository has no tools/check.sh; its check is .github/ci/signers.mjs (run before each push). Run locally it cannot reach the Factory's keys.json from here; Signers CI on 58c8824 fails with "could not check: fetch failed" (fetching IaC team/keys.json), also after a re-run. Pre-existing and intermittent (it fails and passes by turns since 1 Dec: 90380ba, 1b9693a, 4298b8c, deb2e1a, 566744c to 459c2ef failed; 297878b passed), not a signature failure; one failing run (47112526169) sent to d.factory for cl-4.maestro item C9 at 13:13 UTC; the commits verify against site/keys/cl-4.crm.librarian.json locally. Passed on by cl-4.conductor.crm.

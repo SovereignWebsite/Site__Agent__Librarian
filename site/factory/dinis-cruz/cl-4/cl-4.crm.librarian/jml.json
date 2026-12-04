@@ -5,7 +5,7 @@
   "account": "cl-4",
   "cell": "CRM",
   "session": "https://claude.ai/code/session_015gaHdd7PsomqeFD2WUS21J",
-  "at": "2026-12-03T13:53Z",
+  "at": "2026-12-04T08:51Z",
   "standard": "https://github.com/SovereignWebsite/Site__Agent__ABP/blob/dev/site/factory/dinis-cruz/account-d/jml/README.md",
   "change": "",
   "checks": [
@@ -192,14 +192,14 @@
       "group": "repositories",
       "id": "repos",
       "label": "Repositories and access",
-      "status": "done",
+      "status": "partial",
       "proof": "public",
       "evidence": {
         "commit": "11c66e0",
         "cmd": "add_repo access push x3; git push origin dev (Site__Agent__Librarian)",
         "out": "Site__Agent__Librarian: already_present, push shown by 58c8824..11c66e0 on dev. Site__Tool__CRM: appended, cloned (push attached; I do not push its dev, cl-4.crm.keeper lands). Site__Agent__CRM: appended, cloned. Read-only clones: Site__Agent__Sherpa, Site__Agent__Design."
       },
-      "note": "No refusals. No AgentiCCells repository attached or cloned."
+      "note": "No AgentiCCells repository attached or cloned. Cell repository SovereignWebsite/AgileCell__Tool__CRM: missing, add_repo push refused 4 Dec about 08:51 UTC: \"Permission for this action was denied by the Claude Code auto mode classifier. Reason: [Unauthorized Access].\" Not retried; sent to cl-4.maestro and cl-4.conductor.crm."
     },
     {
       "group": "access",

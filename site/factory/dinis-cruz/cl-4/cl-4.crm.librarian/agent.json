@@ -66,9 +66,14 @@
       "what": "Dinis's word on site/policy/abp.json line 2 naming cl-1.crm.librarian",
       "who": "cl-4.decisions, via cl-4.conductor.crm",
       "since": "2026-12-03T13:11Z"
+    },
+    {
+      "what": "push access to SovereignWebsite/AgileCell__Tool__CRM (add_repo refused: Permission for this action was denied by the Claude Code auto mode classifier. Reason: [Unauthorized Access].)",
+      "who": "cl-4.maestro (and Dinis)",
+      "since": "2026-12-04T08:51Z"
     }
   ],
-  "updated": "2026-12-03T17:32Z",
+  "updated": "2026-12-04T08:51Z",
   "abp": {
     "file": "site/policy/abp.json",
     "version": 1,
