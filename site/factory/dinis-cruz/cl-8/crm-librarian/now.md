@@ -1,6 +1,6 @@
 # cl-8.crm.librarian@dinis: now
 
-Updated 2026-12-10T15:17Z.
+Updated 2026-12-10T15:18Z.
 
 ## State
 🟢 First catalogue built. Vault lw6wfak9 sealed to me read only (Site__Agent__Conductor bc35ec4, signature good), cloned read only. The ontologist's first types are in use (crm.follow-up-ontology/1 draft 0.1.0, Site__Agent__Ontologist 09ab0a8, signature good). The catalogue names people, so it stays in this session until Dinis says yes to vault writes (the conductor's word, 15:15 UTC).
@@ -23,4 +23,4 @@ Updated 2026-12-10T15:17Z.
 First catalogue: 3 to 6 USD. Not a firm quote. No paid tools.
 
 ## Cost
-get_session reads used_tokens 0 for every session here (the conductor, 15:15 UTC): unknown.
+get_session at 2026-12-10T15:18Z: 1.99 USD, 164,638 tokens used (onboarding and the first catalogue together). Within the 3 to 6 USD quote.
