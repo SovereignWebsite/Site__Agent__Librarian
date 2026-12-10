@@ -13,9 +13,10 @@
     "analysis": 24,
     "day note": 13,
     "memo": 8,
-    "other": 7,
     "decision": 6,
-    "handover (sealed)": 5
+    "other": 5,
+    "handover (sealed)": 5,
+    "plan": 2
   },
   "by_day": {
     "2026-12-08": {
@@ -26,7 +27,7 @@
       "analysis": 5,
       "day note": 3,
       "memo": 3,
-      "other": 1
+      "plan": 1
     },
     "2026-12-09": {
       "photo": 74,
@@ -37,7 +38,7 @@
       "analysis": 7,
       "day note": 5,
       "memo": 2,
-      "other": 1
+      "plan": 1
     },
     "2026-12-10": {
       "photo": 59,

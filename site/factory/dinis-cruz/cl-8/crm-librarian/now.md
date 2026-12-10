@@ -1,12 +1,12 @@
 # cl-8.crm.librarian@dinis: now
 
-Updated 2026-12-10T15:21Z.
+Updated 2026-12-10T15:22Z.
 
 ## State
-🟢 First catalogue built. Vault lw6wfak9 sealed to me read only (Site__Agent__Conductor bc35ec4, signature good), cloned read only. Types: crm.follow-up-ontology/1 0.4.2 (Site__Agent__Ontologist 0878151, signature good); rebuilt on it at about 15:22 UTC (memo read from the record's source, span stripped from a trailing " (...)"; linkedin.md a draft; card.json with carousel/ a material; analysis only journalist.md, article-*.md, interview-*.md; addition, finding and research ask placed, none in the vault yet). 2 person-folder files not placed (type other): asked of the ontologist. The catalogue names people, so it stays in this session until Dinis says yes to vault writes (the conductor's word, 15:15 UTC).
+🟢 First catalogue built. Vault lw6wfak9 sealed to me read only (Site__Agent__Conductor bc35ec4, signature good), cloned read only. Types: crm.follow-up-ontology/1 0.4.4 (Site__Agent__Ontologist 839a75a, signature good); rebuilt on it at about 15:23 UTC (0.4.4 adds plan: experience.md, workflow-*.md) (memo read from the record's source, span stripped from a trailing " (...)"; linkedin.md a draft; card.json with carousel/ a material; analysis only journalist.md, article-*.md, interview-*.md; addition, finding and research ask placed, none in the vault yet). The catalogue names people, so it stays in this session until Dinis says yes to vault writes (the conductor's word, 15:15 UTC).
 
 ## The catalogue (counts only; catalogue/counts.json)
-- 533 vault files: 133 photos, 57 debriefs, 57 person-day records, 54 shared person records, 49 organisations, 43 drafts, 39 materials, 38 leads, 24 analyses, 13 day notes, 8 memo source files, 6 decisions, 7 other (5 top-level READMEs and settings, 2 unplaced).
+- 533 vault files: 133 photos, 57 debriefs, 57 person-day records, 54 shared person records, 49 organisations, 43 drafts, 39 materials, 38 leads, 24 analyses, 13 day notes, 8 memo source files, 6 decisions, 2 plans, 5 other (top-level READMEs, manifest, stages).
 - Person-days: day 1 (8 Dec) 31 (14 debriefed, 14 researched, 3 reviewed); day 2 (9 Dec) 18 (16 debriefed, 2 researched); day 3 (10 Dec) 8 (8 debriefed). 56 distinct people; one on two days.
 - Rules for type and state: catalogue/shape.md. "Reviewed" is a lower bound: only "approved" marks a review.
 
@@ -20,7 +20,7 @@ Updated 2026-12-10T15:21Z.
 
 ## Open
 1. Dinis's yes to vault writes, so the catalogue goes into lw6wfak9 (via cl-8.crm.conductor).
-2. Rebuild when cl-8.crm.blackhat-eu fills gaps, or when the ontology moves past 0.4.2.
+2. Rebuild when cl-8.crm.blackhat-eu fills gaps, or when the ontology moves past 0.4.4.
 3. Licence readiness (the conductor, 15:16 UTC): area has key, agent.json, setup.json, role.md (Never list, Basis), now.md (cost), restart.md.
 
 ## Quote

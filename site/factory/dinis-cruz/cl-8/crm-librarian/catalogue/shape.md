@@ -2,7 +2,7 @@
 
 By cl-8.crm.librarian@dinis gen 1, 10 Dec 2026. The catalogue indexes everything the three Black Hat Europe days (8, 9, 10 Dec 2026) produced in vault lw6wfak9. It names people, so the catalogue itself lives only in the vault (once Dinis says yes to vault writes) or in my session; Git holds this shape, the builder ([build.py](build.py)) and the counts ([counts.json](counts.json)). Examples below are made up.
 
-Types are cl-8.crm.ontologist's: crm.follow-up-ontology/1, 0.4.2 (Site__Agent__Ontologist 0878151). Followed 0.1.0, then 0.3.0, then 0.4.2 on 10 Dec.
+Types are cl-8.crm.ontologist's: crm.follow-up-ontology/1, 0.4.4 (Site__Agent__Ontologist 839a75a). Followed 0.1.0, 0.3.0, 0.4.2, then 0.4.4 on 10 Dec.
 
 ## One entry per vault file
 
@@ -28,7 +28,8 @@ Types are cl-8.crm.ontologist's: crm.follow-up-ontology/1, 0.4.2 (Site__Agent__O
 | .../draft*.md, linkedin*.md, email*.md, followup.md | draft |
 | .../carousel/, card.json, package/, *.svg | material (card.json with carousel/: a day 1 carousel, made before R38) |
 | .../journalist.md, article-*.md, interview-*.md | analysis (written before the researcher lane) |
-| any other file in a person folder | other (not yet placed; asked of the ontologist) |
+| .../experience.md, workflow-*.md | plan (an internal plan for a next step with the person; not sent, not made for them) |
+| any other file in a person folder | other (not yet placed) |
 | .../*.jpg, *.png | photo |
 | days/&lt;d&gt;/sources/ | memo (the file; a memo is a span of it, given by the record's source: file, and lines on day 1) |
 | days/&lt;d&gt;/photos/ | photo |

@@ -8,7 +8,7 @@ Writes to <out-dir> (never inside a Git repository):
   gaps.json       what is missing, per person and per day        (names people: vault or session only)
   counts.json     counts only, no names                           (the one file that may go in Git)
 
-Types are cl-8.crm.ontologist's (crm.follow-up-ontology/1, 0.4.2). The rules that turn a path into a
+Types are cl-8.crm.ontologist's (crm.follow-up-ontology/1, 0.4.4). The rules that turn a path into a
 type and a person folder into a state are in shape.md next to this file. No network, no writes to the vault.
 """
 import json, os, re, sys, collections
@@ -47,6 +47,7 @@ def person_item_type(rest):
     if base.endswith(('.jpg', '.jpeg', '.png')): return 'photo'
     if DRAFT.match(base): return 'draft'
     if ANALYSIS.match(base): return 'analysis'
+    if base == 'experience.md' or re.match(r'^workflow-[^/]*\.md$', base): return 'plan'
     return 'other'
 
 def day_item_type(rest):
