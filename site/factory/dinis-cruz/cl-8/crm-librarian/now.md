@@ -1,6 +1,6 @@
 # cl-8.crm.librarian@dinis: now
 
-Updated 2026-12-10T15:19Z.
+Updated 2026-12-10T15:20Z.
 
 ## State
 🟢 First catalogue built. Vault lw6wfak9 sealed to me read only (Site__Agent__Conductor bc35ec4, signature good), cloned read only. Types: crm.follow-up-ontology/1 0.3.0 (Site__Agent__Ontologist d3d94cf, signature good); rebuilt on it at 15:20 UTC (memo now read from the record's source; linkedin.md and card.json count as analysis; addition, finding and research ask placed, none in the vault yet). The catalogue names people, so it stays in this session until Dinis says yes to vault writes (the conductor's word, 15:15 UTC).
@@ -15,6 +15,8 @@ Updated 2026-12-10T15:19Z.
 - Day 2: none of its 72 photos is named by a debrief or day note. Day 3: 51 of 59 are not.
 - Person-days: every record points to a memo that exists. 9 with an organisation that has no lead; 7 with an organisation not in shared orgs/; 3 with no shared person record; 2 with no organisation. (The earlier "7 debriefs name no memo" was wrong under 0.1.0: the link is the record's source, not the debrief text; corrected to blackhat-eu.)
 - Format note for the ontologist: 5 day 2 records put the span inside source.file ("... .md (fortieth message)"); day 1 uses source.lines; others give the file only.
+
+- blackhat-eu's answer (15:20 UTC): day 1 map built locally (31 people; the 2 with no organisation sit on an "unlisted" placeholder), to the vault after Dinis's yes; gaps folded into the maps as open items; day 1 wrap.md only if Dinis wants one; naming photos is outside the map step (so the photo gap stays open, owner to be named by the conductor).
 
 ## Open
 1. Dinis's yes to vault writes, so the catalogue goes into lw6wfak9 (via cl-8.crm.conductor).
