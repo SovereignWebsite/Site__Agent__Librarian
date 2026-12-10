@@ -14,9 +14,14 @@
           "account": "cl-4",
           "agent": "cl-4.crm.librarian@dinis",
           "agent_json": "/factory/dinis-cruz/cl-4/cl-4.crm.librarian/agent.json"
+        },
+        {
+          "account": "cl-8",
+          "agent": "cl-8.crm.librarian@dinis",
+          "agent_json": "/factory/dinis-cruz/cl-8/crm-librarian/agent.json"
         }
       ]
     }
   ],
-  "updated": "2026-12-03T13:10Z"
+  "updated": "2026-12-10T15:13Z"
 }

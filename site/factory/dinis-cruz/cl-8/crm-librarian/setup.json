@@ -1,0 +1,39 @@
+{
+  "agent": "cl-8.crm.librarian@dinis",
+  "session": "https://claude.ai/code/session_015gaHdbAfWvh92VdSqCMxgd",
+  "agent_repo": {
+    "repo": "SovereignWebsite/Site__Agent__Librarian",
+    "access": "push",
+    "area": "site/factory/dinis-cruz/cl-8/crm-librarian/",
+    "why": "the agent's own role repository (its home)"
+  },
+  "needs": [
+    {
+      "repo": "vault lw6wfak9",
+      "access": "read",
+      "why": "the Black Hat Europe material to catalogue; the catalogue itself goes in the vault only on the conductor's word",
+      "state": "not yet sealed to this key"
+    },
+    {
+      "repo": "SovereignWebsite/Site__Agent__Conductor",
+      "access": "read",
+      "why": "start prompt, rules, hand-over and plan",
+      "state": "cloned shallow through the git proxy; nothing attached"
+    }
+  ],
+  "cell": "CRM",
+  "setup": [
+    "agent_repo attached at creation",
+    "openssh-client installed (ssh-keygen was missing)",
+    "bash tools/setup-signing.sh (sgit)",
+    "first commit: site/keys/cl-8.crm.librarian.json only (d284816)",
+    "area and index entry"
+  ],
+  "status": "key d284816; area this commit",
+  "signs_as": "cl-8.crm.librarian@dinis",
+  "generation": 1,
+  "credentials_used": [
+    "own signing key made in this session with tools/setup-signing.sh at about 15:12 UTC 10 Dec (public half d284816)"
+  ],
+  "updated": "2026-12-10T15:13Z"
+}

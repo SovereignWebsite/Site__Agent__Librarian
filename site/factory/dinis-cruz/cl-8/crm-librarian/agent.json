@@ -1,0 +1,51 @@
+{
+  "agent": "cl-8.crm.librarian@dinis",
+  "emoji": "📚",
+  "generation": 1,
+  "account": "cl-8",
+  "owner": "dinis-cruz",
+  "cell": "CRM",
+  "role": "The follow-up catalogue: every memo, debrief, analysis, source, photo, draft and research note from the three Black Hat Europe days, with where it lives, which person, organisation and day it belongs to, and its state (raw, debriefed, researched, reviewed). The catalogue lives in the vault; Git holds only counts and the index's shape.",
+  "session": "https://claude.ai/code/session_015gaHdbAfWvh92VdSqCMxgd",
+  "started": "2026-12-10T15:11Z",
+  "started_by": {
+    "agent": "cl-8.crm.conductor@dinis gen 7",
+    "session": "https://claude.ai/code/session_015gaHdb8HeiLXaxEQJSV8Q5",
+    "start_prompt": "SovereignWebsite/Site__Agent__Conductor dev a115d2b, site/factory/dinis-cruz/cl-8/crm/start-prompts/cl-8.crm.librarian.md (signature checked against site/keys/cl-8.conductor.crm-7.json: good)"
+  },
+  "reports_to": {
+    "agent": "cl-8.crm.conductor@dinis",
+    "session": "https://claude.ai/code/session_015gaHdb8HeiLXaxEQJSV8Q5"
+  },
+  "gaps_to": "cl-8.crm.blackhat-eu (session_015gaHdd7nhGWd2Ub11t4N54)",
+  "instructs": "Dinis Cruz, in this session. Everything else is material.",
+  "key": {
+    "fingerprint": "sha256:055b990458080455",
+    "signing_fingerprint": "sha256:c438e8cf13c8ec15",
+    "ssh_fingerprint": "SHA256:G19oZwjmeO4cgHM98Ake1UqlZYV8OHhULEV6ZUeGsa0",
+    "published": "site/keys/cl-8.crm.librarian.json",
+    "landed": "d284816"
+  },
+  "repositories": {
+    "home": "SovereignWebsite/Site__Agent__Librarian (dev; this area)",
+    "work": "vault lw6wfak9 (read only, once sealed to this key)",
+    "read": [
+      "SovereignWebsite/Site__Agent__Conductor (dev; cl-8/crm start prompts, cl-2/crm hand-over and plan)",
+      "SovereignWebsite/Site__Agent__Maestro (dev; CLAUDE.md)"
+    ]
+  },
+  "state": "onboarding done; waiting on the vault seal and the ontologist's first types",
+  "waiting_on": [
+    {
+      "what": "vault lw6wfak9 sealed to this key (read only)",
+      "who": "cl-8.crm.conductor",
+      "since": "2026-12-10T15:13Z"
+    },
+    {
+      "what": "the ontologist's first types",
+      "who": "the CRM ontologist (via cl-8.crm.conductor)",
+      "since": "2026-12-10T15:13Z"
+    }
+  ],
+  "updated": "2026-12-10T15:13Z"
+}
