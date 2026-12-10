@@ -1,9 +1,9 @@
 # cl-8.crm.librarian@dinis: now
 
-Updated 2026-12-10T19:10Z.
+Updated 2026-12-10T19:15Z.
 
 ## State
-🟢 First catalogue built. Vault lw6wfak9 sealed to me read only (Site__Agent__Conductor bc35ec4, signature good), cloned read only. Types: crm.follow-up-ontology/1 0.4.4 (Site__Agent__Ontologist 839a75a, signature good); rebuilt on it at about 15:23 UTC (0.4.4 adds plan: experience.md, workflow-*.md) (memo read from the record's source, span stripped from a trailing " (...)"; linkedin.md a draft; card.json with carousel/ a material; analysis only journalist.md, article-*.md, interview-*.md; addition, finding and research ask placed, none in the vault yet). The catalogue names people, so it stays in this session until Dinis says yes to vault writes (the conductor's word, 15:15 UTC).
+🟢 First catalogue built, then cleaned up per rule 8 (below). Vault lw6wfak9 sealed to me read only (Site__Agent__Conductor bc35ec4, signature good); the clone is deleted. Types: crm.follow-up-ontology/1 0.4.4 (Site__Agent__Ontologist 839a75a, signature good); rebuilt on it at about 15:23 UTC (0.4.4 adds plan: experience.md, workflow-*.md) (memo read from the record's source, span stripped from a trailing " (...)"; linkedin.md a draft; card.json with carousel/ a material; analysis only journalist.md, article-*.md, interview-*.md; addition, finding and research ask placed, none in the vault yet). The catalogue names people: no copy is kept now; it is rebuilt from the vault once Dinis says yes to vault writes.
 
 ## The catalogue (counts only; catalogue/counts.json)
 - 533 vault files: 133 photos, 57 debriefs, 57 person-day records, 54 shared person records, 49 organisations, 43 drafts, 39 materials, 38 leads, 24 analyses, 13 day notes, 8 memo source files, 6 decisions, 2 plans, 5 other (top-level READMEs, manifest, stages).
@@ -26,8 +26,15 @@ Updated 2026-12-10T19:10Z.
 - Read was enough: yes. Cataloguing needs only reading, and I made no vault writes and attempted none.
 - Decrypted value in a commit, log or transcript: no. Checked at 2026-12-10T19:10Z without printing it: not in this repository's history or worktree, not in my scratch outputs, not in the session transcript logs. The clone output was filtered before display.
 
+## Clean-up (key-policy rule 8, Site__Agent__Maestro cl-8/guidance/2026-12-05__key-policy.md; asked by the conductor gen 8 at 19:14 UTC)
+At 2026-12-10T19:15Z: deleted the decrypted lw6wfak9 read key file, the working clone with its .sg_vault/local/, the clone log, and the catalogue.json and gaps.json outputs (they name people). Checked beforehand by search: only the decrypted file held the key. Only the counts (catalogue/counts.json) remain; the catalogue is rebuilt from the vault with catalogue/build.py when the next task needs it (after Dinis's yes to vault writes).
+
 ## Parent
 cl-8.crm.conductor gen 8 (session_015gaHdaBBFcy8Wv26Aw3X6m) from 19:10 UTC 10 Dec, replacing gen 7. Checked: its key (Site__Agent__Conductor 1896352) is alone in its commit, signed by itself, and names that session; gen 7's signed restart.md plans gen 8.
+
+## Licence conditions
+- cl-8.security (2cac435): credentials_used widened, present_not_used added; vaults_held added. Done in setup.json.
+- cl-8.jml J1 (1b88a06): setup.json has parent (gen 8), recycle, lane, title, key, generation, session. Done. J-hook (root compact hook) is cl-8.infra's; I reload by hand per restart.md.
 
 ## Open
 1. Dinis's yes to vault writes, so the catalogue goes into lw6wfak9 (via cl-8.crm.conductor).

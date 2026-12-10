@@ -39,7 +39,7 @@
       "SovereignWebsite/Site__Agent__Ontologist (dev; crm.follow-up-ontology/1 0.4.4, 839a75a)"
     ]
   },
-  "state": "first catalogue built (533 vault files, 57 person-days); catalogue held in session until Dinis says yes to vault writes; gaps sent to cl-8.crm.blackhat-eu",
+  "state": "catalogue counts in Git; vault clone and catalogue cleaned up (rule 8); licence conditions answered; waiting on Dinis",
   "waiting_on": [
     {
       "what": "Dinis's yes to vault writes for the catalogue",
@@ -52,7 +52,7 @@
       "since": "2026-12-10T19:06Z"
     }
   ],
-  "updated": "2026-12-10T19:10Z",
+  "updated": "2026-12-10T19:15Z",
   "work": {
     "shape": "catalogue/shape.md",
     "builder": "catalogue/build.py",

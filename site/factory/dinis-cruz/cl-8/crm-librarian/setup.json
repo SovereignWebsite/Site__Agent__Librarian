@@ -39,9 +39,12 @@
   "signs_as": "cl-8.crm.librarian@dinis",
   "generation": 1,
   "credentials_used": [
-    "own signing key made in this session with tools/setup-signing.sh at about 15:12 UTC 10 Dec (public half d284816)"
+    "own signing key, made in this session with tools/setup-signing.sh about 15:12 UTC 10 Dec (public half d284816); private half mode 600 in ~/.sw-secret, never printed",
+    "GitHub through the session git proxy: push to SovereignWebsite/Site__Agent__Librarian dev only; shallow read clones of Site__Agent__Conductor, Site__Agent__Maestro, Site__Agent__Ontologist, Site__Agent__Security, Site__Agent__JML, AgileCell__Event__BlackHat-EU-2026; nothing attached with add_repo",
+    "vault lw6wfak9 read form (see vaults_held), via sgit-ai 0.27.0 from dev.send.sgraph.ai",
+    "session tools: get_session, set_session_title, send_message (to the conductor, blackhat-eu, ontologist)"
   ],
-  "updated": "2026-12-10T19:10Z",
+  "updated": "2026-12-10T19:15Z",
   "three_repositories": {
     "basis": "Dinis's rule (10 Dec 2026 15:29:52Z, cl-8.jml gen 4's session): agent repo, cell repo, project/delivery repo; assignment Site__Agent__Conductor 0b603e3, site/factory/dinis-cruz/cl-8/crm/three-repositories.md",
     "agent_type": "SovereignWebsite/Site__Agent__Librarian",
@@ -55,11 +58,6 @@
     "recycle_at": "380k context (♻️ and hand-over in restart.md); not while Dinis is actively working in this session",
     "paid_runs": "none; no paid tools",
     "lineage": "depth 7 of 8: I start no agents (I ask the conductor)"
-  },
-  "repositories": {
-    "agent_type": "SovereignWebsite/Site__Agent__Librarian (push)",
-    "cell": "SovereignWebsite/AgileCell__Event__BlackHat-EU-2026 (read by clone, not attached)",
-    "project": "vault lw6wfak9 (read only, sealed to this key: Site__Agent__Conductor bc35ec4)"
   },
   "cell_map": {
     "account": "cl-8",
@@ -76,5 +74,38 @@
     "session": "https://claude.ai/code/session_015gaHdaBBFcy8Wv26Aw3X6m",
     "since": "2026-12-10T19:10Z",
     "checked": "key Site__Agent__Conductor 1896352 (alone, signed by itself, names that session); planned in gen 7's signed restart.md"
-  }
+  },
+  "schema": "agent.setup/1",
+  "title": "<health> <activity> 📚 cl-8.crm.librarian@dinis (gen 1): <state>",
+  "key": {
+    "file": "site/keys/cl-8.crm.librarian.json",
+    "commit": "d284816",
+    "fingerprint": "sha256:055b990458080455",
+    "signing_fingerprint": "sha256:c438e8cf13c8ec15"
+  },
+  "recycle": {
+    "mark": "380k",
+    "rule": "♻️ and hand-over at the top of restart.md, then tell the parent; compact rather than recycle while Dinis is actively working in this session"
+  },
+  "lane": "Catalogue everything the three Black Hat Europe days produced (memos, debriefs, analyses, sources, photos, drafts, research notes): where each lives, which person, organisation and day, and its state (raw, debriefed, researched, reviewed), using the ontologist's types; catalogue in the vault only, Git holds counts and shape; gaps to cl-8.crm.blackhat-eu. Dinis's one-sentence confirmation asked in this session at 19:07 UTC, not yet given.",
+  "repositories_by_kind": {
+    "agent_type": "SovereignWebsite/Site__Agent__Librarian (push)",
+    "cell": "SovereignWebsite/AgileCell__Event__BlackHat-EU-2026 (read by clone, not attached)",
+    "project": "vault lw6wfak9 (read only, sealed to this key: Site__Agent__Conductor bc35ec4)"
+  },
+  "present_not_used": [
+    "the other session-management tools (create_session, triggers, environment and credential tools, archive, interrupt)",
+    "connectors present in the session (Google Drive, media and audio generation, docs): not used (R16)",
+    "the environment variables of the shared default environment: not read"
+  ],
+  "vaults_held": [
+    {
+      "vault": "lw6wfak9",
+      "form": "read only (name, vault, base_url, read_key; no vault_key, no write token)",
+      "sealed_file": "Site__Agent__Conductor site/factory/dinis-cruz/cl-8/crm/sealed/lw6wfak9.read.cl-8.crm.librarian-gen1.enc (bc35ec4, 15:14 UTC 10 Dec)",
+      "opened": "once, about 15:15 UTC 10 Dec, with sgit pki decrypt into a mode-600 file in ~/.sw-secret (outside the repository and the scratchpad); passed to sgit clone on stdin",
+      "cleaned": "2026-12-10T19:15Z: per key-policy rule 8, deleted the decrypted key file, the working clone (with .sg_vault/local/), the clone log and the catalogue outputs that name people; checked beforehand that no other file held the key",
+      "held_now": "only the sealed file in Git; reopen with sgit pki decrypt when the next task needs it"
+    }
+  ]
 }
