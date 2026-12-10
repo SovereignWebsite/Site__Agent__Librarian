@@ -8,7 +8,7 @@ Writes to <out-dir> (never inside a Git repository):
   gaps.json       what is missing, per person and per day        (names people: vault or session only)
   counts.json     counts only, no names                           (the one file that may go in Git)
 
-Types are cl-8.crm.ontologist's (crm.follow-up-ontology/1, draft 0.1.0). The rules that turn a path into a
+Types are cl-8.crm.ontologist's (crm.follow-up-ontology/1, 0.3.0). The rules that turn a path into a
 type and a person folder into a state are in shape.md next to this file. No network, no writes to the vault.
 """
 import json, os, re, sys, collections
@@ -30,7 +30,7 @@ def files():
             if not f.startswith('.'):
                 yield os.path.relpath(os.path.join(root, f), VAULT)
 
-DRAFT = re.compile(r'^(draft[^/]*|linkedin[^/]*|email[^/]*|followup)\.md$')
+DRAFT = re.compile(r'^(draft[^/]*|email[^/]*|followup)\.md$')
 MATERIAL_DIRS = ('carousel/', 'package/')
 
 def person_item_type(rest):
@@ -38,7 +38,12 @@ def person_item_type(rest):
     base = rest.split('/')[-1]
     if rest == 'record.json': return 'person-day record'
     if rest == 'notes.md': return 'debrief'
-    if rest.startswith(MATERIAL_DIRS) or base.endswith('.svg') or base == 'card.json': return 'material'
+    if rest.startswith('additions/'): return 'addition'
+    if rest.startswith('research/asks/'): return 'research ask'
+    if rest.startswith('research/') and base.endswith('.json'): return 'finding'
+    if rest.startswith('research/'): return 'analysis'
+    if rest.startswith(MATERIAL_DIRS) or base.endswith('.svg'): return 'material'
+    if base == 'card.json': return 'analysis'
     if base.endswith(('.jpg', '.jpeg', '.png')): return 'photo'
     if DRAFT.match(base): return 'draft'
     if base.endswith('.md'): return 'analysis'
@@ -105,8 +110,12 @@ for (day, slug), fs in sorted(persons.items()):
     org_id = shared.get('org') or (slugify(org) if slugify(org) in shared_orgs else '')
     per[(day, slug)] = {'state': state, 'org': org, 'org_id': org_id}
     g = []
+    src = rec.get('source') if isinstance(rec.get('source'), dict) else {}
+    sf = re.sub(r'\s*\(.*\)\s*$', '', str(src.get('file') or ''))  # some records put the span in the file field
     if not notes: g.append('no debrief (notes.md missing or empty)')
-    elif 'sources/' not in notes and 'source' not in notes.lower(): g.append('debrief names no memo')
+    if not sf: g.append('no memo: the record has no source.file')
+    elif not any(os.path.exists(os.path.join(VAULT, c)) for c in (sf, f'days/{day}/{sf}', f'days/{day}/sources/{os.path.basename(sf)}')):
+        g.append('memo not found: source.file is not in the vault')
     if not org or org.lower() in ('unknown', 'not known', '?'): g.append('no organisation')
     elif not org_id: g.append('organisation not in shared orgs/')
     if slug not in shared_people: g.append('no shared person record (people/)')
@@ -126,13 +135,13 @@ for d in sorted({k[0] for k in persons}):
     if not day_maps.get(d): day_gaps.append({'day': d, 'gap': 'no map.md in the vault'})
     if not os.path.exists(os.path.join(VAULT, f'days/{d}/wrap.md')): day_gaps.append({'day': d, 'gap': 'no wrap.md in the vault'})
     srcs = [i['path'] for i in items if i.get('day') == d and i['type'] == 'memo']
-    alltext = ''.join(text(i['path']) for i in items if i.get('day') == d and i['type'] in ('debrief', 'day note'))
+    alltext = ''.join(text(i['path']) for i in items if i.get('day') == d and i['type'] in ('debrief', 'day note', 'person-day record'))
     for s in srcs:
         if s.split('/')[-1] not in alltext and not s.endswith(('.qr.txt',)):
-            day_gaps.append({'day': d, 'gap': 'memo not named by any debrief or day note', 'path': s})
+            day_gaps.append({'day': d, 'gap': 'memo not named by any record, debrief or day note', 'path': s})
     phot = [i['path'] for i in items if i.get('day') == d and i['type'] == 'photo' and '/people/' not in i['path']]
     unref = [x for x in phot if x.split('/')[-1] not in alltext]
-    if unref: day_gaps.append({'day': d, 'gap': f'{len(unref)} of {len(phot)} day photos not named by any debrief or day note'})
+    if unref: day_gaps.append({'day': d, 'gap': f'{len(unref)} of {len(phot)} day photos not named by any record, debrief or day note'})
 
 counts = {
     'about': 'Counts only from the Black Hat Europe vault catalogue; no names. Built by cl-8.crm.librarian with catalogue/build.py.',

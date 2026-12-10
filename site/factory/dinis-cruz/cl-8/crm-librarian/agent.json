@@ -32,7 +32,7 @@
     "read": [
       "SovereignWebsite/Site__Agent__Conductor (dev; cl-8/crm start prompts, cl-2/crm hand-over and plan)",
       "SovereignWebsite/Site__Agent__Maestro (dev; CLAUDE.md)",
-      "SovereignWebsite/Site__Agent__Ontologist (dev; crm.follow-up-ontology/1 draft 0.1.0, 09ab0a8)"
+      "SovereignWebsite/Site__Agent__Ontologist (dev; crm.follow-up-ontology/1 0.3.0, d3d94cf)"
     ]
   },
   "state": "first catalogue built (533 vault files, 57 person-days); catalogue held in session until Dinis says yes to vault writes; gaps sent to cl-8.crm.blackhat-eu",
@@ -43,7 +43,7 @@
       "since": "2026-12-10T15:17Z"
     }
   ],
-  "updated": "2026-12-10T15:17Z",
+  "updated": "2026-12-10T15:19Z",
   "work": {
     "shape": "catalogue/shape.md",
     "builder": "catalogue/build.py",

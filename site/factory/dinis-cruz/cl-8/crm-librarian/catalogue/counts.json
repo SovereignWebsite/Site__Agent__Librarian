@@ -7,10 +7,10 @@
     "person-day record": 57,
     "person": 54,
     "organisation": 49,
-    "draft": 43,
-    "material": 39,
+    "analysis": 39,
     "lead": 38,
-    "analysis": 26,
+    "draft": 35,
+    "material": 34,
     "day note": 13,
     "memo": 8,
     "decision": 6,
@@ -21,9 +21,9 @@
     "2026-12-08": {
       "debrief": 31,
       "person-day record": 31,
-      "material": 30,
-      "draft": 17,
-      "analysis": 6,
+      "material": 25,
+      "analysis": 19,
+      "draft": 9,
       "day note": 3,
       "memo": 3
     },
@@ -71,14 +71,13 @@
   "gaps": {
     "organisation has no lead (crm/leads/)": 9,
     "organisation not in shared orgs/": 7,
-    "debrief names no memo": 7,
     "no shared person record (people/)": 3,
     "no organisation": 2
   },
   "day_gaps": {
     "no map.md in the vault": 1,
     "no wrap.md in the vault": 1,
-    "memo not named by any debrief or day note": 1,
-    "N of M day photos not named by any debrief or day note": 2
+    "memo not named by any record, debrief or day note": 1,
+    "N of M day photos not named by any record, debrief or day note": 2
   }
 }
