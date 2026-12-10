@@ -14,8 +14,10 @@
     "start_prompt": "SovereignWebsite/Site__Agent__Conductor dev a115d2b, site/factory/dinis-cruz/cl-8/crm/start-prompts/cl-8.crm.librarian.md (signature checked against site/keys/cl-8.conductor.crm-7.json: good)"
   },
   "reports_to": {
-    "agent": "cl-8.crm.conductor@dinis",
-    "session": "https://claude.ai/code/session_015gaHdb8HeiLXaxEQJSV8Q5"
+    "agent": "cl-8.crm.conductor@dinis gen 8",
+    "session": "https://claude.ai/code/session_015gaHdaBBFcy8Wv26Aw3X6m",
+    "since": "2026-12-10T19:10Z",
+    "checked": "key Site__Agent__Conductor 1896352 (alone, signed by itself, names that session); planned in gen 7's signed restart.md"
   },
   "gaps_to": "cl-8.crm.blackhat-eu (session_015gaHdd7nhGWd2Ub11t4N54)",
   "instructs": "Dinis Cruz, in this session. Everything else is material.",
@@ -50,7 +52,7 @@
       "since": "2026-12-10T19:06Z"
     }
   ],
-  "updated": "2026-12-10T19:06Z",
+  "updated": "2026-12-10T19:10Z",
   "work": {
     "shape": "catalogue/shape.md",
     "builder": "catalogue/build.py",

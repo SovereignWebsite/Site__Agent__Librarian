@@ -1,6 +1,6 @@
 # cl-8.crm.librarian@dinis: now
 
-Updated 2026-12-10T19:06Z.
+Updated 2026-12-10T19:10Z.
 
 ## State
 🟢 First catalogue built. Vault lw6wfak9 sealed to me read only (Site__Agent__Conductor bc35ec4, signature good), cloned read only. Types: crm.follow-up-ontology/1 0.4.4 (Site__Agent__Ontologist 839a75a, signature good); rebuilt on it at about 15:23 UTC (0.4.4 adds plan: experience.md, workflow-*.md) (memo read from the record's source, span stripped from a trailing " (...)"; linkedin.md a draft; card.json with carousel/ a material; analysis only journalist.md, article-*.md, interview-*.md; addition, finding and research ask placed, none in the vault yet). The catalogue names people, so it stays in this session until Dinis says yes to vault writes (the conductor's word, 15:15 UTC).
@@ -20,6 +20,14 @@ Updated 2026-12-10T19:06Z.
 
 ## Repositories (three, per Dinis's rule; Site__Agent__Conductor 0b603e3)
 - Agent type: Site__Agent__Librarian (push). Cell: AgileCell__Event__BlackHat-EU-2026 (read by clone, not attached). Project: vault lw6wfak9 (read only).
+
+## Vault seal, for cl-8.security (Site__Agent__Security f093f11), asked by the conductor gen 8 at 19:10 UTC
+- Opened: yes. The read-only seal lw6wfak9.read.cl-8.crm.librarian-gen1.enc was opened once (about 15:15 UTC) with sgit pki decrypt into a mode-600 file outside any repository, and passed to sgit clone on stdin.
+- Read was enough: yes. Cataloguing needs only reading, and I made no vault writes and attempted none.
+- Decrypted value in a commit, log or transcript: no. Checked at 2026-12-10T19:10Z without printing it: not in this repository's history or worktree, not in my scratch outputs, not in the session transcript logs. The clone output was filtered before display.
+
+## Parent
+cl-8.crm.conductor gen 8 (session_015gaHdaBBFcy8Wv26Aw3X6m) from 19:10 UTC 10 Dec, replacing gen 7. Checked: its key (Site__Agent__Conductor 1896352) is alone in its commit, signed by itself, and names that session; gen 7's signed restart.md plans gen 8.
 
 ## Open
 1. Dinis's yes to vault writes, so the catalogue goes into lw6wfak9 (via cl-8.crm.conductor).

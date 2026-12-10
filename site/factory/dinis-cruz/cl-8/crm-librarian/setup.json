@@ -41,7 +41,7 @@
   "credentials_used": [
     "own signing key made in this session with tools/setup-signing.sh at about 15:12 UTC 10 Dec (public half d284816)"
   ],
-  "updated": "2026-12-10T19:06Z",
+  "updated": "2026-12-10T19:10Z",
   "three_repositories": {
     "basis": "Dinis's rule (10 Dec 2026 15:29:52Z, cl-8.jml gen 4's session): agent repo, cell repo, project/delivery repo; assignment Site__Agent__Conductor 0b603e3, site/factory/dinis-cruz/cl-8/crm/three-repositories.md",
     "agent_type": "SovereignWebsite/Site__Agent__Librarian",
@@ -64,11 +64,17 @@
   "cell_map": {
     "account": "cl-8",
     "cell": "CRM (the CRM and Black Hat Europe follow-up); cell repository AgileCell__Event__BlackHat-EU-2026 (lead blackhat.b, maintainer conductor.c, per Site__Agent__Conductor 0b603e3)",
-    "parent": "cl-8.crm.conductor gen 7 (session_015gaHdb8HeiLXaxEQJSV8Q5)",
+    "parent": "cl-8.crm.conductor gen 8 (session_015gaHdaBBFcy8Wv26Aw3X6m); gen 7 before 19:10 UTC 10 Dec",
     "map_owner": "cl-8.crm.blackhat-eu (gaps go there)",
     "types_from": "cl-8.crm.ontologist (crm.follow-up-ontology/1)",
     "me": "cl-8.crm.librarian gen 1: the follow-up catalogue"
   },
   "secrets_incidents": [],
-  "secrets_handling": "the lw6wfak9 read key was opened with sgit pki decrypt into a mode-600 file outside the repository and passed to sgit clone on stdin; never printed, committed or sent"
+  "secrets_handling": "the lw6wfak9 read key was opened with sgit pki decrypt into a mode-600 file outside the repository and passed to sgit clone on stdin; never printed, committed or sent",
+  "parent": {
+    "agent": "cl-8.crm.conductor@dinis gen 8",
+    "session": "https://claude.ai/code/session_015gaHdaBBFcy8Wv26Aw3X6m",
+    "since": "2026-12-10T19:10Z",
+    "checked": "key Site__Agent__Conductor 1896352 (alone, signed by itself, names that session); planned in gen 7's signed restart.md"
+  }
 }
