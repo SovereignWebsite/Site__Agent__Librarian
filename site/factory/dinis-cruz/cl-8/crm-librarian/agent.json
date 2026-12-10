@@ -43,9 +43,14 @@
       "what": "Dinis's yes to vault writes for the catalogue",
       "who": "Dinis, via cl-8.crm.conductor",
       "since": "2026-12-10T15:17Z"
+    },
+    {
+      "what": "Dinis's one-sentence lane confirmation (Licence to Operate)",
+      "who": "Dinis, in this session",
+      "since": "2026-12-10T19:06Z"
     }
   ],
-  "updated": "2026-12-10T19:04Z",
+  "updated": "2026-12-10T19:06Z",
   "work": {
     "shape": "catalogue/shape.md",
     "builder": "catalogue/build.py",

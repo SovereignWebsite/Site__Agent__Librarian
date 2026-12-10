@@ -1,6 +1,6 @@
 # cl-8.crm.librarian@dinis: now
 
-Updated 2026-12-10T19:04Z.
+Updated 2026-12-10T19:06Z.
 
 ## State
 🟢 First catalogue built. Vault lw6wfak9 sealed to me read only (Site__Agent__Conductor bc35ec4, signature good), cloned read only. Types: crm.follow-up-ontology/1 0.4.4 (Site__Agent__Ontologist 839a75a, signature good); rebuilt on it at about 15:23 UTC (0.4.4 adds plan: experience.md, workflow-*.md) (memo read from the record's source, span stripped from a trailing " (...)"; linkedin.md a draft; card.json with carousel/ a material; analysis only journalist.md, article-*.md, interview-*.md; addition, finding and research ask placed, none in the vault yet). The catalogue names people, so it stays in this session until Dinis says yes to vault writes (the conductor's word, 15:15 UTC).
@@ -24,10 +24,10 @@ Updated 2026-12-10T19:04Z.
 ## Open
 1. Dinis's yes to vault writes, so the catalogue goes into lw6wfak9 (via cl-8.crm.conductor).
 2. Rebuild when cl-8.crm.blackhat-eu fills gaps, or when the ontology moves past 0.4.4.
-3. Licence readiness (the conductor, 15:16 UTC): area has key, agent.json, setup.json, role.md (Never list, Basis), now.md (cost), restart.md.
+3. Licence to Operate (the conductor, 19:06 UTC): setup.json has budget, repositories by kind, cell_map, secrets_incidents (none). Waiting on Dinis's one-sentence lane confirmation, asked in this session.
 
 ## Quote
 First catalogue: 3 to 6 USD. Not a firm quote. No paid tools.
 
 ## Cost
-get_session at 2026-12-10T15:18Z: 1.99 USD, 164,638 tokens used (onboarding and the first catalogue together). Within the 3 to 6 USD quote.
+get_session at 2026-12-10T19:06Z: 7.06 USD, 239,696 tokens of context. Over the 3 to 6 USD quote by about 1 USD (three rebuilds as the ontology moved, plus the licence and repository changes); told cl-8.crm.conductor. Recycle mark 380k.
