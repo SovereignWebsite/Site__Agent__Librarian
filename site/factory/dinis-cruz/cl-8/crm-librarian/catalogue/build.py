@@ -8,7 +8,7 @@ Writes to <out-dir> (never inside a Git repository):
   gaps.json       what is missing, per person and per day        (names people: vault or session only)
   counts.json     counts only, no names                           (the one file that may go in Git)
 
-Types are cl-8.crm.ontologist's (crm.follow-up-ontology/1, 0.3.0). The rules that turn a path into a
+Types are cl-8.crm.ontologist's (crm.follow-up-ontology/1, 0.4.2). The rules that turn a path into a
 type and a person folder into a state are in shape.md next to this file. No network, no writes to the vault.
 """
 import json, os, re, sys, collections
@@ -30,7 +30,8 @@ def files():
             if not f.startswith('.'):
                 yield os.path.relpath(os.path.join(root, f), VAULT)
 
-DRAFT = re.compile(r'^(draft[^/]*|email[^/]*|followup)\.md$')
+DRAFT = re.compile(r'^(draft[^/]*|linkedin[^/]*|email[^/]*|followup)\.md$')
+ANALYSIS = re.compile(r'^(journalist|article-[^/]*|interview-[^/]*)\.md$')
 MATERIAL_DIRS = ('carousel/', 'package/')
 
 def person_item_type(rest):
@@ -42,11 +43,10 @@ def person_item_type(rest):
     if rest.startswith('research/asks/'): return 'research ask'
     if rest.startswith('research/') and base.endswith('.json'): return 'finding'
     if rest.startswith('research/'): return 'analysis'
-    if rest.startswith(MATERIAL_DIRS) or base.endswith('.svg'): return 'material'
-    if base == 'card.json': return 'analysis'
+    if rest.startswith(MATERIAL_DIRS) or base.endswith('.svg') or base == 'card.json': return 'material'
     if base.endswith(('.jpg', '.jpeg', '.png')): return 'photo'
     if DRAFT.match(base): return 'draft'
-    if base.endswith('.md'): return 'analysis'
+    if ANALYSIS.match(base): return 'analysis'
     return 'other'
 
 def day_item_type(rest):

@@ -7,25 +7,26 @@
     "person-day record": 57,
     "person": 54,
     "organisation": 49,
-    "analysis": 39,
+    "draft": 43,
+    "material": 39,
     "lead": 38,
-    "draft": 35,
-    "material": 34,
+    "analysis": 24,
     "day note": 13,
     "memo": 8,
+    "other": 7,
     "decision": 6,
-    "other": 5,
     "handover (sealed)": 5
   },
   "by_day": {
     "2026-12-08": {
       "debrief": 31,
       "person-day record": 31,
-      "material": 25,
-      "analysis": 19,
-      "draft": 9,
+      "material": 30,
+      "draft": 17,
+      "analysis": 5,
       "day note": 3,
-      "memo": 3
+      "memo": 3,
+      "other": 1
     },
     "2026-12-09": {
       "photo": 74,
@@ -33,9 +34,10 @@
       "person-day record": 18,
       "draft": 17,
       "material": 9,
-      "analysis": 8,
+      "analysis": 7,
       "day note": 5,
-      "memo": 2
+      "memo": 2,
+      "other": 1
     },
     "2026-12-10": {
       "photo": 59,
