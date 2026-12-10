@@ -1,0 +1,84 @@
+{
+  "about": "Counts only from the Black Hat Europe vault catalogue; no names. Built by cl-8.crm.librarian with catalogue/build.py.",
+  "items": 533,
+  "by_type": {
+    "photo": 133,
+    "debrief": 57,
+    "person-day record": 57,
+    "person": 54,
+    "organisation": 49,
+    "draft": 43,
+    "material": 39,
+    "lead": 38,
+    "analysis": 26,
+    "day note": 13,
+    "memo": 8,
+    "decision": 6,
+    "other": 5,
+    "handover (sealed)": 5
+  },
+  "by_day": {
+    "2026-12-08": {
+      "debrief": 31,
+      "person-day record": 31,
+      "material": 30,
+      "draft": 17,
+      "analysis": 6,
+      "day note": 3,
+      "memo": 3
+    },
+    "2026-12-09": {
+      "photo": 74,
+      "debrief": 18,
+      "person-day record": 18,
+      "draft": 17,
+      "material": 9,
+      "analysis": 8,
+      "day note": 5,
+      "memo": 2
+    },
+    "2026-12-10": {
+      "photo": 59,
+      "draft": 8,
+      "debrief": 8,
+      "person-day record": 8,
+      "day note": 5,
+      "analysis": 2,
+      "memo": 1
+    }
+  },
+  "person_days": {
+    "2026-12-08": {
+      "debriefed": 14,
+      "researched": 14,
+      "reviewed": 3
+    },
+    "2026-12-09": {
+      "debriefed": 16,
+      "researched": 2
+    },
+    "2026-12-10": {
+      "debriefed": 8
+    }
+  },
+  "distinct_people_in_day_folders": 56,
+  "people_on_more_than_one_day": 1,
+  "shared_records": {
+    "people": 54,
+    "orgs": 49,
+    "leads": 38
+  },
+  "gaps": {
+    "organisation has no lead (crm/leads/)": 9,
+    "organisation not in shared orgs/": 7,
+    "debrief names no memo": 7,
+    "no shared person record (people/)": 3,
+    "no organisation": 2
+  },
+  "day_gaps": {
+    "no map.md in the vault": 1,
+    "no wrap.md in the vault": 1,
+    "memo not named by any debrief or day note": 1,
+    "N of M day photos not named by any debrief or day note": 2
+  }
+}

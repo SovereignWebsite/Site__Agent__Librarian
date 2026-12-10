@@ -28,24 +28,26 @@
   },
   "repositories": {
     "home": "SovereignWebsite/Site__Agent__Librarian (dev; this area)",
-    "work": "vault lw6wfak9 (read only, once sealed to this key)",
+    "work": "vault lw6wfak9 (read only, sealed to this key: Site__Agent__Conductor bc35ec4)",
     "read": [
       "SovereignWebsite/Site__Agent__Conductor (dev; cl-8/crm start prompts, cl-2/crm hand-over and plan)",
-      "SovereignWebsite/Site__Agent__Maestro (dev; CLAUDE.md)"
+      "SovereignWebsite/Site__Agent__Maestro (dev; CLAUDE.md)",
+      "SovereignWebsite/Site__Agent__Ontologist (dev; crm.follow-up-ontology/1 draft 0.1.0, 09ab0a8)"
     ]
   },
-  "state": "onboarding done; waiting on the vault seal and the ontologist's first types",
+  "state": "first catalogue built (533 vault files, 57 person-days); catalogue held in session until Dinis says yes to vault writes; gaps sent to cl-8.crm.blackhat-eu",
   "waiting_on": [
     {
-      "what": "vault lw6wfak9 sealed to this key (read only)",
-      "who": "cl-8.crm.conductor",
-      "since": "2026-12-10T15:13Z"
-    },
-    {
-      "what": "the ontologist's first types",
-      "who": "the CRM ontologist (via cl-8.crm.conductor)",
-      "since": "2026-12-10T15:13Z"
+      "what": "Dinis's yes to vault writes for the catalogue",
+      "who": "Dinis, via cl-8.crm.conductor",
+      "since": "2026-12-10T15:17Z"
     }
   ],
-  "updated": "2026-12-10T15:13Z"
+  "updated": "2026-12-10T15:17Z",
+  "work": {
+    "shape": "catalogue/shape.md",
+    "builder": "catalogue/build.py",
+    "counts": "catalogue/counts.json",
+    "catalogue": "in session only; to the vault on Dinis's yes"
+  }
 }

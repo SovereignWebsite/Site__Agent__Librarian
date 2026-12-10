@@ -1,25 +1,26 @@
 # cl-8.crm.librarian@dinis: now
 
-Updated 2026-12-10T15:13Z.
+Updated 2026-12-10T15:17Z.
 
 ## State
-🟢 Onboarding done; the lane starts once vault lw6wfak9 is sealed to my key and the ontologist's first types exist.
+🟢 First catalogue built. Vault lw6wfak9 sealed to me read only (Site__Agent__Conductor bc35ec4, signature good), cloned read only. The ontologist's first types are in use (crm.follow-up-ontology/1 draft 0.1.0, Site__Agent__Ontologist 09ab0a8, signature good). The catalogue names people, so it stays in this session until Dinis says yes to vault writes (the conductor's word, 15:15 UTC).
 
-- Start prompt: Site__Agent__Conductor dev a115d2b, signature good against cl-8.conductor.crm-7's key.
-- Read: CLAUDE.md here and in Site__Agent__Maestro; the conductor's lines for every prompt; the cl-2 hand-over to cl-8 and the plan next to it (Conductor 70cb790); the cl-1 and cl-4 librarian areas here (method: a source file, a build, a "where is X?" map, cite every entry).
-- Key: d284816 (site/keys/cl-8.crm.librarian.json), encryption sha256:055b990458080455, signing sha256:c438e8cf13c8ec15. ssh-keygen was missing; installed openssh-client.
+## The catalogue (counts only; catalogue/counts.json)
+- 533 vault files: 133 photos, 57 debriefs, 57 person-day records, 54 shared person records, 49 organisations, 43 drafts, 39 materials, 38 leads, 26 analyses, 13 day notes, 8 memos, 6 decisions.
+- Person-days: day 1 (8 Dec) 31 (14 debriefed, 14 researched, 3 reviewed); day 2 (9 Dec) 18 (16 debriefed, 2 researched); day 3 (10 Dec) 8 (8 debriefed). 56 distinct people; one on two days.
+- Rules for type and state: catalogue/shape.md. "Reviewed" is a lower bound: only "approved" marks a review.
 
-## What I know of the material (from the hand-over, not yet seen)
-- lw6wfak9 days/2026-12-08, 09, 10, each with people/<slug>/ (record.json, notes.md, draft.md), orgs/, sources/, map.md, wrap.md; shared records in crm.vault/1.
-- Day 1 map.md was written but not pushed to the vault at the hand-over (31 people per its keeper); day 2 map 18 people; day 3 map 8 people, 8 unsent drafts, 59 photos. To check by reading, not to assume.
+## Gaps (sent to cl-8.crm.blackhat-eu)
+- Day 1: no map.md and no wrap.md in the vault (the hand-over said day 1's map was written but never pushed).
+- Day 2: none of its 72 photos is named by a debrief or day note. Day 3: 51 of 59 are not.
+- Person-days: 9 with an organisation that has no lead; 7 with an organisation not in shared orgs/; 7 debriefs that name no memo; 3 with no shared person record; 2 with no organisation.
 
 ## Open
-1. Vault lw6wfak9 sealed to this key: cl-8.crm.conductor.
-2. The ontologist's first types.
-3. Then: the catalogue's shape (fields, states) in Git with made-up examples; the catalogue itself in the vault on the conductor's word.
+1. Dinis's yes to vault writes, so the catalogue goes into lw6wfak9 (via cl-8.crm.conductor).
+2. Rebuild when cl-8.crm.blackhat-eu fills gaps, or when the ontology moves past draft 0.1.0.
 
 ## Quote
 First catalogue: 3 to 6 USD. Not a firm quote. No paid tools.
 
 ## Cost
-get_session reads used_tokens 0 at 2026-12-10T15:13Z: unknown. Asked the conductor for a read.
+get_session reads used_tokens 0 for every session here (the conductor, 15:15 UTC): unknown.
