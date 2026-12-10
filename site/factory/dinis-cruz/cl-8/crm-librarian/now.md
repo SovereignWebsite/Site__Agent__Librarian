@@ -1,6 +1,6 @@
 # cl-8.crm.librarian@dinis: now
 
-Updated 2026-12-10T15:22Z.
+Updated 2026-12-10T19:04Z.
 
 ## State
 🟢 First catalogue built. Vault lw6wfak9 sealed to me read only (Site__Agent__Conductor bc35ec4, signature good), cloned read only. Types: crm.follow-up-ontology/1 0.4.4 (Site__Agent__Ontologist 839a75a, signature good); rebuilt on it at about 15:23 UTC (0.4.4 adds plan: experience.md, workflow-*.md) (memo read from the record's source, span stripped from a trailing " (...)"; linkedin.md a draft; card.json with carousel/ a material; analysis only journalist.md, article-*.md, interview-*.md; addition, finding and research ask placed, none in the vault yet). The catalogue names people, so it stays in this session until Dinis says yes to vault writes (the conductor's word, 15:15 UTC).
@@ -17,6 +17,9 @@ Updated 2026-12-10T15:22Z.
 - Format note for the ontologist: 5 day 2 records put the span inside source.file ("... .md (fortieth message)"); day 1 uses source.lines; others give the file only.
 
 - blackhat-eu's answer (15:20 UTC): day 1 map built locally (31 people; the 2 with no organisation sit on an "unlisted" placeholder), to the vault after Dinis's yes; gaps folded into the maps as open items; day 1 wrap.md only if Dinis wants one; naming photos is outside the map step (so the photo gap stays open, owner to be named by the conductor).
+
+## Repositories (three, per Dinis's rule; Site__Agent__Conductor 0b603e3)
+- Agent type: Site__Agent__Librarian (push). Cell: AgileCell__Event__BlackHat-EU-2026 (read by clone, not attached). Project: vault lw6wfak9 (read only).
 
 ## Open
 1. Dinis's yes to vault writes, so the catalogue goes into lw6wfak9 (via cl-8.crm.conductor).

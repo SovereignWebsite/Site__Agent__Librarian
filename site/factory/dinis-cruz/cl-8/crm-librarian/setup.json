@@ -12,13 +12,19 @@
       "repo": "vault lw6wfak9",
       "access": "read",
       "why": "the Black Hat Europe material to catalogue; the catalogue itself goes in the vault only on the conductor's word",
-      "state": "not yet sealed to this key"
+      "state": "sealed to this key read only (Site__Agent__Conductor bc35ec4); cloned read only"
     },
     {
       "repo": "SovereignWebsite/Site__Agent__Conductor",
       "access": "read",
       "why": "start prompt, rules, hand-over and plan",
       "state": "cloned shallow through the git proxy; nothing attached"
+    },
+    {
+      "repo": "SovereignWebsite/AgileCell__Event__BlackHat-EU-2026",
+      "access": "read",
+      "why": "the cell (three-repositories rule)",
+      "state": "cloned shallow through the git proxy at 2026-12-10T19:04Z; nothing attached (no writes there)"
     }
   ],
   "cell": "CRM",
@@ -35,5 +41,11 @@
   "credentials_used": [
     "own signing key made in this session with tools/setup-signing.sh at about 15:12 UTC 10 Dec (public half d284816)"
   ],
-  "updated": "2026-12-10T15:13Z"
+  "updated": "2026-12-10T19:04Z",
+  "three_repositories": {
+    "basis": "Dinis's rule (10 Dec 2026 15:29:52Z, cl-8.jml gen 4's session): agent repo, cell repo, project/delivery repo; assignment Site__Agent__Conductor 0b603e3, site/factory/dinis-cruz/cl-8/crm/three-repositories.md",
+    "agent_type": "SovereignWebsite/Site__Agent__Librarian",
+    "cell": "SovereignWebsite/AgileCell__Event__BlackHat-EU-2026",
+    "project": "vault lw6wfak9"
+  }
 }
