@@ -52,7 +52,7 @@
       "since": "2026-12-10T19:06Z"
     }
   ],
-  "updated": "2026-12-10T19:15Z",
+  "updated": "2026-12-11T10:46Z",
   "work": {
     "shape": "catalogue/shape.md",
     "builder": "catalogue/build.py",

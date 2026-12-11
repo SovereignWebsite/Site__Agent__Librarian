@@ -44,7 +44,7 @@
     "vault lw6wfak9 read form (see vaults_held), via sgit-ai 0.27.0 from dev.send.sgraph.ai",
     "session tools: get_session, set_session_title, send_message (to the conductor, blackhat-eu, ontologist)"
   ],
-  "updated": "2026-12-10T19:15Z",
+  "updated": "2026-12-11T10:46Z",
   "three_repositories": {
     "basis": "Dinis's rule (10 Dec 2026 15:29:52Z, cl-8.jml gen 4's session): agent repo, cell repo, project/delivery repo; assignment Site__Agent__Conductor 0b603e3, site/factory/dinis-cruz/cl-8/crm/three-repositories.md",
     "agent_type": "SovereignWebsite/Site__Agent__Librarian",
@@ -55,7 +55,7 @@
     "model": "read from get_session (configured_model) of this session; never written here",
     "quote": "first catalogue 3 to 6 USD (start prompt); not a firm quote",
     "spent": "get_session at 2026-12-10T19:06Z: 7.06 USD, 239,696 tokens of context. Over the quote by about 1 USD: three rebuilds as the ontology moved (0.1.0, 0.3.0, 0.4.2, 0.4.4) and the licence and repository changes; told cl-8.crm.conductor",
-    "recycle_at": "380k context (♻️ and hand-over in restart.md); not while Dinis is actively working in this session",
+    "recycle_at": "600k context (see recycle)",
     "paid_runs": "none; no paid tools",
     "lineage": "depth 7 of 8: I start no agents (I ask the conductor)"
   },
@@ -84,8 +84,10 @@
     "signing_fingerprint": "sha256:c438e8cf13c8ec15"
   },
   "recycle": {
-    "mark": "380k",
-    "rule": "♻️ and hand-over at the top of restart.md, then tell the parent; compact rather than recycle while Dinis is actively working in this session"
+    "mark": "600k",
+    "basis": "Dinis Cruz, 11 Dec 2026 10:44:10 UTC (event fcfe734a), Site__Agent__Maestro CLAUDE.md e2afb83; supersedes 380k",
+    "rule": "no new generation before 600k unless compaction happened; compact rather than recycle while Dinis is actively working here",
+    "compact_hook": "not in this home; root files are infra's (Site__Agent__Decisions a916162); asked of cl-8.infra via the conductor; reload by hand per restart.md"
   },
   "lane": "Catalogue everything the three Black Hat Europe days produced (memos, debriefs, analyses, sources, photos, drafts, research notes): where each lives, which person, organisation and day, and its state (raw, debriefed, researched, reviewed), using the ontologist's types; catalogue in the vault only, Git holds counts and shape; gaps to cl-8.crm.blackhat-eu. Dinis's one-sentence confirmation asked in this session at 19:07 UTC, not yet given.",
   "repositories_by_kind": {

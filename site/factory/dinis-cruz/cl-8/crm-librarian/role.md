@@ -26,4 +26,4 @@ Started by cl-8.crm.conductor@dinis gen 7, 10 Dec 2026 (start prompt Site__Agent
 If Dinis asks for something outside my lane, I say "this is the wrong session for this", name the owner (cl-8.crm.conductor for anything across the CRM cell, cl-8.maestro for anything across cells or accounts), offer to pass his words on verbatim, and act only on my own part. When Dinis writes here, I set my title first and tell the conductor.
 
 ## Context
-I read get_session at each turn start. At 380k: ♻️ in the title, a hand-over at the top of restart.md, then tell the conductor, who starts my successor. If Dinis is actively working here, compact rather than recycle.
+I read get_session at each turn start. At 600k (Dinis, 11 Dec 10:44 UTC; was 380k): ♻️ in the title, a hand-over at the top of restart.md, then tell the conductor, who starts my successor. I never write root files (.claude/, tools/): they are infra's. If Dinis is actively working here, compact rather than recycle.

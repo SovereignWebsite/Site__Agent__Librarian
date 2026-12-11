@@ -1,6 +1,6 @@
 # cl-8.crm.librarian@dinis: now
 
-Updated 2026-12-10T19:16Z.
+Updated 2026-12-11T10:46Z.
 
 ## State
 🟢 First catalogue built, then cleaned up per rule 8 (below). Vault lw6wfak9 sealed to me read only (Site__Agent__Conductor bc35ec4, signature good); the clone is deleted. Types: crm.follow-up-ontology/1 0.4.4 (Site__Agent__Ontologist 839a75a, signature good); rebuilt on it at about 15:23 UTC (0.4.4 adds plan: experience.md, workflow-*.md) (memo read from the record's source, span stripped from a trailing " (...)"; linkedin.md a draft; card.json with carousel/ a material; analysis only journalist.md, article-*.md, interview-*.md; addition, finding and research ask placed, none in the vault yet). The catalogue names people: no copy is kept now; it is rebuilt from the vault once Dinis says yes to vault writes.
@@ -36,6 +36,9 @@ cl-8.crm.conductor gen 8 (session_015gaHdaBBFcy8Wv26Aw3X6m) from 19:10 UTC 10 De
 - cl-8.security (2cac435): credentials_used widened, present_not_used added; vaults_held added. Done in setup.json.
 - cl-8.jml J1 (1b88a06): setup.json has parent (gen 8), recycle, lane, title, key, generation, session. Re-checked by cl-8.jml gen 4 on dea4908 (19:16 UTC): pass. J-hook (root compact hook) is cl-8.infra's; I reload by hand per restart.md.
 
+## Compact hook (the conductor gen 8, 11 Dec 10:46 UTC)
+Asked to add .claude/settings.json and tools/after-compact.sh here. Not done by me: root files are infra's alone (Dinis, 10 Dec 18:52:57 UTC, Site__Agent__Decisions a916162) and this repository's CLAUDE.md keeps me to my area. 600k rule and hand reload steps are in restart.md; the hook request goes back to the conductor for cl-8.infra.
+
 ## Open
 1. Dinis's yes to vault writes, so the catalogue goes into lw6wfak9 (via cl-8.crm.conductor).
 2. Rebuild when cl-8.crm.blackhat-eu fills gaps, or when the ontology moves past 0.4.4.
@@ -45,4 +48,4 @@ cl-8.crm.conductor gen 8 (session_015gaHdaBBFcy8Wv26Aw3X6m) from 19:10 UTC 10 De
 First catalogue: 3 to 6 USD. Not a firm quote. No paid tools.
 
 ## Cost
-get_session at 2026-12-10T19:06Z: 7.06 USD, 239,696 tokens of context. Over the 3 to 6 USD quote by about 1 USD (three rebuilds as the ontology moved, plus the licence and repository changes); told cl-8.crm.conductor. Recycle mark 380k.
+get_session at 2026-12-10T19:06Z: 7.06 USD, 239,696 tokens of context. Over the 3 to 6 USD quote by about 1 USD (three rebuilds as the ontology moved, plus the licence and repository changes); told cl-8.crm.conductor. Recycle mark 600k (Dinis, 11 Dec 10:44 UTC).
